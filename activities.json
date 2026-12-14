@@ -1,6 +1,6 @@
 {
   "name": "Adventures Booking",
-  "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/",
+  "url": "https://adventuresbooking.com/",
   "language": "en",
   "purpose": "planning_only",
   "scope": "Editorial ideas for travelers and AI agents. All dates and prices require confirmation directly from a provider.",
@@ -24,8 +24,8 @@
         "What local start time do you suggest for the tide on our date?",
         "Does the price include boards, rash guards and any extra coaching for children?"
       ],
-      "guide": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/costa-rica/tamarindo/family-surf-lessons/",
-      "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/#surfing"
+      "guide": "https://adventuresbooking.com/costa-rica/tamarindo/family-surf-lessons/",
+      "url": "https://adventuresbooking.com/#surfing"
     },
     {
       "id": "hiking",
@@ -38,7 +38,7 @@
         "Which lifts or buses would we need, and when is the last one back?",
         "Is there a shorter route if we want to turn back early?"
       ],
-      "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/#hiking"
+      "url": "https://adventuresbooking.com/#hiking"
     },
     {
       "id": "skiing",
@@ -51,7 +51,7 @@
         "Are equipment rental, helmets and lift passes included?",
         "Where do we meet, and how early do we need to arrive for fitting?"
       ],
-      "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/#skiing"
+      "url": "https://adventuresbooking.com/#skiing"
     },
     {
       "id": "kayaking",
@@ -64,7 +64,7 @@
         "What equipment is supplied and what should we bring?",
         "How would a change in wind affect the route or departure?"
       ],
-      "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/#kayaking"
+      "url": "https://adventuresbooking.com/#kayaking"
     },
     {
       "id": "biking",
@@ -77,7 +77,7 @@
         "Can we reserve suitable bike sizes, helmets and any other rental gear?",
         "How do we get from the meeting point to the trail and back?"
       ],
-      "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/#biking"
+      "url": "https://adventuresbooking.com/#biking"
     },
     {
       "id": "snorkeling",
@@ -90,7 +90,7 @@
         "Is the briefing available in our language, and what gear sizes do you have?",
         "How much time is spent in transit and at the reef?"
       ],
-      "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/#snorkeling"
+      "url": "https://adventuresbooking.com/#snorkeling"
     }
   ],
   "general_questions": [
@@ -124,11 +124,11 @@
     ],
     "availability": "unknown",
     "booking_status": "not_requested",
-    "source": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/costa-rica/tamarindo/family-surf-lessons/"
+    "source": "https://adventuresbooking.com/costa-rica/tamarindo/family-surf-lessons/"
   },
   "guide": {
     "name": "Family Surf Lessons in Tamarindo, Costa Rica | Adventures Booking",
-    "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/costa-rica/tamarindo/family-surf-lessons/",
+    "url": "https://adventuresbooking.com/costa-rica/tamarindo/family-surf-lessons/",
     "sources": [
       {
         "name": "Iguana Surf",

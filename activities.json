@@ -1,0 +1,150 @@
+{
+  "name": "Adventures Booking",
+  "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/",
+  "language": "en",
+  "purpose": "planning_only",
+  "scope": "Editorial ideas for travelers and AI agents. All dates and prices require confirmation directly from a provider.",
+  "capabilities": {
+    "read_guides": true,
+    "live_availability": false,
+    "booking": false,
+    "payment": false,
+    "mcp": false,
+    "provider_messaging": false
+  },
+  "ideas": [
+    {
+      "id": "surfing",
+      "name": "Surfing",
+      "place": "Tamarindo, Costa Rica",
+      "idea": "A family surf lesson",
+      "intro": "Want to catch your first waves together? Compare a lesson just for your family with a shared beginner class. The number of instructors can change the total price.",
+      "questions": [
+        "Can everyone join one lesson, and how many instructors will we need for our ages?",
+        "What local start time do you suggest for the tide on our date?",
+        "Does the price include boards, rash guards and any extra coaching for children?"
+      ],
+      "guide": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/costa-rica/tamarindo/family-surf-lessons/",
+      "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/#surfing"
+    },
+    {
+      "id": "hiking",
+      "name": "Hiking",
+      "place": "Dolomites, Italy",
+      "idea": "A day on the trails",
+      "intro": "Picture a morning in the alpine meadows and lunch at a mountain hut. Compare a short out-and-back walk with a full-day loop before choosing a guide.",
+      "questions": [
+        "What are the walking time, elevation gain and steepest sections?",
+        "Which lifts or buses would we need, and when is the last one back?",
+        "Is there a shorter route if we want to turn back early?"
+      ],
+      "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/#hiking"
+    },
+    {
+      "id": "skiing",
+      "name": "Skiing",
+      "place": "Tyrol, Austria",
+      "idea": "A ski lesson in the Alps",
+      "intro": "A mixed group might want a private session or separate classes with the same start time. Compare time on snow and meeting points as well as the lesson price.",
+      "questions": [
+        "Can people of different ages and skill levels start together?",
+        "Are equipment rental, helmets and lift passes included?",
+        "Where do we meet, and how early do we need to arrive for fitting?"
+      ],
+      "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/#skiing"
+    },
+    {
+      "id": "kayaking",
+      "name": "Kayaking",
+      "place": "Aurlandsfjord, Norway",
+      "idea": "A guided fjord paddle",
+      "intro": "Choose between a short paddle close to shore and a longer trip with a stop for lunch. Ask how much of the outing you will spend on the water.",
+      "questions": [
+        "Which routes and kayak types work for our group and experience?",
+        "What equipment is supplied and what should we bring?",
+        "How would a change in wind affect the route or departure?"
+      ],
+      "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/#kayaking"
+    },
+    {
+      "id": "biking",
+      "name": "Mountain biking",
+      "place": "Moab, Utah, USA",
+      "idea": "A guided desert ride",
+      "intro": "Decide how much of the day you want to spend riding. Two routes of the same length can feel very different on smooth trails and rocky terrain.",
+      "questions": [
+        "What distance, terrain and riding skills does the route involve?",
+        "Can we reserve suitable bike sizes, helmets and any other rental gear?",
+        "How do we get from the meeting point to the trail and back?"
+      ],
+      "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/#biking"
+    },
+    {
+      "id": "snorkeling",
+      "name": "Snorkeling",
+      "place": "Red Sea, Egypt",
+      "idea": "An afternoon on the reef",
+      "intro": "Compare an entry from the beach with a boat trip to the reef. The amount of time in the water and the options for non-swimmers can vary.",
+      "questions": [
+        "What swimming ability does the guide require and can anyone stay on the boat?",
+        "Is the briefing available in our language, and what gear sizes do you have?",
+        "How much time is spent in transit and at the reef?"
+      ],
+      "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/#snorkeling"
+    }
+  ],
+  "general_questions": [
+    "What dates and local start times can you confirm for our group?",
+    "Can the guide teach in our language? Where exactly would we meet?",
+    "What is the total cost in local currency including fees and taxes?",
+    "What are your cancellation and weather rescheduling terms?"
+  ],
+  "example": {
+    "example": true,
+    "purpose": "planning_only",
+    "activity": "Surfing",
+    "destination": "Tamarindo, Costa Rica",
+    "date_from": "2027-02-16",
+    "date_to": "2027-02-18",
+    "adults": 2,
+    "children_ages": [
+      8,
+      12
+    ],
+    "level": "Beginner",
+    "language": "English",
+    "questions": [
+      "Can everyone join one lesson, and how many instructors will we need for our ages?",
+      "What local start time do you suggest for the tide on our date?",
+      "Does the price include boards, rash guards and any extra coaching for children?",
+      "What dates and local start times can you confirm for our group?",
+      "Can the guide teach in our language? Where exactly would we meet?",
+      "What is the total cost in local currency including fees and taxes?",
+      "What are your cancellation and weather rescheduling terms?"
+    ],
+    "availability": "unknown",
+    "booking_status": "not_requested",
+    "source": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/costa-rica/tamarindo/family-surf-lessons/"
+  },
+  "guide": {
+    "name": "Family Surf Lessons in Tamarindo, Costa Rica | Adventures Booking",
+    "url": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/costa-rica/tamarindo/family-surf-lessons/",
+    "sources": [
+      {
+        "name": "Iguana Surf",
+        "url": "https://iguanasurf.net/tamarindo-surf-lessons/",
+        "text": "Children aged 12 and under have a dedicated instructor. A family can ask about adding this support to a semi-private lesson."
+      },
+      {
+        "name": "Surf Every Day Academy",
+        "url": "https://www.surfeverydayacademy.com/kids-surf-lessons-tamarindo",
+        "text": "Its kids’ lessons start at age five, with up to two children per instructor. The school also describes lessons that parents can join."
+      },
+      {
+        "name": "Outsider Surf Academy",
+        "url": "https://www.outsidercustoms.com/kids-surf-lessons-tamarindo",
+        "text": "Its family page lists a minimum age of six and welcomes parents in the same lesson. Ask for the family rate and group size."
+      }
+    ]
+  }
+}

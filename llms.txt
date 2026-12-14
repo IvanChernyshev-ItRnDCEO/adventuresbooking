@@ -1,0 +1,11 @@
+# Adventures Booking
+
+> Outdoor activity ideas and planning guides for travelers and AI travel agents. Planning only. All dates, terms and prices require verification with local providers. No live availability, reservations, payments, provider messaging or MCP server.
+
+## Guides
+- [Outdoor activity ideas](https://ivanchernyshev-itrndceo.github.io/adventuresbooking/): Surfing, hiking, skiing, kayaking, biking and snorkeling.
+- [Family surf lessons in Tamarindo, Costa Rica](https://ivanchernyshev-itrndceo.github.io/adventuresbooking/costa-rica/tamarindo/family-surf-lessons/): Compare teaching formats and age rules with sources.
+
+## Planning data
+- [Activity ideas and questions](https://ivanchernyshev-itrndceo.github.io/adventuresbooking/activities.json): Read-only editorial content.
+- [Example brief](https://ivanchernyshev-itrndceo.github.io/adventuresbooking/example.json): Illustrative family inquiry with unknown availability. No booking has been requested.

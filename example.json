@@ -1,0 +1,27 @@
+{
+  "example": true,
+  "purpose": "planning_only",
+  "activity": "Surfing",
+  "destination": "Tamarindo, Costa Rica",
+  "date_from": "2027-02-16",
+  "date_to": "2027-02-18",
+  "adults": 2,
+  "children_ages": [
+    8,
+    12
+  ],
+  "level": "Beginner",
+  "language": "English",
+  "questions": [
+    "Can everyone join one lesson, and how many instructors will we need for our ages?",
+    "What local start time do you suggest for the tide on our date?",
+    "Does the price include boards, rash guards and any extra coaching for children?",
+    "What dates and local start times can you confirm for our group?",
+    "Can the guide teach in our language? Where exactly would we meet?",
+    "What is the total cost in local currency including fees and taxes?",
+    "What are your cancellation and weather rescheduling terms?"
+  ],
+  "availability": "unknown",
+  "booking_status": "not_requested",
+  "source": "https://ivanchernyshev-itrndceo.github.io/adventuresbooking/costa-rica/tamarindo/family-surf-lessons/"
+}

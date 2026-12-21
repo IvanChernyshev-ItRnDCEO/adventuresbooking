@@ -14,33 +14,77 @@ if (location.protocol==='file:') {
 }
 
 const menu=$('#menu')
-const destinations=$('#destinations')
 function toggleNav(open) {
   $('#menu-button').setAttribute('aria-expanded',open)
   menu.classList.toggle('open',open)
 }
-function toggleDestinations(open) {
-  if (!destinations) return
-  $('#dest-button').setAttribute('aria-expanded',open)
-  destinations.hidden=!open
-}
 document.addEventListener('click',e=>{
-  if(e.target.closest('#dest-button')) toggleDestinations(destinations.hidden)
-  else toggleDestinations(false)
+  const active=e.target.closest('.navdrop summary')
+  for(const d of all('.navdrop[open]')) if(!d.contains(active)) d.open=false
   if(e.target.closest('#menu-button')) toggleNav(!menu.classList.contains('open'))
-  else if (!e.target.closest('#dest-button')) toggleNav(false)
+  else if (!active) toggleNav(false)
 })
 document.addEventListener('keydown',e=>{
-  if(e.key==='Escape'){
-    if(destinations && !destinations.hidden){
-      toggleDestinations(false)
-      $('#dest-button').focus()
-    }else if(menu.classList.contains('open')){
-      toggleNav(false)
-      $('#menu-button').focus()
-    }
+  if(e.key!=='Escape') return
+  const d=$('.navdrop[open]')
+  if(d){d.open=false; $('summary',d).focus()}
+  else if(menu.classList.contains('open')){
+    toggleNav(false)
+    $('#menu-button').focus()
   }
 })
+if ($('.dirfilter')) {
+  const box=$('.dirfilter'), filters=all('select',box), rows=all('[data-entry]')
+  const refresh=()=>{
+    let n=0
+    for(const row of rows){
+      row.hidden=filters.some(f=>f.value && row.dataset[f.dataset.filter]!==f.value)
+      if(!row.hidden)n++
+    }
+    $('[data-total]').textContent=n
+    $('[data-empty]').hidden=n!==0
+  }
+  function applyHash(){
+    const anchor=location.hash.slice(1)
+    if(anchor.startsWith('type-')||rows.some(r=>r.id && r.id===anchor)){
+      filters[0].value=''
+      filters[1].value=anchor.startsWith('type-')?anchor.slice(5):''
+      refresh()
+      if(!anchor.startsWith('type-')) document.getElementById(anchor).scrollIntoView()
+    }
+  }
+  function change(){
+    if(location.hash.startsWith('#type-')||rows.some(r=>r.id && '#'+r.id===location.hash))
+      history.replaceState(null,'',location.href.split('#')[0]+'#directory')
+    refresh()
+  }
+  box.hidden=false
+  box.addEventListener('change',change)
+  $('[data-reset]').onclick=()=>{for(const f of filters)f.value='';change()}
+  window.addEventListener('hashchange',applyHash)
+  applyHash()
+  if($('#entry-data')){
+    const data=JSON.parse($('#entry-data').textContent)
+    for(const b of all('[data-copy-entry]')){
+      const initial=b.textContent
+      b.onclick=async()=>{
+        const record=data.find(r=>r.id===b.closest('article').id)
+        const text=JSON.stringify({purpose:'planning_only',record},null,2)
+        try{await navigator.clipboard.writeText(text)}
+        catch {
+          const field=document.createElement('textarea')
+          field.value=text
+          b.after(field)
+          field.select()
+          if(!document.execCommand('copy'))return
+          field.remove()
+        }
+        b.textContent=b.dataset.success
+        setTimeout(()=>b.textContent=initial,1800)
+      }
+    }
+  }
+}
 if ($('#planning-data')) initHome()
 
 function initHome(){

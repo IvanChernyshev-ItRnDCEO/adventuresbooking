@@ -6,6 +6,13 @@
 - [Outdoor activity ideas](https://adventuresbooking.com/): Surfing, hiking, skiing, kayaking, biking and snorkeling.
 - [Family surf lessons in Tamarindo, Costa Rica](https://adventuresbooking.com/costa-rica/tamarindo/family-surf-lessons/): Compare teaching formats and age rules with sources.
 
+## Provider directory
+- [Catalog JSON](https://adventuresbooking.com/catalog.json) includes stable IDs, source URLs, dates checked, localized names, local time zones and contact channels. Unknown dates and availability require a direct check. No booking tools.
+- [Turkey (en)](https://adventuresbooking.com/turkey/)
+- [Turkey (ru)](https://adventuresbooking.com/ru/turkey/)
+- [Turkey (de)](https://adventuresbooking.com/de/turkey/)
+- [Turkey (ar)](https://adventuresbooking.com/ar/turkey/)
+
 ## Planning data
 - [Activity ideas and questions](https://adventuresbooking.com/activities.json): Read-only editorial content.
 - [Example brief](https://adventuresbooking.com/example.json): Illustrative family inquiry with unknown availability. No booking has been requested.

@@ -26,10 +26,10 @@
 #atlas-land,#atlas-base,#atlas-dots{position:absolute;inset:0;width:100%;height:100%}
 #atlas-land{cursor:grab;touch-action:pan-y}
 #atlas-land:active{cursor:grabbing}
-#atlas-base{opacity:0;pointer-events:none;transition:opacity .25s}
-#atlas-stage.live #atlas-base{opacity:1;pointer-events:auto}
+#atlas-base{opacity:0;pointer-events:none}
+#atlas-stage.interactive #atlas-base{pointer-events:auto}
+#atlas-stage.live #atlas-base{opacity:1;pointer-events:auto;transition:opacity .2s}
 #atlas-stage:not(.live) .atlas-ofm,#atlas-stage.live .atlas-earth{display:none}
-#atlas-stage.live #atlas-land{visibility:hidden}
 #atlas-stage .maplibregl-canvas{outline-offset:-3px}
 #atlas-dots{pointer-events:none;overflow:hidden;direction:ltr;z-index:1}
 #atlas-dots .atlas-pin{position:absolute;top:0;left:0;pointer-events:auto;display:grid;place-items:center;width:40px;height:40px;margin:-20px;line-height:1;background:none;color:#0f172a;overflow:visible}

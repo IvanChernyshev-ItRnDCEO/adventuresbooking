@@ -170,7 +170,11 @@ function setCamera(x,y,z,animate=true){
  x=clamp(x,0,1);y=clamp(y,0,1)
  if(active){
   const options={center:coords(x,y),zoom}
-  if(animate&&!reduced.matches&&Math.abs(z-camera.z)<3)gl.easeTo({...options,duration:350})
+  const scale=512*2**Math.min(zoom,camera.z)
+  const jump=Math.abs(zoom-camera.z)>=2||Math.abs(x-camera.x)*scale>width*.65||Math.abs(y-camera.y)*scale>height*.65
+  // Keep the local coastline under the pins while MapLibre fetches a different region.
+  if(jump)stage.classList.remove('live')
+  if(animate&&!reduced.matches&&!jump)gl.easeTo({...options,duration:350})
   else gl.jumpTo(options)
   syncCamera()
  }else{
@@ -199,7 +203,7 @@ function orient(animate=true){
  }else focusOn(points,10,animate)
 }
 function drawLand(){
- if(active||!camera)return
+ if(!camera||stage.classList.contains('live'))return
  const ratio=Math.min(devicePixelRatio||1,2),scale=512*2**camera.z
  if(land.width!==Math.round(width*ratio)||land.height!==Math.round(height*ratio)){
   land.width=Math.round(width*ratio);land.height=Math.round(height*ratio)
@@ -279,6 +283,7 @@ function syncCamera(){
  const c=gl.getCenter()
  const [x,y]=xy({lon:c.lng,lat:c.lat})
  camera={x,y,z:gl.getZoom()}
+ drawLand()
  renderPins()
 }
 function size(){
@@ -291,10 +296,14 @@ function size(){
 function localMode(){
  if(!active)return
  active=false
- stage.classList.remove('live')
+ stage.classList.remove('live','interactive')
  drawLand();renderPins()
 }
 function liveMap(){
+ if(!navigator.onLine){
+  window.addEventListener('online',liveMap,{once:true})
+  return
+ }
  if(!window.maplibregl||!document.createElement('canvas').getContext('webgl2'))return
  try{
   gl=new maplibregl.Map({
@@ -308,10 +317,14 @@ function liveMap(){
   gl.on('load',()=>{
    gl.resize()
    gl.jumpTo({center:coords(camera.x,camera.y),zoom:camera.z})
-   active=true;syncCamera();stage.classList.add('live')
+   active=true;stage.classList.add('interactive');syncCamera()
+  })
+  gl.on('idle',()=>{
+   if(active&&!stage.classList.contains('live')&&gl.queryRenderedFeatures().length)stage.classList.add('live')
   })
   gl.on('webglcontextlost',localMode)
   gl.on('error',e=>{
+   if(active&&e.tile&&!gl.queryRenderedFeatures().length){stage.classList.remove('live');drawLand()}
    if(active&&!gl.isStyleLoaded()&&!e.tile&&e.error?.status>=400)localMode()
   })
  }catch{localMode()}

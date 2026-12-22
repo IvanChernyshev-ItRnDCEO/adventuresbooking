@@ -19,6 +19,7 @@ const strings={
  sample:['Antalya, surfing…','Анталья, сёрфинг…','Antalya, Surfen…','أنطاليا، ركوب الأمواج…'],
  find:['Find','Найти','Suchen','بحث'],reset:['Reset','Сбросить','Zurücksetzen','إعادة ضبط'],
  language:['Language','Язык','Sprache','اللغة'],world:['World map','Весь мир','Weltkarte','العالم'],
+ moreInEnglish:['Details in English','Подробнее на английском','Details auf Englisch','التفاصيل بالإنجليزية'],
  places:['Places','Места','Orte','الأماكن'],trips:['Activities','Занятия','Aktivitäten','الأنشطة'],latest:['New','Новые','Neu','الجديد'],
  legend:['Last addition','Последнее добавление','Zuletzt ergänzt','آخر إضافة'],
  list:['Catalog','Каталог','Katalog','الدليل'],about:['Back to top','Наверх','Nach oben','إلى الأعلى'],
@@ -41,19 +42,21 @@ const stage=get('stage'),land=get('land'),dots=get('dots'),results=get('results'
 const ctx=land.getContext('2d')
 const reduced=matchMedia('(prefers-reduced-motion: reduce)')
 const latest=trips.map(t=>t.added).sort().at(-1)
-const preferred=navigator.language?.split('-')[0]
+const preferred=document.documentElement.lang.split('-')[0]
+const requested=new URL(location.href).searchParams.get('maplang')
 let lang=languages.includes(preferred)?preferred:'en'
 try{
  const saved=localStorage.getItem('ab.map.language')
  if(languages.includes(saved))lang=saved
 }catch{}
+if(languages.includes(requested))lang=requested
 let selected=null,view='places',filtered=[],points=[],camera,gl=null,active=false
 let framing=null
 let width=0,height=0,frame=0,zoomLimit=14
 const loc=v=>v[languages.indexOf(lang)]||v[0]
 const t=k=>loc(strings[k])
 const clean=s=>s.toLocaleLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('ı','i').replaceAll('ё','е')
-const texts=trips.map(a=>clean([a.provider,a.route,...countries[areas[a.area].country],...categories[a.type],...areas[a.area].name,...Object.values(a.versions).map(s=>s.name)].join(' ')))
+const texts=trips.map(a=>clean([a.provider,...countries[areas[a.area].country],...categories[a.type],...areas[a.area].name,...Object.values(a.versions).flatMap(s=>[s.name,s.route])].join(' ')))
 const displayName=p=>loc(p.name)
 const day=d=>new Intl.DateTimeFormat(lang,{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(d))
 const asURL=path=>location.protocol==='file:'?path.replace('/#','/index.html#'):path
@@ -67,6 +70,7 @@ function translate(){
  root.dir=lang==='ar'?'rtl':'ltr'
  root.setAttribute('aria-label',t('map'))
  language.value=lang
+ language.setAttribute('aria-label',t('language'))
  for(const n of root.querySelectorAll('[data-i]'))n.textContent=t(n.dataset.i)
  root.querySelector('[data-i="legend"]').append(' · '+day(latest))
  optionList(country,countries,t('all'))
@@ -148,13 +152,12 @@ function renderSide(){
   const list=inPlace?point.rows:[...filtered]
   if(view==='latest')list.sort((a,b)=>b.added.localeCompare(a.added))
   for(const a of list){
-   const item=a.versions[lang]||a.versions.en
+   const item=a.versions[lang]
    const row=el('a','atlas-item')
    row.href=asURL(item.path)
-   row.hreflang=a.versions[lang]?lang:'en'
+   row.hreflang=item.pageLang
    const text=el('div')
-   const title=el('strong','',item.name+(a.versions[lang]?'':' (EN)'))
-   title.dir='auto'
+   const title=el('strong','',item.name)
    text.append(title,el('small','',inPlace?a.provider:displayName(areas[a.area])+' · '+loc(countries[areas[a.area].country])))
    if(view==='latest'){
     const date=el('small','',day(a.added))
@@ -166,10 +169,11 @@ function renderSide(){
     entry.append(row,show)
     results.append(entry)
    }else{
-    text.append(el('small','',a.route))
+    text.append(el('small','',item.route))
     row.append(text,el('span','','↗'))
     results.append(row)
    }
+   if(item.pageLang!==lang)text.append(el('small','atlas-fallback',t('moreInEnglish')))
   }
  }
 }
@@ -311,6 +315,15 @@ function localMode(){
  stage.classList.remove('live','interactive')
  drawLand();renderPins()
 }
+let nameLayers=[]
+function localizeBasemap(){
+ if(!gl||!nameLayers.length)return
+ // Only translate geographic labels. Keep highway shields and route numbers intact.
+ const keys=[...new Set(['name:'+lang,'name_'+lang,'name:latin','name:en','name_en','name'])]
+ const label=['coalesce',...keys.map(k=>['get',k]),'']
+ for(const id of nameLayers)gl.setLayoutProperty(id,'text-field',label)
+ gl.getCanvas().setAttribute('aria-label',t('map'))
+}
 function liveMap(){
  if(!navigator.onLine){
   window.addEventListener('online',liveMap,{once:true})
@@ -318,12 +331,20 @@ function liveMap(){
  }
  if(!window.maplibregl||!document.createElement('canvas').getContext('webgl2'))return
  try{
+  if(location.protocol!=='file:'&&maplibregl.getRTLTextPluginStatus()==='unavailable'){
+   maplibregl.setRTLTextPlugin(new URL('assets/map/rtl.js',document.baseURI).href,true).catch(()=>{})
+  }
   gl=new maplibregl.Map({
    container:get('base'),style:'https://tiles.openfreemap.org/styles/bright',center:coords(camera.x,camera.y),zoom:camera.z,
    renderWorldCopies:false,attributionControl:false,dragRotate:false,touchPitch:false,
    pitchWithRotate:false,maxPitch:0,minZoom:0,maxZoom:zoomLimit,refreshExpiredTiles:true
   })
   gl.touchZoomRotate.disableRotation()
+  gl.on('style.load',()=>{
+   nameLayers=gl.getStyle().layers.filter(layer=>layer.type==='symbol'&&
+    JSON.stringify(layer.layout?.['text-field']||'').includes('"name')).map(layer=>layer.id)
+   localizeBasemap()
+  })
   gl.on('move',syncCamera)
   gl.on('movestart',e=>{if(e.originalEvent)framing=null})
   gl.on('load',()=>{
@@ -382,7 +403,11 @@ get('controls').onreset=e=>{
 language.onchange=()=>{
  lang=language.value
  try{localStorage.setItem('ab.map.language',lang)}catch{}
+ const url=new URL(location.href)
+ url.searchParams.set('maplang',lang)
+ try{history.replaceState(history.state,'',url.href)}catch{}
  translate();normalize();renderSide();renderPins()
+ localizeBasemap()
 }
 get('tabs').onclick=e=>{
  const btn=e.target.closest('[data-view]')

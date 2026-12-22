@@ -7,7 +7,7 @@
  height:100vh;height:100svh;min-height:570px;display:grid;grid-template-rows:auto minmax(0,1fr) auto;isolation:isolate
 }
 #atlas-controls{
- display:grid;grid-template-columns:auto minmax(125px,1fr) minmax(160px,1fr) minmax(180px,1.3fr) auto auto 70px;
+ display:grid;grid-template-columns:auto minmax(125px,1fr) minmax(160px,1fr) minmax(180px,1.3fr) auto auto 116px;
  align-items:end;gap:10px;padding:12px 18px;border-bottom:1px solid #e2e8f0;
  background:radial-gradient(300px 140px at 85% 25%,#0ea5a324,transparent 70%),radial-gradient(320px 180px at 15% 30%,#f9731624,transparent 70%),linear-gradient(120deg,#0ea5a314,#f9731614)
 }
@@ -63,6 +63,7 @@
 #atlas-results .atlas-country-row:hover{color:var(--teal);text-decoration:underline}
 .atlas-item{display:flex;flex-direction:row;align-items:center;justify-content:space-between;text-align:start;width:100%;gap:10px;background:#f8fafc;border:1px solid #dfe7ef;border-radius:12px;padding:11px 12px;line-height:1.4;margin-bottom:6px}
 .atlas-item small{display:block;color:#526783;font-size:12px;margin-top:3px}
+.atlas-item .atlas-fallback{color:var(--teal)}
 .atlas-item strong{font-size:14px;font-weight:650;display:block}
 .atlas-item .badge{--size:32px;flex:none;border:1px solid #d0dbe6;font-size:14px}
 .atlas-item:hover,.atlas-item:focus-visible{border-color:#39aaa8;background:#edfafa;outline-offset:-3px}
@@ -72,15 +73,16 @@
 .atlas-bottom svg,.atlas-foot svg{width:14px;height:14px}
 .atlas-foot{padding:10px 20px;font-size:11.5px;color:#566578}
 #explore[dir=rtl] .atlas-logo small{text-align:right}
-@media(max-width:1110px){
- #atlas-controls{grid-template-columns:auto minmax(100px,1fr) minmax(136px,1fr) minmax(140px,1fr) auto auto 62px;gap:6px;padding:10px 12px}
+#explore[dir=rtl] .atlas-logo{justify-self:right}
+@media(max-width:1180px){
+ #atlas-controls{grid-template-columns:auto minmax(100px,1fr) minmax(136px,1fr) minmax(140px,1fr) auto auto 105px;gap:6px;padding:10px 12px}
  .atlas-logo{font-size:18px;margin:0}.atlas-logo svg{width:29px}
  #atlas-controls :is(select,input,button){padding-inline:7px}
  .atlas-grid{padding:10px 12px 0;gap:9px;grid-template-columns:minmax(0,1fr) 305px}
  .atlas-box{padding:11px}
 }
-@media(max-width:940px){
- #atlas-controls{grid-template-columns:minmax(135px,1fr) minmax(135px,1fr) auto 66px}
+@media(max-width:984px){
+ #atlas-controls{grid-template-columns:minmax(135px,1fr) minmax(135px,1fr) auto 105px}
  .atlas-logo{grid-column:span 2;align-self:center}
  #atlas-controls .atlas-language{grid-column:4;grid-row:1}
  #atlas-controls .atlas-query{grid-column:span 2}
@@ -95,7 +97,8 @@
  #explore{height:auto;min-height:100svh;display:block}
  #atlas-controls{grid-template-columns:1fr 1fr 72px;gap:6px 8px;padding:10px}
  .atlas-logo{font-size:19px;grid-column:1/3}
- #atlas-controls .atlas-language{grid-column:3;align-self:center}
+ #atlas-controls .atlas-language{grid-column:3;align-self:center;justify-self:end;width:105px}
+ #atlas-controls #atlas-lang{font-size:14px;text-align:center}
  #atlas-controls .atlas-query{grid-column:1/3;grid-row:3}
  #atlas-controls .atlas-query input{max-width:none}
  #atlas-controls .atlas-query span{position:absolute;width:1px;height:1px;overflow:hidden}
@@ -123,7 +126,7 @@
 #atlas-controls input{height:37px}
 .atlas-summary{white-space:pre-wrap}
 #atlas-controls button[type=reset] svg{display:none}
-@media(max-width:940px){
+@media(max-width:984px){
  #atlas-controls button[type=reset] svg{display:block;margin:auto}
  #atlas-controls button[type=reset] span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
  #atlas-controls button[type=submit]{padding-inline:3px;font-size:12px}
@@ -132,6 +135,11 @@
 @media(max-width:400px){
  #atlas-controls{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr) 63px}
  #atlas-controls select{padding-inline:4px}
+}
+@media(max-width:355px){
+ #atlas-controls .atlas-language{width:93px}
+ #atlas-controls #atlas-lang{font-size:13px}
+ .atlas-logo{font-size:15px;gap:5px}
 }
 
 .atlas-latest{border:1px solid var(--stroke);border-radius:12px;background:#f8fafc;margin:0 0 7px;overflow:hidden}

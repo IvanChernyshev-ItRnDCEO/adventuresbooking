@@ -20,12 +20,12 @@ const strings={
  find:['Find','Найти','Suchen','بحث'],reset:['Reset','Сбросить','Zurücksetzen','إعادة ضبط'],
  language:['Language','Язык','Sprache','اللغة'],world:['World map','Весь мир','Weltkarte','العالم'],
  places:['Places','Места','Orte','الأماكن'],trips:['Activities','Занятия','Aktivitäten','الأنشطة'],latest:['New','Новые','Neu','الجديد'],
- legend:['Added','Добавлено','Hinzugefügt','تاريخ الإضافة'],
- list:['Catalog','Каталог','Katalog','الدليل'],about:['About the project','О проекте','Über uns','عن المشروع'],
- notice:['Numbers show activity counts. Markers show the general area. Confirm the meeting point with the operator.',
- 'Цифра на метке показывает число занятий. Метка указывает район. Место встречи уточняйте у организатора.',
- 'Die Zahl zeigt die Anzahl der Aktivitäten im Ort. Den genauen Treffpunkt beim Anbieter erfragen.',
- 'يشير الرقم إلى عدد الأنشطة في المنطقة. يُرجى التأكد من نقطة اللقاء مع المنظّم.'],
+ legend:['Last addition','Последнее добавление','Zuletzt ergänzt','آخر إضافة'],
+ list:['Catalog','Каталог','Katalog','الدليل'],about:['Back to top','Наверх','Nach oben','إلى الأعلى'],
+ notice:['An icon shows one activity. A number shows how many are in the area. Confirm the meeting point with the operator.',
+ 'Значок показывает вид занятия. Если в районе несколько занятий, на метке видно их количество. Место встречи уточняйте у организатора.',
+ 'Ein Symbol steht für eine Aktivität. Eine Zahl zeigt, wie viele es in der Gegend gibt. Den Treffpunkt beim Anbieter erfragen.',
+ 'يشير الرمز إلى نوع النشاط والرقم إلى عدد الأنشطة في المنطقة. يُرجى تأكيد نقطة اللقاء مع المنظّم.'],
  summary:['Places · %p   Activities · %n','Мест · %p   Занятий · %n','Orte · %p   Aktivitäten · %n','الأماكن · %p   الأنشطة · %n'],
  nearby:['Choose a place','Выберите место','Ort auswählen','اختر مكانًا'],
  recent:['Recently added','Недавние добавления','Neu im Katalog','أضيفت مؤخرًا'],
@@ -68,7 +68,7 @@ function translate(){
  root.setAttribute('aria-label',t('map'))
  language.value=lang
  for(const n of root.querySelectorAll('[data-i]'))n.textContent=t(n.dataset.i)
- root.querySelector('[data-i="legend"]').append(' '+day(latest))
+ root.querySelector('[data-i="legend"]').append(' · '+day(latest))
  optionList(country,countries,t('all'))
  optionList(kind,categories,t('any'))
  query.placeholder=t('sample')
@@ -102,6 +102,15 @@ function selectPlace(p,fromPin=false){
   if(!fromPin)stage.scrollIntoView({behavior:reduced.matches?'instant':'smooth',block:'start'})
  }
 }
+function showMarker(node,count,type){
+ const symbol=count===1?type:''
+ if(node.dataset.count===String(count)&&node.dataset.symbol===symbol)return
+ node.dataset.count=count
+ node.dataset.symbol=symbol
+ const template=symbol&&get('symbol-'+symbol)
+ if(template)node.replaceChildren(template.content.cloneNode(true))
+ else node.textContent=count
+}
 function renderSide(){
  for(const n of get('tabs').children)n.setAttribute('aria-pressed',String(n.dataset.view===view))
  const point=points.find(p=>p.id===selected)
@@ -128,7 +137,9 @@ function renderSide(){
     const row=el('button','atlas-item')
     const text=el('div')
     text.append(el('strong','',displayName(p)),el('small','',[...new Set(p.rows.map(a=>loc(categories[a.type])))].join(' · ')))
-    row.append(text,el('span','badge'+(p.fresh?' new':''),p.rows.length))
+    const badge=el('span','badge')
+    showMarker(badge,p.rows.length,p.rows[0].type)
+    row.append(text,badge)
     row.onclick=()=>selectPlace(p)
     results.append(row)
    }
@@ -191,7 +202,7 @@ function focusOn(list,maxZoom=9.7,animate=true){
   const [x,y]=xy(p)
   west=Math.min(west,x);east=Math.max(east,x);north=Math.min(north,y);south=Math.max(south,y)
  }
- const span=Math.min(Math.max(100,width-150)/(east-west||1e-8),Math.max(90,height-170)/(south-north||1e-8))
+ const span=Math.min(Math.max(100,width-(width<360?120:150))/(east-west||1e-8),Math.max(90,height-170)/(south-north||1e-8))
  const z=Math.min(maxZoom,Math.log2(span/512)-(width>640 ? .24 : 0))
  setCamera((west+east)/2,(north+south)/2,z,animate)
 }
@@ -234,7 +245,7 @@ function renderPins(){
   const i=Math.floor(x/40),j=Math.floor(y/40)
   let near
   for(let u=i-1;u<=i+1&&!near;u++)for(let v=j-1;v<=j+1&&!near;v++){
-   near=cells.get(u+':'+v)?.find(c=>Math.hypot(x-c.x,y-c.y)<36)
+   near=cells.get(u+':'+v)?.find(c=>Math.hypot(x-c.x,y-c.y)<40)
   }
   if(near){near.list.push(p);continue}
   const cluster={x,y,list:[p]}
@@ -260,14 +271,15 @@ function renderPins(){
   const first=list[0],n=list.reduce((s,p)=>s+p.rows.length,0)
   const name=list.length===1?displayName(first):list.every(p=>p.country===first.country)?loc(countries[first.country]):list.length+' '+t('places')
   pin.style.transform=`translate(${x}px,${y}px)`
-  pin.style.setProperty('--size',(Math.max(String(n).length*9+10,clamp(16+camera.z,19,29)))+'px')
-  pin.classList.toggle('latest',list.some(p=>p.fresh))
-  pin.classList.toggle('above',list.length===1&&clusters.some(c=>c.y>y&&c.y-y<52&&Math.abs(c.x-x)<59))
+  pin.style.setProperty('--size',Math.max(String(n).length*10+12,width<420?34:38)+'px')
+  pin.classList.toggle('above',list.length===1&&clusters.some(c=>c.y>y&&c.y-y<68&&Math.abs(c.x-x)<64))
   pin.classList.toggle('dense',captions.some(c=>Math.abs(x-c.x)<85&&Math.abs(y-c.y)<25))
   if(!pin.classList.contains('dense'))captions.push({x,y})
-  pin.setAttribute('aria-label',name+' · '+t('trips')+' '+n)
+  const label=name+' · '+(n===1?loc(categories[first.rows[0].type]):t('trips')+' '+n)
+  pin.setAttribute('aria-label',label)
+  pin.title=label
   pin.setAttribute('aria-pressed',String(list.some(p=>p.id===selected)))
-  if(pin.firstChild.textContent!==String(n))pin.firstChild.textContent=n
+  showMarker(pin.firstChild,n,first.rows[0].type)
   if(pin.lastChild.textContent!==name)pin.lastChild.textContent=name
   pin.onclick=()=>{
    if(list.length===1){selectPlace(first,true);return}
@@ -383,5 +395,23 @@ translate()
 root.hidden=false
 size();normalize();renderSide();orient(false)
 new ResizeObserver(size).observe(stage)
-document.addEventListener('DOMContentLoaded',liveMap,{once:true})
+// Load the detailed basemap only when the visitor approaches the final section.
+function loadBasemap(){
+ if(window.maplibregl){liveMap();return}
+ const style=el('link')
+ style.rel='stylesheet'
+ style.href='assets/map/maplibre-gl.css'
+ const script=el('script')
+ script.src='assets/map/maplibre-gl.js'
+ script.onload=liveMap
+ document.head.append(style,script)
+}
+if('IntersectionObserver' in window){
+ const nearMap=new IntersectionObserver(entries=>{
+  if(!entries.some(entry=>entry.isIntersecting))return
+  nearMap.disconnect()
+  loadBasemap()
+ },{rootMargin:'700px 0px'})
+ nearMap.observe(root)
+}else loadBasemap()
 })()

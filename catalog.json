@@ -1,5 +1,37 @@
 {
   "schema_version": 1,
+  "locations": {
+    "antalya": {
+      "lat": 36.8969,
+      "lon": 30.7133,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "ucagiz": {
+      "lat": 36.1972,
+      "lon": 29.8486,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "oludeniz": {
+      "lat": 36.5708,
+      "lon": 29.1425,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "kemer": {
+      "lat": 36.6049,
+      "lon": 30.5591,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "tamarindo": {
+      "lat": 10.2991,
+      "lon": -85.8411,
+      "precision": "locality",
+      "country": "CR"
+    }
+  },
   "purpose": "planning_only",
   "languages": [
     "en",

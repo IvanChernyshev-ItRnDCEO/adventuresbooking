@@ -541,6 +541,115 @@
       "revision": "e2e2b5ca36c8"
     },
     {
+      "id": "tr-kemer-phaselis",
+      "country": "TR",
+      "area_id": "kemer",
+      "category": "boat",
+      "route": "Kemer Marina → Phaselis → Kemer Marina",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "antalya-daily",
+        "name": "Antalya Daily Tours",
+        "contact_page": "https://www.antalyadailytours.com/trip/antalya-private-yacht-rental-eco-no2/",
+        "channels": [
+          "email",
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-22",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "day_minutes": 300,
+        "evening_minutes": 240
+      },
+      "price": {
+        "amount": 390,
+        "currency": "EUR",
+        "qualifier": "from",
+        "unit": "group"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "max_group_size": 8,
+      "price_checked": "2026-12-22",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Private yacht from Kemer to Phaselis",
+          "description": "The yacht leaves Kemer Marina for a group of up to eight. Choose five hours during the day or four hours in the evening. Ask Antalya Daily Tours about lunch and hotel transfers when comparing prices.",
+          "ask": "Can we go ashore at Phaselis on the evening trip, and does the group price cover entry to the ruins?",
+          "country": "Turkey",
+          "area": "Kemer",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/turkey/#tr-kemer-phaselis"
+        },
+        "ru": {
+          "name": "Из Кемера в Фаселис на частной яхте",
+          "description": "Яхта выходит из марины Кемера. На борту только ваша группа до восьми человек. Дневная прогулка длится пять часов, вечерняя — четыре. Уточните у Antalya Daily Tours, сколько стоят обед и трансфер из отеля.",
+          "ask": "Можно ли вечером сойти на берег в Фаселисе и входит ли посещение древнего города в цену за группу?",
+          "country": "Турция",
+          "area": "Кемер",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-kemer-phaselis"
+        },
+        "de": {
+          "name": "Mit der privaten Yacht von Kemer nach Phaselis",
+          "description": "Die Yacht startet im Hafen von Kemer und bietet Platz für eine private Gruppe von bis zu acht Personen. Die Tagestour dauert fünf Stunden, die Abendtour vier. Fragt Antalya Daily Tours nach den Kosten für Mittagessen und Hoteltransfer.",
+          "ask": "Können wir bei der Abendtour in Phaselis an Land gehen? Ist der Eintritt zur antiken Stadt im Gruppenpreis enthalten?",
+          "country": "Türkei",
+          "area": "Kemer",
+          "activity_type": "Bootstouren",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-kemer-phaselis"
+        },
+        "ar": {
+          "name": "رحلة بيخت خاص من كيمر إلى فاسيليس",
+          "description": "ينطلق اليخت من مرسى كيمر ويستوعب مجموعتكم وحدها حتى ثمانية أشخاص. تستغرق الرحلة النهارية خمس ساعات والمسائية أربع ساعات. اسألوا Antalya Daily Tours عن تكلفة الغداء والنقل من الفندق.",
+          "ask": "هل يمكننا النزول إلى الشاطئ في فاسيليس خلال الرحلة المسائية؟ وهل يشمل سعر المجموعة دخول المدينة الأثرية؟",
+          "country": "تركيا",
+          "area": "كيمر",
+          "activity_type": "رحلات بالقارب",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-kemer-phaselis"
+        }
+      },
+      "source": {
+        "url": "https://www.antalyadailytours.com/trip/antalya-private-yacht-rental-eco-no2/",
+        "checked": "2026-12-22",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "duration",
+          "price",
+          "max_group_size"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/kemer-turtsiya/",
+        "area": "Kemer",
+        "checked": "2026-12-22",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-22",
+      "revision": "c4b5b3b9fd17"
+    },
+    {
       "id": "cr-tamarindo-family",
       "country": "CR",
       "area_id": "tamarindo",

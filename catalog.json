@@ -25,6 +25,12 @@
       "precision": "locality",
       "country": "TR"
     },
+    "kas": {
+      "lat": 36.2018,
+      "lon": 29.6377,
+      "precision": "locality",
+      "country": "TR"
+    },
     "tamarindo": {
       "lat": 10.2991,
       "lon": -85.8411,
@@ -680,6 +686,218 @@
       },
       "added": "2026-12-22",
       "revision": "c4b5b3b9fd17"
+    },
+    {
+      "id": "tr-kas-discovery",
+      "country": "TR",
+      "area_id": "kas",
+      "category": "dive",
+      "route": "Kaş Harbour · Abyss",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "kas-diving",
+        "name": "Kaş Diving",
+        "contact_page": "https://www.kas-diving.com/en/discovery-scuba-dive/",
+        "channels": [
+          "email",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-23",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "first_dive_minutes": 20,
+        "approximate": true,
+        "meet_local": "09:00",
+        "return_local": [
+          "15:30",
+          "16:00"
+        ]
+      },
+      "price": {
+        "amount": 60,
+        "currency": "EUR",
+        "qualifier": "first_dive_only",
+        "unit": "dive",
+        "equipment_included": true,
+        "excludes": [
+          "lunch",
+          "second_dive",
+          "non_diving_guest"
+        ]
+      },
+      "level": "beginner_friendly",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": "2026-12-23",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "First scuba dive with a private instructor",
+          "description": "Book ahead and meet on the Abyss at 09:00. Basic swimming skills are required. You spend about 20 minutes underwater with your own instructor, at a depth of up to 5 m. Return to port is at 15:30–16:00. The €60 first dive includes gear. Lunch and a second dive cost extra.",
+          "ask": "What is the minimum age, and what is the full cost for one diver and one non-diving companion on the boat?",
+          "country": "Turkey",
+          "area": "Kaş",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/turkey/#tr-kas-discovery"
+        },
+        "ru": {
+          "name": "Первое погружение с личным инструктором",
+          "description": "Нужны предварительная запись и умение плавать. Сбор на судне Abyss в 09:00, возвращение в порт в 15:30–16:00. С инструктором вы проведёте под водой около 20 минут на глубине до 5 м. Первое погружение стоит 60 € со снаряжением. Обед и второе погружение оплачиваются отдельно.",
+          "ask": "С какого возраста допускают к погружению и сколько всего заплатят один участник и один сопровождающий без погружения?",
+          "country": "Турция",
+          "area": "Каш",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-kas-discovery"
+        },
+        "de": {
+          "name": "Schnuppertauchen mit Einzelbetreuung",
+          "description": "Bitte vorab reservieren. Grundkenntnisse im Schwimmen sind erforderlich. Treffpunkt ist um 09:00 Uhr auf der Abyss, Rückkehr zwischen 15:30 und 16:00 Uhr. Dein Tauchlehrer begleitet dich etwa 20 Minuten bis auf maximal 5 m Tiefe. Der erste Tauchgang kostet 60 € inklusive Ausrüstung. Mittagessen und ein zweiter Tauchgang kosten extra.",
+          "ask": "Ab welchem Alter darf man teilnehmen und wie hoch ist der Gesamtpreis für einen Taucher und eine Begleitperson, die an Bord bleibt?",
+          "country": "Türkei",
+          "area": "Kaş",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-kas-discovery"
+        },
+        "ar": {
+          "name": "أول غوصة مع مدرب خاص",
+          "description": "يلزم الحجز المسبق وإجادة أساسيات السباحة. اللقاء على متن قارب Abyss الساعة 09:00 والعودة إلى الميناء بين 15:30 و16:00. يرافقك مدرب خاص لنحو 20 دقيقة تحت الماء بعمق أقصاه 5 أمتار. سعر الغوصة الأولى 60 يورو ويشمل المعدات. الغداء والغوصة الثانية بتكلفة إضافية.",
+          "ask": "ما الحد الأدنى للعمر وما التكلفة الإجمالية لشخص يغوص ومرافق يبقى على القارب؟",
+          "country": "تركيا",
+          "area": "كاش",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-kas-discovery"
+        }
+      },
+      "source": {
+        "url": "https://www.kas-diving.com/en/discovery-scuba-dive/",
+        "checked": "2026-12-23",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "duration",
+          "price",
+          "level"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-23",
+      "revision": "3c9a833543d2"
+    },
+    {
+      "id": "tr-kas-open-water",
+      "country": "TR",
+      "area_id": "kas",
+      "category": "dive",
+      "route": "Kaş",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "kas-diving",
+        "name": "Kaş Diving",
+        "contact_page": "https://www.kas-diving.com/en/prices/",
+        "channels": [
+          "email",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-23",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "days": 3,
+        "training_dives": 5
+      },
+      "price": {
+        "amount": 375,
+        "currency": "EUR",
+        "qualifier": "from",
+        "unit": "course",
+        "tariff_year": 2027,
+        "excludes": [
+          "certification_fee"
+        ]
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": "2026-12-23",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Three-day Open Water Diver course",
+          "description": "Plan for three days in Kaş. The Open Water Diver course includes five training dives. The 2027 price list starts at €375 for the course, with a separate certification fee.",
+          "ask": "Where do we meet on the first day, which languages are available for instruction and what is the total including certification and gear?",
+          "country": "Turkey",
+          "area": "Kaş",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/turkey/#tr-kas-open-water"
+        },
+        "ru": {
+          "name": "Трёхдневный курс Open Water Diver",
+          "description": "На курс в Каше стоит выделить три дня. За это время пройдут пять учебных погружений. По тарифам центра на 2027 год курс стоит от 375 €. За оформление сертификата нужно заплатить отдельно.",
+          "ask": "Где встречаемся в первый день, на каком языке можно учиться и сколько стоит курс с сертификатом и снаряжением?",
+          "country": "Турция",
+          "area": "Каш",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-kas-open-water"
+        },
+        "de": {
+          "name": "Dreitägiger Open Water Diver Kurs",
+          "description": "Plane drei Tage in Kaş für die fünf Ausbildungstauchgänge ein. Laut Preisliste für 2027 kostet der Kurs ab 375 €. Die Zertifizierungsgebühr kommt hinzu.",
+          "ask": "Wo treffen wir uns am ersten Tag, in welchen Sprachen findet der Kurs statt und was kostet er inklusive Zertifizierung und Ausrüstung?",
+          "country": "Türkei",
+          "area": "Kaş",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-kas-open-water"
+        },
+        "ar": {
+          "name": "دورة Open Water Diver لمدة ثلاثة أيام",
+          "description": "تستغرق الدورة في كاش ثلاثة أيام وتشمل خمس غوصات تدريبية. وفق قائمة أسعار عام 2027 يبدأ سعر الدورة من 375 يورو وتضاف إليه رسوم إصدار الشهادة.",
+          "ask": "أين نلتقي في اليوم الأول وما لغات التدريب المتاحة وكم تبلغ التكلفة الإجمالية مع الشهادة والمعدات؟",
+          "country": "تركيا",
+          "area": "كاش",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-kas-open-water"
+        }
+      },
+      "source": {
+        "url": "https://www.kas-diving.com/en/prices/",
+        "checked": "2026-12-23",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "duration",
+          "price"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-23",
+      "revision": "506d2d70fa25"
     },
     {
       "id": "cr-tamarindo-family",

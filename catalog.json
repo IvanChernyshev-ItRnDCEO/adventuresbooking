@@ -688,6 +688,102 @@
       "revision": "c4b5b3b9fd17"
     },
     {
+      "id": "tr-antalya-kaleici-discovery",
+      "country": "TR",
+      "area_id": "antalya",
+      "category": "dive",
+      "route": "Kaleiçi Marina · dive centre",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "kaleici-diving",
+        "name": "Kaleiçi Diving Center",
+        "contact_page": "https://divingkaleici.com/kesif-dalisi/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-24",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner_friendly",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "First scuba dive with a guide in Antalya",
+          "description": "The dive centre is beside the amphitheatre at Kaleiçi Marina. For a first dive, it offers shallow sites and a guide who stays with you throughout the dive. Ask which site you’ll visit and where to meet the guide.",
+          "ask": "What is the minimum age, how much time will we spend underwater and what is the total price per person including gear?",
+          "country": "Turkey",
+          "area": "Antalya",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/turkey/#tr-antalya-kaleici-discovery"
+        },
+        "ru": {
+          "name": "Пробное погружение с гидом в Анталье",
+          "description": "Дайвинг-центр находится рядом с амфитеатром в гавани Калеичи. Для первого погружения центр предлагает мелководные участки. Гид сопровождает вас под водой. Точное место погружения и точку встречи стоит уточнить заранее.",
+          "ask": "С какого возраста можно погружаться, сколько времени проведём под водой и сколько стоит занятие со снаряжением на человека?",
+          "country": "Турция",
+          "area": "Анталья",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-antalya-kaleici-discovery"
+        },
+        "de": {
+          "name": "Schnuppertauchen mit Guide in Antalya",
+          "description": "Das Tauchzentrum liegt neben dem Amphitheater am Yachthafen von Kaleiçi. Für den Einstieg bietet es flache Tauchplätze an. Ein Guide begleitet dich während des gesamten Tauchgangs. Frag vorab nach dem Tauchplatz und dem genauen Treffpunkt.",
+          "ask": "Ab welchem Alter kann man teilnehmen, wie lange bleiben wir unter Wasser und was kostet der Tauchgang pro Person inklusive Ausrüstung?",
+          "country": "Türkei",
+          "area": "Antalya",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-antalya-kaleici-discovery"
+        },
+        "ar": {
+          "name": "تجربة الغوص الأولى مع مرشد في أنطاليا",
+          "description": "يقع مركز الغوص بجوار المدرّج في مرسى كاليتشي. يتيح المركز للمبتدئين تجربة الغوص في مواقع ضحلة، ويرافقك مرشد طوال الغوصة. اسأل مسبقًا عن موقع الغوص ونقطة اللقاء.",
+          "ask": "ما الحد الأدنى للعمر؟ وكم سنقضي من الوقت تحت الماء؟ وكم تبلغ التكلفة للشخص الواحد مع المعدات؟",
+          "country": "تركيا",
+          "area": "أنطاليا",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-antalya-kaleici-discovery"
+        }
+      },
+      "source": {
+        "url": "https://divingkaleici.com/kesif-dalisi/",
+        "checked": "2026-12-24",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/antal-ya-turtsiya/",
+        "area": "Antalya",
+        "checked": "2026-12-21",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-24",
+      "revision": "40e7c233d672"
+    },
+    {
       "id": "tr-kas-discovery",
       "country": "TR",
       "area_id": "kas",

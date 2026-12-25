@@ -213,7 +213,8 @@ function focusOn(list,maxZoom=9.7,animate=true){
 function orient(animate=true){
  // Open on the region that received the newest entry. The list always includes all matching places.
  if(!country.value&&!kind.value&&!query.value.trim()&&points.length){
-  const key=points[0].country
+  // Resolve same-day ties by publication order, independently of the UI language.
+  const key=areas[trips.find(a=>a.added===latest).area].country
   focusOn(points.filter(p=>p.country===key),9,animate)
  }else focusOn(points,10,animate)
 }

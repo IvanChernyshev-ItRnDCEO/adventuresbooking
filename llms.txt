@@ -12,6 +12,14 @@
 - [Turkey (ru)](https://adventuresbooking.com/ru/turkey/)
 - [Turkey (de)](https://adventuresbooking.com/de/turkey/)
 - [Turkey (ar)](https://adventuresbooking.com/ar/turkey/)
+- [Thailand (en)](https://adventuresbooking.com/thailand/)
+- [Thailand (ru)](https://adventuresbooking.com/ru/thailand/)
+- [Thailand (ar)](https://adventuresbooking.com/ar/thailand/)
+- [Egypt (en)](https://adventuresbooking.com/egypt/)
+- [Egypt (ru)](https://adventuresbooking.com/ru/egypt/)
+- [Egypt (de)](https://adventuresbooking.com/de/egypt/)
+- [Vietnam (en)](https://adventuresbooking.com/vietnam/)
+- [Vietnam (ru)](https://adventuresbooking.com/ru/vietnam/)
 
 ## Planning data
 - [Activity ideas and questions](https://adventuresbooking.com/activities.json): Read-only editorial content.

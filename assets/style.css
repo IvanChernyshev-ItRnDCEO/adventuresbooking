@@ -471,3 +471,5 @@ html:not(.js) [data-copy-entry]{display:none}
  .operator .btn{width:100%}
  .oplinks{justify-content:center}
 }
+.country-links .guide-links{display:flex;align-items:center;gap:6px;max-width:100%;flex-wrap:wrap}
+.guide-links a[lang]{padding:8px 4px;font-size:14px}

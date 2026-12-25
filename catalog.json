@@ -36,6 +36,126 @@
       "lon": -85.8411,
       "precision": "locality",
       "country": "CR"
+    },
+    "fethiye": {
+      "lat": 36.64038,
+      "lon": 29.12758,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "side": {
+      "lat": 36.76667,
+      "lon": 31.38889,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "kalkan": {
+      "lat": 36.2651,
+      "lon": 29.41369,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "dalyan": {
+      "lat": 36.83429,
+      "lon": 28.6446,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "bitez": {
+      "lat": 37.04436,
+      "lon": 27.39333,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "kata": {
+      "lat": 7.82125,
+      "lon": 98.30703,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "ko-lanta": {
+      "lat": 7.53362,
+      "lon": 99.08647,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "phi-phi-don": {
+      "lat": 7.74044,
+      "lon": 98.772,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "pattaya": {
+      "lat": 12.93333,
+      "lon": 100.88333,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "bangkok": {
+      "lat": 13.75398,
+      "lon": 100.50144,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "hurghada": {
+      "lat": 27.25738,
+      "lon": 33.81291,
+      "precision": "locality",
+      "country": "EG"
+    },
+    "el-gouna": {
+      "lat": 27.39417,
+      "lon": 33.67825,
+      "precision": "locality",
+      "country": "EG"
+    },
+    "dahab": {
+      "lat": 28.48208,
+      "lon": 34.49505,
+      "precision": "locality",
+      "country": "EG"
+    },
+    "sharm-el-sheikh": {
+      "lat": 27.91582,
+      "lon": 34.32995,
+      "precision": "locality",
+      "country": "EG"
+    },
+    "marsa-alam": {
+      "lat": 25.06305,
+      "lon": 34.89005,
+      "precision": "locality",
+      "country": "EG"
+    },
+    "nha-trang": {
+      "lat": 12.24507,
+      "lon": 109.19432,
+      "precision": "locality",
+      "country": "VN"
+    },
+    "mui-ne": {
+      "lat": 10.93314,
+      "lon": 108.28327,
+      "precision": "locality",
+      "country": "VN"
+    },
+    "da-nang": {
+      "lat": 16.06778,
+      "lon": 108.22083,
+      "precision": "locality",
+      "country": "VN"
+    },
+    "phu-quoc": {
+      "lat": 10.22409,
+      "lon": 103.97156,
+      "precision": "locality",
+      "country": "VN"
+    },
+    "cam-ranh": {
+      "lat": 11.92144,
+      "lon": 109.15913,
+      "precision": "locality",
+      "country": "VN"
     }
   },
   "purpose": "planning_only",
@@ -49,6 +169,36 @@
   "booking": false,
   "payment": false,
   "provider_messaging": false,
+  "location_sources": [
+    {
+      "name": "GeoNames",
+      "url": "https://www.geonames.org/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Localized place names",
+      "area_ids": [
+        "fethiye",
+        "side",
+        "kalkan",
+        "dalyan",
+        "bitez",
+        "kata",
+        "ko-lanta",
+        "phi-phi-don",
+        "pattaya",
+        "bangkok",
+        "hurghada",
+        "el-gouna",
+        "dahab",
+        "sharm-el-sheikh",
+        "marsa-alam",
+        "nha-trang",
+        "mui-ne",
+        "da-nang",
+        "phu-quoc",
+        "cam-ranh"
+      ]
+    }
+  ],
   "usage": "Read the source for current terms. Null means unknown. Contact channels were listed on the provider site. No response or availability is implied. Ask the traveler before sharing any details. Monthly climate data is not a forecast or an instructor decision.",
   "records": [
     {
@@ -1196,6 +1346,1710 @@
       "climate": null,
       "added": "2026-12-21",
       "revision": "7450845d2228"
+    },
+    {
+      "id": "tr-fethiye-boat",
+      "country": "TR",
+      "area_id": "fethiye",
+      "category": "boat",
+      "route": "Fethiye harbour → Gulf islands",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-fethiye-boat",
+        "name": "Sky Star Paragliding",
+        "contact_page": "https://skystarparagliding.com/tour/12-islands-boat-trip/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "The 12 Islands by wooden gulet",
+          "description": "The gulet leaves Fethiye harbour and stops for swimming and lunch. You see some of the twelve islands from the deck without going ashore.",
+          "ask": "Which stops allow us to go ashore, and where does the transfer pick us up?",
+          "country": "Turkey",
+          "area": "Fethiye",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/turkey/#tr-fethiye-boat"
+        },
+        "ru": {
+          "name": "«12 островов» на деревянной гулете",
+          "description": "Гулета выходит из гавани Фетхие. По пути делают остановки для купания и обеда. Часть островов вы увидите только с палубы.",
+          "ask": "На каких остановках можно сойти на берег и откуда забирает трансфер?",
+          "country": "Турция",
+          "area": "Фетхие",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-fethiye-boat"
+        },
+        "de": {
+          "name": "Mit der Gulet zu den zwölf Inseln",
+          "description": "Die Gulet fährt im Hafen von Fethiye ab. Unterwegs gibt es Badepausen und Mittagessen. Einige Inseln siehst du nur vom Deck aus.",
+          "ask": "Wo können wir an Land gehen und wo holt uns der Transfer ab?",
+          "country": "Türkei",
+          "area": "Fethiye",
+          "activity_type": "Bootstouren",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-fethiye-boat"
+        },
+        "ar": {
+          "name": "رحلة الجزر الاثنتي عشرة على متن مركب خشبي",
+          "description": "ينطلق المركب من ميناء فتحية ويتوقف للسباحة والغداء. ستشاهد بعض الجزر من سطح المركب فقط.",
+          "ask": "في أي محطات يمكننا النزول إلى البر ومن أين تقلنا سيارة النقل؟",
+          "country": "تركيا",
+          "area": "فتحية",
+          "activity_type": "رحلات بالقارب",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-fethiye-boat"
+        }
+      },
+      "source": {
+        "url": "https://skystarparagliding.com/tour/12-islands-boat-trip/",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/fetkhie-turtsiya/",
+        "area": "Fethiye",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "db11cc6a6640"
+    },
+    {
+      "id": "tr-side-boat",
+      "country": "TR",
+      "area_id": "side",
+      "category": "boat",
+      "route": "Side coast",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-side-boat",
+        "name": "Side Boat Rental",
+        "contact_page": "https://sideboatrental.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Private sunset cruise in Side",
+          "description": "The private evening trip includes swimming stops and a meal aboard the yacht. The operator also runs a shared sunset cruise with different conditions.",
+          "ask": "Is the quote for the entire yacht, and when do we board on our date?",
+          "country": "Turkey",
+          "area": "Side",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/turkey/#tr-side-boat"
+        },
+        "ru": {
+          "name": "Закат на частной яхте в Сиде",
+          "description": "Вечерняя прогулка для своей компании включает остановки для купания и ужин на борту. У организатора есть и сборный рейс на закате с другими условиями.",
+          "ask": "Цена указана за всю яхту и во сколько посадка на нашу дату?",
+          "country": "Турция",
+          "area": "Сиде",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-side-boat"
+        },
+        "de": {
+          "name": "Private Abendfahrt vor Side",
+          "description": "Bei der privaten Abendfahrt sind Badepausen und Essen an Bord vorgesehen. Für die gemeinsame Tour zum Sonnenuntergang gelten andere Bedingungen.",
+          "ask": "Gilt der Preis für die ganze Yacht und wann gehen wir an unserem Termin an Bord?",
+          "country": "Türkei",
+          "area": "Side",
+          "activity_type": "Bootstouren",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-side-boat"
+        },
+        "ar": {
+          "name": "جولة خاصة عند الغروب في سيده",
+          "description": "تشمل الجولة المسائية الخاصة توقفات للسباحة ووجبة على اليخت. ولدى المنظم أيضاً رحلة مشتركة وقت الغروب بشروط مختلفة.",
+          "ask": "هل السعر لليخت بأكمله ومتى نصعد على متنه في اليوم الذي اخترناه؟",
+          "country": "تركيا",
+          "area": "سيده",
+          "activity_type": "رحلات بالقارب",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-side-boat"
+        }
+      },
+      "source": {
+        "url": "https://sideboatrental.com/",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/side-turtsiya/",
+        "area": "Side",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "cbbaead9a9e4"
+    },
+    {
+      "id": "tr-kalkan-boat",
+      "country": "TR",
+      "area_id": "kalkan",
+      "category": "boat",
+      "route": "Kalkan harbour → Frenk Bay",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-kalkan-boat",
+        "name": "Yıldız Boats",
+        "contact_page": "https://www.yildizboat.com/tours-services/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Day cruise to the coves of Kalkan",
+          "description": "The boat leaves at 10 am and returns around 5.30 to 6 pm. A ladder goes down at swim stops, starting at Frenk Bay.",
+          "ask": "Which Yıldız boat should we look for at the harbour?",
+          "country": "Turkey",
+          "area": "Kalkan",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/turkey/#tr-kalkan-boat"
+        },
+        "ru": {
+          "name": "День в бухтах Калкана",
+          "description": "Выход из гавани в 10 утра, возвращение примерно с 17:30 до 18:00. На остановках в воду спускают трап. Первая бухта по маршруту — Френк.",
+          "ask": "Какую из лодок Yıldız нам искать в гавани?",
+          "country": "Турция",
+          "area": "Калкан",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-kalkan-boat"
+        },
+        "de": {
+          "name": "Tagesfahrt durch die Buchten von Kalkan",
+          "description": "Abfahrt um 10 Uhr, Rückkehr gegen 17.30 bis 18 Uhr. Bei den Badestopps wird eine Leiter herabgelassen. Der erste Halt ist in der Frenk-Bucht.",
+          "ask": "Nach welchem Yıldız-Boot sollen wir im Hafen Ausschau halten?",
+          "country": "Türkei",
+          "area": "Kalkan",
+          "activity_type": "Bootstouren",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-kalkan-boat"
+        },
+        "ar": {
+          "name": "رحلة نهارية إلى خلجان كالكان",
+          "description": "ينطلق القارب في العاشرة صباحاً ويعود بين الخامسة والنصف والسادسة مساءً تقريباً. ينزل الطاقم سلماً للسباحة، وأول توقف في خليج فرنك.",
+          "ask": "عن أي قارب من قوارب يلدز نبحث في الميناء؟",
+          "country": "تركيا",
+          "area": "كالكان",
+          "activity_type": "رحلات بالقارب",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-kalkan-boat"
+        }
+      },
+      "source": {
+        "url": "https://www.yildizboat.com/tours-services/",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-25",
+      "revision": "ce2da11cc743"
+    },
+    {
+      "id": "tr-dalyan-boat",
+      "country": "TR",
+      "area_id": "dalyan",
+      "category": "boat",
+      "route": "Dalyan Canal → Ekincik Bay",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-dalyan-boat",
+        "name": "Dejavu Boat",
+        "contact_page": "https://www.dejavuboat.com/en/tur-rotasi",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "From the river to Ekincik Bay",
+          "description": "The 10 am boat passes the rock tombs on the way out to sea. If conditions rule out swimming at Caves Bay, the crew offers a photo stop instead.",
+          "ask": "Which bays are on the route that day, and when do we return to Dalyan?",
+          "country": "Turkey",
+          "area": "Dalyan",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/turkey/#tr-dalyan-boat"
+        },
+        "ru": {
+          "name": "Из Дальяна в бухту Экинджик",
+          "description": "Лодка выходит в 10 утра и идёт мимо скальных гробниц к морю. Если в бухте Пещер нельзя купаться, экипаж предлагает остановку для фотографий.",
+          "ask": "Какие бухты будут в маршруте в этот день и когда вернёмся в Дальян?",
+          "country": "Турция",
+          "area": "Дальян",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-dalyan-boat"
+        },
+        "de": {
+          "name": "Vom Fluss zur Bucht von Ekincik",
+          "description": "Um 10 Uhr geht es an den Felsengräbern vorbei aufs Meer. Falls die Bedingungen in der Höhlenbucht kein Baden erlauben, gibt es dort einen Fotostopp.",
+          "ask": "Welche Buchten sind an diesem Tag geplant und wann kommen wir zurück nach Dalyan?",
+          "country": "Türkei",
+          "area": "Dalyan",
+          "activity_type": "Bootstouren",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-dalyan-boat"
+        },
+        "ar": {
+          "name": "من داليان إلى خليج إكينجيك",
+          "description": "يمر القارب في العاشرة صباحاً بالمقابر الصخرية في طريقه إلى البحر. إذا تعذرت السباحة في خليج الكهوف، يتوقف القارب لالتقاط الصور.",
+          "ask": "ما الخلجان التي سنزورها في ذلك اليوم ومتى نعود إلى داليان؟",
+          "country": "تركيا",
+          "area": "داليان",
+          "activity_type": "رحلات بالقارب",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-dalyan-boat"
+        }
+      },
+      "source": {
+        "url": "https://www.dejavuboat.com/en/tur-rotasi",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-25",
+      "revision": "37919d87cac4"
+    },
+    {
+      "id": "tr-bitez-boat",
+      "country": "TR",
+      "area_id": "bitez",
+      "category": "boat",
+      "route": "Bitez pier → Bodrum bays",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-bitez-boat",
+        "name": "Exen Tourism",
+        "contact_page": "https://www.exentourism.com/en/bodrum-private-daily-boat-charter/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Private charter from Bitez",
+          "description": "Bitez is one of several piers available for this charter. Choose a gulet or a yacht and agree on the timetable before you head to the waterfront.",
+          "ask": "Can you confirm both departure and return at Bitez pier for our boat?",
+          "country": "Turkey",
+          "area": "Bitez",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/turkey/#tr-bitez-boat"
+        },
+        "ru": {
+          "name": "Частная прогулка из Битеза",
+          "description": "Битез — один из возможных причалов для этой прогулки. Можно выбрать гулету или яхту и согласовать время выхода с организатором.",
+          "ask": "Сможем ли мы и выйти, и вернуться к причалу Битеза на выбранном судне?",
+          "country": "Турция",
+          "area": "Битез",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-bitez-boat"
+        },
+        "de": {
+          "name": "Privater Bootsausflug ab Bitez",
+          "description": "Bitez ist einer von mehreren möglichen Abfahrtsorten. Wähle eine Gulet oder eine Yacht und vereinbare die Abfahrtszeit vor dem Weg zum Hafen.",
+          "ask": "Können wir mit diesem Boot in Bitez starten und zum selben Anleger zurückkehren?",
+          "country": "Türkei",
+          "area": "Bitez",
+          "activity_type": "Bootstouren",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-bitez-boat"
+        },
+        "ar": {
+          "name": "جولة بحرية خاصة من بيتيز",
+          "description": "بيتيز أحد الأرصفة المتاحة لهذه الرحلة. اختر مركباً خشبياً أو يختاً واتفق مع المنظم على موعد الانطلاق قبل التوجه إلى الساحل.",
+          "ask": "هل يمكننا الانطلاق والعودة إلى رصيف بيتيز على القارب الذي اخترناه؟",
+          "country": "تركيا",
+          "area": "بيتيز",
+          "activity_type": "رحلات بالقارب",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-bitez-boat"
+        }
+      },
+      "source": {
+        "url": "https://www.exentourism.com/en/bodrum-private-daily-boat-charter/",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "regional",
+        "url": "https://tourismclimate.com/klimat/mesta/bodrum-turtsiya/",
+        "area": "Bodrum",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "4546e10ea45d"
+    },
+    {
+      "id": "th-kata-surf",
+      "country": "TH",
+      "area_id": "kata",
+      "category": "surf",
+      "route": "Kata Beach",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-kata-surf",
+        "name": "Kata Surf Limited",
+        "contact_page": "https://www.katasurflimited.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "First surf lesson at Kata Beach",
+          "description": "The beach school offers private and group lessons for beginners. Board rental is also available for people who want to practise independently.",
+          "ask": "How many students share an instructor and is board hire included?",
+          "country": "Thailand",
+          "area": "Kata, Phuket",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/thailand/#th-kata-surf"
+        },
+        "ru": {
+          "name": "Первый урок сёрфинга на Кате",
+          "description": "На пляже Ката новичков учат индивидуально и в группе. Если вы уже катаетесь самостоятельно, в школе можно арендовать доску.",
+          "ask": "Сколько учеников приходится на инструктора и входит ли доска в стоимость урока?",
+          "country": "Таиланд",
+          "area": "Ката, Пхукет",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-kata-surf"
+        },
+        "ar": {
+          "name": "أول درس لركوب الأمواج في كاتا",
+          "description": "تقدم المدرسة على الشاطئ دروساً فردية وجماعية للمبتدئين. ويمكن لمن يفضل التدريب بمفرده استئجار لوح.",
+          "ask": "كم متدرباً يشرف عليهم المدرب وهل يشمل سعر الدرس استئجار اللوح؟",
+          "country": "تايلاند",
+          "area": "كاتا، بوكيت",
+          "activity_type": "دروس ركوب الأمواج",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-kata-surf"
+        }
+      },
+      "source": {
+        "url": "https://www.katasurflimited.com/",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "regional",
+        "url": "https://tourismclimate.com/klimat/mesta/pkhuket-tailand/",
+        "area": "Phuket",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "f173333a81f9"
+    },
+    {
+      "id": "th-ko-lanta-dive",
+      "country": "TH",
+      "area_id": "ko-lanta",
+      "category": "dive",
+      "route": "Ko Lanta → local dive sites",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-ko-lanta-dive",
+        "name": "Andaman Dive Adventure",
+        "contact_page": "https://andamandiveadventure.com/product/try-dive/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": {
+        "minimum_years": 10
+      },
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Two introductory dives from Ko Lanta",
+          "description": "The boat day includes two dives and equipment. The centre lists a short preparation session the day before. Marine park fees are extra.",
+          "ask": "When is the preparation session and is there a pickup from our hotel?",
+          "country": "Thailand",
+          "area": "Ko Lanta",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/thailand/#th-ko-lanta-dive"
+        },
+        "ru": {
+          "name": "Два пробных погружения с Ко Ланты",
+          "description": "В программу на лодке входят два погружения и снаряжение. Школа указывает короткое подготовительное занятие накануне. Вход в морской парк оплачивается отдельно.",
+          "ask": "Во сколько нужно прийти на подготовку и есть ли трансфер из нашего отеля?",
+          "country": "Таиланд",
+          "area": "Ко Ланта",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-ko-lanta-dive"
+        },
+        "ar": {
+          "name": "غوصتان للمبتدئين من كو لانتا",
+          "description": "يشمل يوم القارب غوصتين والمعدات. يذكر المركز جلسة تحضيرية قصيرة في اليوم السابق. رسوم دخول المحمية البحرية منفصلة.",
+          "ask": "متى تبدأ الجلسة التحضيرية وهل تتوفر خدمة النقل من فندقنا؟",
+          "country": "تايلاند",
+          "area": "كو لانتا",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-ko-lanta-dive"
+        }
+      },
+      "source": {
+        "url": "https://andamandiveadventure.com/product/try-dive/",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level",
+          "age_policy"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/ko-lanta-tailand/",
+        "area": "Ko Lanta",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "a12f31728490"
+    },
+    {
+      "id": "th-phi-phi-don-dive",
+      "country": "TH",
+      "area_id": "phi-phi-don",
+      "category": "dive",
+      "route": "Loh Dalum Bay, Phi Phi Don",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-phi-phi-don-dive",
+        "name": "Blue View Divers",
+        "contact_page": "https://blueviewdivers.com/tour/discover-scuba-diving/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Try diving in a small group",
+          "description": "Blue View Divers takes up to two students per instructor. The centre overlooks Loh Dalum Bay and offers a short online introduction before the practical session.",
+          "ask": "Do we need to check in on the island the evening before the dive?",
+          "country": "Thailand",
+          "area": "Phi Phi Don",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/thailand/#th-phi-phi-don-dive"
+        },
+        "ru": {
+          "name": "Пробное погружение в мини-группе",
+          "description": "У одного инструктора занимаются максимум два ученика. Центр расположен у бухты Ло-Далум. Короткую вводную часть можно пройти онлайн до практики.",
+          "ask": "Нужно ли зарегистрироваться на острове вечером накануне погружения?",
+          "country": "Таиланд",
+          "area": "Пхи-Пхи-Дон",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-phi-phi-don-dive"
+        },
+        "ar": {
+          "name": "تجربة الغوص في مجموعة صغيرة",
+          "description": "يرافق كل مدرب متدربين اثنين كحد أقصى. يطل المركز على خليج لو دالوم ويمكن إتمام مقدمة قصيرة عبر الإنترنت قبل التدريب العملي.",
+          "ask": "هل يلزم تسجيل الحضور في الجزيرة مساء اليوم السابق للغوص؟",
+          "country": "تايلاند",
+          "area": "في في دون",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-phi-phi-don-dive"
+        }
+      },
+      "source": {
+        "url": "https://blueviewdivers.com/tour/discover-scuba-diving/",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-25",
+      "revision": "0e8b476aea32"
+    },
+    {
+      "id": "th-pattaya-dive",
+      "country": "TH",
+      "area_id": "pattaya",
+      "category": "dive",
+      "route": "Pattaya → island beaches",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-pattaya-dive",
+        "name": "Real Divers",
+        "contact_page": "https://www.real-divers.com/diving-courses-pattaya-thailand/discover-scuba-diving-pattaya/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "First dive off Pattaya by speedboat",
+          "description": "Real Divers takes beginners by speedboat to a beach on one of the islands. You put on your scuba gear in shallow water before the dive.",
+          "ask": "Does this trip include one dive or two?",
+          "country": "Thailand",
+          "area": "Pattaya",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/thailand/#th-pattaya-dive"
+        },
+        "ru": {
+          "name": "Первое погружение у островов Паттайи",
+          "description": "Из Паттайи на скоростном катере отправляются к одному из островов. У берега на мелководье новички надевают снаряжение и готовятся к первому погружению.",
+          "ask": "В выбранную поездку входит одно погружение или два?",
+          "country": "Таиланд",
+          "area": "Паттайя",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-pattaya-dive"
+        },
+        "ar": {
+          "name": "أول غوصة قبالة باتايا",
+          "description": "ينقل قارب سريع المبتدئين إلى شاطئ إحدى الجزر، حيث يرتدون معدات الغوص في المياه الضحلة قبل الغوصة الأولى.",
+          "ask": "هل تشمل الرحلة غوصة واحدة أم غوصتين؟",
+          "country": "تايلاند",
+          "area": "باتايا",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-pattaya-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.real-divers.com/diving-courses-pattaya-thailand/discover-scuba-diving-pattaya/",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/pattayya-tailand/",
+        "area": "Pattaya",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "be3f470e2c06"
+    },
+    {
+      "id": "th-bangkok-boat",
+      "country": "TH",
+      "area_id": "bangkok",
+      "category": "boat",
+      "route": "Wat Yannawa Pier → Chao Phraya",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-bangkok-boat",
+        "name": "Pandan Tour",
+        "contact_page": "https://www.thaicanaltours.com/night-longtail",
+        "channels": [
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 90
+      },
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Evening longtail boat ride in Bangkok",
+          "description": "Meet at Wat Yannawa Pier near Saphan Taksin. The longtail boat spends 90 minutes on the Chao Phraya without entering the canals.",
+          "ask": "Which departures are shared and which are private?",
+          "country": "Thailand",
+          "area": "Bangkok",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/thailand/#th-bangkok-boat"
+        },
+        "ru": {
+          "name": "Вечерняя прогулка по Чаупхрае в Бангкоке",
+          "description": "Встреча на причале у храма Ват Яннава рядом со станцией Сапхан Таксин. Полтора часа на традиционной длиннохвостой лодке по реке без захода в каналы.",
+          "ask": "В какое время можно присоединиться к группе, а когда лодку арендуют целиком?",
+          "country": "Таиланд",
+          "area": "Бангкок",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-bangkok-boat"
+        },
+        "ar": {
+          "name": "جولة مسائية بالقارب في بانكوك",
+          "description": "تبدأ الرحلة عند رصيف وات ياناوا قرب محطة سافان تاكسين. يبحر القارب طويل الذيل على نهر تشاو فرايا لمدة ٩٠ دقيقة دون دخول القنوات.",
+          "ask": "ما مواعيد الرحلات الجماعية والرحلات الخاصة؟",
+          "country": "تايلاند",
+          "area": "بانكوك",
+          "activity_type": "رحلات بالقارب",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-bangkok-boat"
+        }
+      },
+      "source": {
+        "url": "https://www.thaicanaltours.com/night-longtail",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "duration"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/bangkok-tailand/",
+        "area": "Bangkok",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "108c66fd31cc"
+    },
+    {
+      "id": "eg-hurghada-dive",
+      "country": "EG",
+      "area_id": "hurghada",
+      "category": "dive",
+      "route": "Hurghada → Red Sea",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-hurghada-dive",
+        "name": "Diving Around",
+        "contact_page": "https://divingaround.com/",
+        "channels": [
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Introductory diving day in Hurghada",
+          "description": "Diving Around offers a day on the Red Sea for first-time divers. An instructor accompanies you underwater. No diving certificate is required.",
+          "ask": "How many dives are included and how long is each one?",
+          "country": "Egypt",
+          "area": "Hurghada",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/egypt/#eg-hurghada-dive"
+        },
+        "ru": {
+          "name": "Первое погружение с инструктором в Хургаде",
+          "description": "Однодневная поездка по Красному морю подходит для первого знакомства с дайвингом. Под воду спускаются с инструктором. Сертификат не нужен.",
+          "ask": "Сколько раз за день можно погрузиться и сколько длится каждое погружение?",
+          "country": "Египет",
+          "area": "Хургада",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-hurghada-dive"
+        },
+        "de": {
+          "name": "Schnuppertauchtag in Hurghada",
+          "description": "Diving Around bietet einen Tag am Roten Meer für Einsteiger an. Ein Tauchlehrer begleitet Sie unter Wasser. Ein Tauchschein ist dafür nicht erforderlich.",
+          "ask": "Wie viele Tauchgänge sind vorgesehen und wie lange dauern sie jeweils?",
+          "country": "Ägypten",
+          "area": "Hurghada",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-hurghada-dive"
+        }
+      },
+      "source": {
+        "url": "https://divingaround.com/",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/khurgada-egipet/",
+        "area": "Hurghada",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "cffb1e10295d"
+    },
+    {
+      "id": "eg-el-gouna-dive",
+      "country": "EG",
+      "area_id": "el-gouna",
+      "category": "dive",
+      "route": "El Gouna → reef by boat",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-el-gouna-dive",
+        "name": "Blue Brothers Diving",
+        "contact_page": "https://bluebrothersdiving.com/courses/introduction-dive",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": {
+        "minimum_years": 10
+      },
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Two introductory dives from El Gouna",
+          "description": "The boat trip is open to beginners aged ten and up. Each dive lasts about half an hour. Blue Brothers provides the equipment. Lunch costs extra.",
+          "ask": "Can you arrange pickup from our hotel in El Gouna?",
+          "country": "Egypt",
+          "area": "El Gouna",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/egypt/#eg-el-gouna-dive"
+        },
+        "ru": {
+          "name": "Два пробных погружения из Эль-Гуны",
+          "description": "На катере выходят в море и дважды погружаются примерно на полчаса. Участвовать можно с десяти лет. Снаряжение входит в стоимость, обед оплачивают отдельно.",
+          "ask": "Возможен ли трансфер из нашего отеля в Эль-Гуне?",
+          "country": "Египет",
+          "area": "Эль-Гуна",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-el-gouna-dive"
+        },
+        "de": {
+          "name": "Zwei Schnuppertauchgänge ab El Gouna",
+          "description": "Auf dem Bootsausflug machen Anfänger ab zehn Jahren zwei Tauchgänge von je etwa 30 Minuten. Die Ausrüstung ist inklusive, das Mittagessen kostet extra.",
+          "ask": "Bieten Sie eine Abholung von unserem Hotel in El Gouna an?",
+          "country": "Ägypten",
+          "area": "El Gouna",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-el-gouna-dive"
+        }
+      },
+      "source": {
+        "url": "https://bluebrothersdiving.com/courses/introduction-dive",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level",
+          "age_policy"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/el-guna-egipet/",
+        "area": "El Gouna",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "7290ac7f28ce"
+    },
+    {
+      "id": "eg-dahab-dive",
+      "country": "EG",
+      "area_id": "dahab",
+      "category": "dive",
+      "route": "Dahab → shallow water → open water",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-dahab-dive",
+        "name": "Bedouin Divers Dahab",
+        "contact_page": "https://www.bedouindiversdahab.com/discover-scuba.html",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Half-day introduction to diving in Dahab",
+          "description": "Start with a short training video and get your equipment ready. You practise in the shallows before moving into open water with your instructor.",
+          "ask": "Where do we meet and when should we expect to be back?",
+          "country": "Egypt",
+          "area": "Dahab",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/egypt/#eg-dahab-dive"
+        },
+        "ru": {
+          "name": "Знакомство с дайвингом в Дахабе за полдня",
+          "description": "В начале занятия смотрят короткое учебное видео и готовят снаряжение. После упражнений на мелководье инструктор сопровождает вас на открытой воде.",
+          "ask": "Где встречаемся и к какому часу вернёмся?",
+          "country": "Египет",
+          "area": "Дахаб",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-dahab-dive"
+        },
+        "de": {
+          "name": "Ein halber Tag Schnuppertauchen in Dahab",
+          "description": "Nach einem kurzen Lehrvideo bereiten Sie die Ausrüstung vor. Die ersten Übungen finden im flachen Wasser statt. Danach geht es mit dem Tauchlehrer ins Freiwasser.",
+          "ask": "Wo ist der Treffpunkt und wann sind wir wieder zurück?",
+          "country": "Ägypten",
+          "area": "Dahab",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-dahab-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.bedouindiversdahab.com/discover-scuba.html",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/dakhab-egipet/",
+        "area": "Dahab",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "6768482edd84"
+    },
+    {
+      "id": "eg-sharm-el-sheikh-dive",
+      "country": "EG",
+      "area_id": "sharm-el-sheikh",
+      "category": "dive",
+      "route": "Sharm el-Sheikh → Tiran reefs",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-sharm-el-sheikh-dive",
+        "name": "Sheikh Coast Diving Center",
+        "contact_page": "https://www.sheikhcoast.com/en/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Diving trip to the reefs of Tiran",
+          "description": "The boat takes divers and snorkellers to the waters around Tiran Island. The crew chooses the reefs according to sea conditions and the experience of the group.",
+          "ask": "Which certification do divers need and what is the fare for snorkellers?",
+          "country": "Egypt",
+          "area": "Sharm el-Sheikh",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/egypt/#eg-sharm-el-sheikh-dive"
+        },
+        "ru": {
+          "name": "Из Шарм-эш-Шейха к рифам Тирана",
+          "description": "Из Шарм-эш-Шейха к острову Тиран можно отправиться с аквалангом или с маской и трубкой. Команда выбирает рифы с учётом волнения на море и опыта группы.",
+          "ask": "Какой сертификат нужен для дайвинга и сколько стоит поездка с маской и трубкой?",
+          "country": "Египет",
+          "area": "Шарм-эш-Шейх",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-sharm-el-sheikh-dive"
+        },
+        "de": {
+          "name": "Tauchausflug zu den Riffen von Tiran",
+          "description": "Taucher und Schnorchler fahren von Scharm El-Scheich zu den Riffen rund um die Insel Tiran. Die Auswahl der Tauchplätze hängt vom Seegang und der Erfahrung der Gruppe ab.",
+          "ask": "Welcher Tauchschein ist erforderlich und was kostet die Fahrt für Schnorchler?",
+          "country": "Ägypten",
+          "area": "Scharm El-Scheich",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-sharm-el-sheikh-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.sheikhcoast.com/en/",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/sharm-el-sheykh-egipet/",
+        "area": "Sharm el-Sheikh",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "3802239fd69c"
+    },
+    {
+      "id": "eg-marsa-alam-dive",
+      "country": "EG",
+      "area_id": "marsa-alam",
+      "category": "dive",
+      "route": "Marsa Alam → Marsa Tondoba",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-marsa-alam-dive",
+        "name": "Deep South Divers",
+        "contact_page": "https://deepsouthdiverseg.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Shore diving in Marsa Tondoba Bay",
+          "description": "The dive site is in a bay about 14 km south of Marsa Alam. You enter the water from the beach with a guide from Deep South Divers.",
+          "ask": "Do we meet at the bay or is there a transfer from Marsa Alam?",
+          "country": "Egypt",
+          "area": "Marsa Alam",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/egypt/#eg-marsa-alam-dive"
+        },
+        "ru": {
+          "name": "Погружение с берега в бухте Марса-Тондоба",
+          "description": "К месту погружения в бухте примерно в 14 км к югу от Марса-Алама подходят по берегу. В воду заходят с пляжа вместе с гидом Deep South Divers.",
+          "ask": "Встреча в самой бухте или есть трансфер из Марса-Алама?",
+          "country": "Египет",
+          "area": "Марса-Алам",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-marsa-alam-dive"
+        },
+        "de": {
+          "name": "Landtauchgang in der Bucht Marsa Tondoba",
+          "description": "Die Bucht liegt etwa 14 km südlich von Marsa Alam. Mit einem Guide von Deep South Divers steigen Sie direkt vom Strand aus ins Wasser.",
+          "ask": "Treffen wir uns an der Bucht oder gibt es einen Transfer ab Marsa Alam?",
+          "country": "Ägypten",
+          "area": "Marsa Alam",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-marsa-alam-dive"
+        }
+      },
+      "source": {
+        "url": "https://deepsouthdiverseg.com/",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/marsa-alam-egipet/",
+        "area": "Marsa Alam",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "1f8215bf86ed"
+    },
+    {
+      "id": "vn-nha-trang-dive",
+      "country": "VN",
+      "area_id": "nha-trang",
+      "category": "dive",
+      "route": "Nha Trang → dive sites by boat",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-nha-trang-dive",
+        "name": "Vietnam Active",
+        "contact_page": "https://vietnamactive.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Boat dives for certified divers in Nha Trang",
+          "description": "Vietnam Active runs small-group boat dives for divers who already hold a certificate. Dive equipment is included in the outing.",
+          "ask": "Is Hon Mun on the route for our date and which certification is required?",
+          "country": "Vietnam",
+          "area": "Nha Trang",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/vietnam/#vn-nha-trang-dive"
+        },
+        "ru": {
+          "name": "Дайвинг с катера в Нячанге для дайверов с сертификатом",
+          "description": "Для выхода в море с Vietnam Active уже нужен сертификат дайвера. Погружаются с катера небольшими группами. Снаряжение входит в стоимость.",
+          "ask": "Планируется ли в наш день выход к острову Хонмун и какой уровень сертификата нужен?",
+          "country": "Вьетнам",
+          "area": "Нячанг",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-nha-trang-dive"
+        }
+      },
+      "source": {
+        "url": "https://vietnamactive.com/",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/nyachang-v-etnam/",
+        "area": "Nha Trang",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "8068366dd3e5"
+    },
+    {
+      "id": "vn-mui-ne-kite",
+      "country": "VN",
+      "area_id": "mui-ne",
+      "category": "kite",
+      "route": "Mui Ne beach",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-mui-ne-kite",
+        "name": "Mui Ne Kitesurf School",
+        "contact_page": "https://www.muinekitesurfschool.com/lessons",
+        "channels": [
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 120
+      },
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Two-hour introduction to kitesurfing in Mui Ne",
+          "description": "Spend two hours learning to control a kite on the beach. The school also offers a separate five-hour beginner course.",
+          "ask": "How much time will I have on the kite in a group lesson compared with a private lesson?",
+          "country": "Vietnam",
+          "area": "Mui Ne",
+          "activity_type": "Kitesurfing",
+          "url": "https://adventuresbooking.com/vietnam/#vn-mui-ne-kite"
+        },
+        "ru": {
+          "name": "Первое занятие по кайтсёрфингу в Муйне",
+          "description": "На вводном занятии два часа учатся управлять кайтом на пляже. Для тех, кто хочет продолжить, у школы есть отдельный пятичасовой курс для начинающих.",
+          "ask": "Сколько времени я буду управлять кайтом сам в группе и на индивидуальном занятии?",
+          "country": "Вьетнам",
+          "area": "Муйне",
+          "activity_type": "Кайтсёрфинг",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-mui-ne-kite"
+        }
+      },
+      "source": {
+        "url": "https://www.muinekitesurfschool.com/lessons",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-25",
+      "revision": "55f3ad6b9012"
+    },
+    {
+      "id": "vn-da-nang-surf",
+      "country": "VN",
+      "area_id": "da-nang",
+      "category": "surf",
+      "route": "Da Nang · My Khe Beach",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-da-nang-surf",
+        "name": "Wave Riders Surf School",
+        "contact_page": "https://www.waveriderssurfschool.com/",
+        "channels": [
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 90
+      },
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Surf lesson on My Khe Beach in Da Nang",
+          "description": "Wave Riders teaches children and adults on My Khe Beach. The 90-minute lesson includes a surfboard and instruction in English.",
+          "ask": "What is the minimum age and can a child take a private lesson?",
+          "country": "Vietnam",
+          "area": "Da Nang",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/vietnam/#vn-da-nang-surf"
+        },
+        "ru": {
+          "name": "Урок сёрфинга на пляже Микхе в Дананге",
+          "description": "На пляже Микхе школа Wave Riders проводит занятия для взрослых и детей. Урок длится полтора часа, инструктор говорит по-английски. Доску предоставляют.",
+          "ask": "С какого возраста принимают детей и можно ли взять для ребёнка отдельный урок?",
+          "country": "Вьетнам",
+          "area": "Дананг",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-da-nang-surf"
+        }
+      },
+      "source": {
+        "url": "https://www.waveriderssurfschool.com/",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "duration"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/danang-v-etnam/",
+        "area": "Da Nang",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "09ad964a7de6"
+    },
+    {
+      "id": "vn-phu-quoc-dive",
+      "country": "VN",
+      "area_id": "phu-quoc",
+      "category": "dive",
+      "route": "Phu Quoc · shallow water",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-phu-quoc-dive",
+        "name": "Vietnam Explorer Diving Center",
+        "contact_page": "https://vietnamexplorerdiving.com/discover-scuba-diving",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "First scuba dive on Phu Quoc",
+          "description": "No diving certificate is needed. The instructor explains the equipment and hand signals, then takes you into shallow water to practise.",
+          "ask": "Which side of the island suits the weather that day and where is pickup?",
+          "country": "Vietnam",
+          "area": "Phu Quoc",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/vietnam/#vn-phu-quoc-dive"
+        },
+        "ru": {
+          "name": "Первое погружение на Фукуоке",
+          "description": "Для первого погружения сертификат не нужен. Инструктор объясняет, как пользоваться снаряжением и понимать сигналы под водой. Первые упражнения проходят на мелководье.",
+          "ask": "На какой стороне острова планируется погружение с учётом погоды и откуда забирают участников?",
+          "country": "Вьетнам",
+          "area": "Фукуок",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-phu-quoc-dive"
+        }
+      },
+      "source": {
+        "url": "https://vietnamexplorerdiving.com/discover-scuba-diving",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/fukuok-v-etnam/",
+        "area": "Phu Quoc",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-25",
+      "revision": "266ae195100f"
+    },
+    {
+      "id": "vn-cam-ranh-kayak",
+      "country": "VN",
+      "area_id": "cam-ranh",
+      "category": "kayak",
+      "route": "Cam Ranh · Bai Dai Beach",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-cam-ranh-kayak",
+        "name": "The Empyrean Cam Ranh Beach Resort",
+        "contact_page": "https://theempyreancamranhresort.com/en/water-sports-activities",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-25",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Kayaking at Bai Dai Beach in Cam Ranh",
+          "description": "The Empyrean lists kayaking and stand-up paddleboarding at its beach in Cam Ranh. If you are staying elsewhere, check access with the resort before travelling.",
+          "ask": "Can visitors who are not staying at the resort use the kayaks and what equipment is provided?",
+          "country": "Vietnam",
+          "area": "Cam Ranh",
+          "activity_type": "Kayaking",
+          "url": "https://adventuresbooking.com/vietnam/#vn-cam-ranh-kayak"
+        },
+        "ru": {
+          "name": "Каяки на пляже Байзай в Камрани",
+          "description": "На пляже отеля The Empyrean в Камрани можно покататься на каяке или сапборде. Если вы живёте в другом месте, заранее уточните у отеля условия доступа.",
+          "ask": "Можно ли взять каяк без проживания в отеле и какое снаряжение выдают?",
+          "country": "Вьетнам",
+          "area": "Камрань",
+          "activity_type": "Каякинг",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-cam-ranh-kayak"
+        }
+      },
+      "source": {
+        "url": "https://theempyreancamranhresort.com/en/water-sports-activities",
+        "checked": "2026-12-25",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-25",
+      "revision": "3694505be7be"
     }
   ]
 }

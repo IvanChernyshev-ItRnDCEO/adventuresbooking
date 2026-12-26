@@ -22,7 +22,7 @@ function withPreference(link,lang){
 if(languagePicker && $('#home-language')){
   const url=new URL(location.href)
   const {languages,countries,categories,areas,trips}=JSON.parse($('#atlas-data').textContent)
-  const {words,paths}=JSON.parse($('#home-language').textContent)
+  const {words,paths,monthlyPicks,climateAreas}=JSON.parse($('#home-language').textContent)
   const lang=[url.searchParams.get('lang'),savedLanguage(),'en'].find(l=>languages.includes(l))
   languageIndex=languages.indexOf(lang)
   languagePicker.value=lang
@@ -86,12 +86,36 @@ if(languagePicker && $('#home-language')){
       if(count)count.textContent=local(['Activities','Занятий','Aktivitäten','الأنشطة'])+' · '+parseInt(count.textContent)
     }
     document.title='Adventures Booking | '+translate('Outdoor adventures')
-    $('[role=status]',$('.dirfilter')).firstChild.data=local(['Results','Найдено','Treffer','النتائج'])+' · '
+    $('.search-meta [role=status]').firstChild.data=local(['Results','Найдено','Treffer','النتائج'])+' · '
     const form=$('#builder').elements
     form.place.value=translate(form.place.value)
     form.language.value=local(['English','Русский','Deutsch','العربية'])
     form.ages.placeholder='8, 12'
   }
+  const month=$('#season-month')
+  const number=new Intl.NumberFormat(lang,{maximumFractionDigits:1})
+  const date=new Intl.DateTimeFormat(lang,{month:'long'})
+  monthlyPicks.forEach((_,i)=>month.add(new Option(date.format(new Date(2024,i,15)),i)))
+  month.selectedIndex=new Date().getMonth()
+  function updatePicks(){
+    const items=monthlyPicks[month.selectedIndex].map(({area,water,wind})=>{
+      const place=climateAreas[area]
+      const card=$('#season-item').content.firstElementChild.cloneNode(true)
+      card.hreflang=lang==='ru'||!place.en?'ru':'en'
+      card.href=place[card.hreflang]
+      $('h3',card).textContent=place.label[languageIndex]||place.label[0]
+      $('small',card).textContent=countries[place.country][languageIndex]+(card.hreflang===lang?'':' · '+card.hreflang.toUpperCase())
+      const [sea,breeze]=all('b',card)
+      sea.textContent=translate('Water')+' '+number.format(water)+' °C'
+      if(wind==null)breeze.parentElement.hidden=true
+      else breeze.textContent=translate('Daytime wind')+' '+number.format(wind)+' '+translate('km/h')
+      return card
+    })
+    $('#season-list').replaceChildren(...items)
+    $('.season-picks').hidden=!items.length
+  }
+  month.onchange=updatePicks
+  updatePicks()
 }
 
 // Keep the navigation language when only an English edition is available.
@@ -191,6 +215,13 @@ if ($('.dirfilter')) {
     }
   }
   if(lookup){
+    $('.search-meta').hidden=false
+    box.onsubmit=e=>{
+      e.preventDefault()
+      change()
+      $('#local-results').focus({preventScroll:true})
+      $('#local-results').scrollIntoView()
+    }
     lookup.oninput=change
     more.onclick=()=>{
       const next=limit
@@ -266,17 +297,51 @@ function initHome(){
   const hero=$('.hero'), locationLink=$('.lead [data-idea]')
   const motion=matchMedia('(prefers-reduced-motion: reduce)')
   const rotation=$('#rotation')
-  let playing=!motion.matches, timer, visible=true
+  const duration=8000
+  const progress=$('.slide-time div').animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration,fill:'both'})
+  let playing=!motion.matches,visible=true
+  // The winter feature opens first until the next editorial change.
+  const variant=new URL(location.href).searchParams.get('video')
+  const allowVideo=variant!=='0' && !motion.matches && !navigator.connection?.saveData &&
+    !['slow-2g','2g'].includes(navigator.connection?.effectiveType)
+  let clip,ready=false,current=0
+  function syncVideo(){
+    if(!allowVideo||!ready)return
+    if(current!==0 || !playing || !visible || document.hidden || document.querySelector('dialog[open]')){
+      clip?.pause()
+      return
+    }
+    if(!clip){
+      clip=document.createElement('video')
+      clip.muted=true
+      clip.playsInline=true
+      clip.setAttribute('aria-hidden','true')
+      clip.src='assets/video/'+(matchMedia('(max-width:700px)').matches?'ski-small':'ski')+'.mp4'
+      clip.onplaying=()=>clip.classList.toggle('show',current===0)
+      clip.onerror=()=>clip.classList.remove('show')
+      scene.after(clip)
+    }
+    if(!clip.ended && clip.paused)clip.play().catch(()=>clip.classList.remove('show'))
+  }
+  if(allowVideo){
+    const deferVideo=()=>setTimeout(()=>{ready=true;syncVideo()},350)
+    if(document.readyState==='complete')deferVideo()
+    else window.addEventListener('load',deferVideo,{once:true})
+  }
   function schedule(){
-    clearTimeout(timer)
     rotation.setAttribute('aria-label',translate(playing?'Pause slideshow':'Play slideshow'))
     hero.classList.toggle('paused',!playing)
-    if(!playing || document.hidden || !visible)return
-    timer=setTimeout(()=>{
-      if(!document.querySelector('dialog[open]') && !locationLink.matches(':hover'))showSlide(current+1)
-      schedule()
-    },8000)
+    if(!playing || document.hidden || !visible || document.querySelector('dialog[open]'))progress.pause()
+    else progress.play()
+    syncVideo()
   }
+  progress.onfinish=async()=>{
+    if(!playing)return
+    if(!locationLink.matches(':hover'))await showSlide(current+1)
+    progress.currentTime=0
+    schedule()
+  }
+  all('dialog').forEach(dialog=>dialog.addEventListener('close',schedule))
   function stop(){
     playing=false
     schedule()
@@ -289,7 +354,6 @@ function initHome(){
     visible=entry.isIntersecting
     schedule()
   }).observe(hero)
-  let current=0
   let change=0
   async function showSlide(index){
     current=(index+dots.length)%dots.length
@@ -302,6 +366,11 @@ function initHome(){
     image.src=`assets/photos/${photo}.webp`
     try { await image.decode() } catch { if(!image.naturalWidth)return }
     if(seq!==change)return
+    if(clip){
+      clip.classList.remove('show')
+      clip.pause()
+      clip.currentTime=0
+    }
     const previous=scene.lastElementChild
     scene.append(picture)
     if(!motion.matches && picture.animate){
@@ -317,10 +386,8 @@ function initHome(){
     $('.scene-nav b').textContent=String(current+1).padStart(2,'0')
     dots.forEach(dot=>dot.setAttribute('aria-pressed',chosen===dot))
   }
-  const seasonal=Math.floor(((new Date().getMonth()+1)%12)/3)
-  if(seasonal)showSlide(seasonal)
   schedule()
-  function selectSlide(n){stop();showSlide(n)}
+  function selectSlide(n){stop();progress.currentTime=0;showSlide(n)}
   dots.forEach((el,n)=>el.addEventListener('click',()=>selectSlide(n)))
   all('[data-step]').forEach(btn=>btn.addEventListener('click',()=>selectSlide(current+Number(btn.dataset.step))))
   let touch
@@ -333,6 +400,15 @@ function initHome(){
     touch=null
   },{passive:true})
 
+  if(!motion.matches && 'IntersectionObserver' in window){
+    const reveal=new IntersectionObserver(entries=>{
+      for(const {target,isIntersecting} of entries)if(isIntersecting){
+        reveal.unobserve(target)
+        if(!motion.matches)target.animate([{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'none'}],{duration:540,easing:'ease-out'})
+      }
+    })
+    all('main h2').forEach(h=>reveal.observe(h))
+  }
   const expand=$('#expand')
   const cards=$('#cards')
   function expandList(open){
@@ -383,6 +459,7 @@ function initHome(){
     const previous=$('dialog[open]')
     if(previous)previous.close()
     dialog.showModal()
+    schedule()
     dialog.scrollTop=0
   }
   $('#saved-button').onclick=()=>{drawList();openDialog(saved)}

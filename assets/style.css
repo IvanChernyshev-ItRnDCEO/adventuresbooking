@@ -717,19 +717,19 @@ html:not(.js) .compact :is(.dirfilter,.search-meta){display:none}
  .season-top select{height:38px}
  .season-picks p{font-size:13px}
 }
-#watch-ski{border-radius:24px;padding:8px 13px;display:inline-flex;align-items:center;gap:6px;font-weight:650;font-size:14px}
-#watch-ski svg{width:15px;fill:currentColor}
-#ski-film{width:min(980px,94%);background:var(--deep)}
-#ski-film video{display:block;width:100%;max-height:78dvh;background:black}
-.video-credit{font-size:14px;color:white;text-align:center;padding:10px}
+.home .hero>video{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:58% center;pointer-events:none;opacity:0;transition:opacity .42s ease}
+.home .hero>video.show{opacity:1}
+@media(max-width:700px){.home .hero>video{object-position:42% center}}
+.video-credit{display:none;position:absolute;inset-inline-end:0;bottom:122px;padding:4px 10px;border-radius:10px;font-size:13px;font-weight:600;background:#081e2dc9;color:white;direction:ltr}
+.hero>video.show~.hero-inner .video-credit{display:block}
+.home .landscape img[src$="/tyrol.webp"]{object-position:58% center}
+@media(max-width:700px){.home .landscape img[src$="/tyrol.webp"]{object-position:42% center}}
 .home .landscape img[src$="/bay.webp"]{transform-origin:98% 38%}
 @media(max-width:700px){
  .home .landscape img[src$="/bay.webp"]{object-position:center top;transform-origin:98% 26%}
+ .video-credit{bottom:auto;top:76px;font-size:12px}
  .home .hero-inner{padding-top:clamp(196px,51vw,258px)}
- #watch-ski{padding:7px 9px;font-size:13px;gap:3px}
- #watch-ski:not([hidden])+span{display:none}
 }
-@media(max-width:359px){#watch-ski{padding:6px 7px}}
 
 
 /* Activity comparisons keep the month selected in the season panel. */

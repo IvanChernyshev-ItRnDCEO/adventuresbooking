@@ -434,6 +434,10 @@ size();normalize();renderSide();orient(false)
 new ResizeObserver(size).observe(stage)
 // Load the detailed basemap only when the visitor approaches the final section.
 function loadBasemap(){
+ const outlines=el('script')
+ outlines.src='assets/map/land.js'
+ outlines.onload=drawLand
+ document.head.append(outlines)
  if(window.maplibregl){liveMap();return}
  const style=el('link')
  style.rel='stylesheet'

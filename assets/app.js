@@ -319,22 +319,40 @@ function initHome(){
   const duration=8000
   const progress=$('.slide-time div').animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration,fill:'both'})
   let playing=!motion.matches,visible=true
-  let current=0
-  const watch=$('#watch-ski'), film=$('#ski-film'), clip=$('video',film)
-  watch.onclick=()=>{
-    stop()
-    if(!clip.hasAttribute('src')){
-      clip.src='assets/video/'+(matchMedia('(max-width:700px)').matches?'ski-small':'ski')+'.mp4'
+  const variant=new URL(location.href).searchParams.get('video')
+  const allowVideo=variant!=='0' && !motion.matches && !navigator.connection?.saveData &&
+    !['slow-2g','2g'].includes(navigator.connection?.effectiveType)
+  let clip,ready=false,current=0
+  function syncVideo(){
+    if(!allowVideo||!ready)return
+    if(current!==0 || motion.matches || !playing || !visible || document.hidden || document.querySelector('dialog[open]')){
+      clip?.pause()
+      return
     }
-    openDialog(film)
-    clip.play().catch(()=>{}) // Native controls stay available if playback is blocked.
+    if(!clip){
+      clip=document.createElement('video')
+      clip.poster=$('img',scene).currentSrc
+      clip.muted=true
+      clip.playsInline=true
+      clip.setAttribute('aria-hidden','true')
+      clip.src='assets/video/'+(matchMedia('(max-width:700px)').matches?'ski-small':'ski')+'.mp4'
+      clip.onplaying=()=>clip.classList.toggle('show',current===0 && playing)
+      clip.onerror=()=>clip.classList.remove('show')
+      scene.after(clip)
+    }
+    if(!clip.ended && clip.paused)clip.play().catch(()=>clip.classList.remove('show'))
   }
-  film.onclose=()=>clip.pause()
+  if(allowVideo){
+    const deferVideo=()=>setTimeout(()=>{ready=true;syncVideo()},350)
+    if(document.readyState==='complete')deferVideo()
+    else window.addEventListener('load',deferVideo,{once:true})
+  }
   const zoom=motion.matches ? null : $('img',scene).animate(
     [{transform:'scale(1)'},{transform:'scale(1.18)'}],{duration,fill:'both',easing:'cubic-bezier(.22,.38,.55,.88)'})
+  zoom?.cancel()
   function syncZoom(){
     if(!zoom)return
-    if(motion.matches){zoom.cancel();return}
+    if(current===0 || motion.matches){zoom.cancel();return}
     if(progress.playState==='running')zoom.play()
     else zoom.pause()
   }
@@ -344,6 +362,7 @@ function initHome(){
     if(!playing || document.hidden || !visible || document.querySelector('dialog[open]'))progress.pause()
     else progress.play()
     syncZoom()
+    syncVideo()
   }
   progress.onfinish=async()=>{
     if(!playing)return
@@ -376,7 +395,11 @@ function initHome(){
     image.src=`assets/photos/${photo}.webp`
     try { await image.decode() } catch { if(!image.naturalWidth)return }
     if(seq!==change)return
-    watch.hidden=id!=='skiing'
+    if(clip){
+      clip.classList.remove('show')
+      clip.pause()
+      clip.currentTime=0
+    }
     if(zoom){
       zoom.cancel()
       zoom.effect.target=image
@@ -384,6 +407,7 @@ function initHome(){
     }
     const previous=scene.lastElementChild
     scene.append(picture)
+    syncVideo()
     if(!motion.matches && picture.animate){
       picture.animate([{opacity:0},{opacity:1}],{duration:750}).onfinish=()=>previous.remove()
       $('.scene-copy').animate([{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:500})

@@ -749,3 +749,6 @@ html:not(.js) .compact :is(.dirfilter,.search-meta){display:none}
  .compare-cards span{margin-top:5px}
 }
 @media(prefers-reduced-motion:reduce){.compare-cards a:hover img{transform:none}}
+#surf-now{display:inline-flex;align-items:center;gap:8px;font-size:16px;font-weight:650;color:#fff4c9;border:1px solid #f6db856b;border-radius:24px;padding:8px 14px;margin-inline-start:auto}
+#surf-now:hover{background:#ffffff20}
+@media(max-width:850px){#surf-now{order:3;margin-inline-start:0;font-size:14px}}

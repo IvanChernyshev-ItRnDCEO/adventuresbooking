@@ -84,3 +84,8 @@
  .picker .links{gap:12px}
  .picker .top{gap:6px}
 }
+#weather-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:14px 0 10px;padding:12px 16px;border:1px solid #c9ddd9;background:#e8f4f0;border-radius:16px;font-size:14px}
+#weather-status{flex:1 1 270px}
+#refresh{font-weight:650;color:#005b52;text-decoration:underline;text-underline-offset:4px;padding-block:4px}
+#refresh:disabled,#export:disabled{opacity:.55;cursor:default}
+.picker [data-example="surfNow"],.picker [data-key="month"][data-val="next"]{background:#ffdf7b;border-radius:16px;text-decoration:none;padding:6px 12px;color:#183636}

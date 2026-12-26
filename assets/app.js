@@ -323,26 +323,38 @@ function initHome(){
   const allowVideo=variant!=='0' && !motion.matches && !navigator.connection?.saveData &&
     !['slow-2g','2g'].includes(navigator.connection?.effectiveType)
   let clip,ready=false,current=0
+  const films={cruising:'fethiye',skiing:'ski'}
+  const activeFilm=()=>films[dots[current].dataset.id]
   function syncVideo(){
     if(!allowVideo)return
-    if(current!==0 || motion.matches || !playing || !visible || document.hidden || document.querySelector('dialog[open]')){
+    const film=activeFilm()
+    if(!film || motion.matches || !playing || !visible || document.hidden || document.querySelector('dialog[open]')){
       clip?.pause()
       return
     }
     if(!clip){
-      clip=document.createElement('video')
-      clip.poster=matchMedia('(max-width:700px)').matches?'assets/photos/tyrol-small.webp':'assets/photos/tyrol.webp'
-      clip.muted=true
-      clip.playsInline=true
-      clip.setAttribute('aria-hidden','true')
-      clip.className='poster'
-      clip.onplaying=()=>{clip.classList.remove('poster');clip.classList.toggle('show',current===0 && playing)}
-      clip.onerror=()=>clip.classList.remove('show','poster')
-      scene.after(clip)
+      const video=document.createElement('video')
+      clip=video
+      const suffix=matchMedia('(max-width:700px)').matches?'-small':''
+      video.poster='assets/photos/'+dots[current].dataset.photo+suffix+'.webp'
+      video.dataset.film=film
+      video.dataset.src='assets/video/'+film+suffix+'.mp4'
+      video.muted=true
+      if(film==='fethiye')video.defaultPlaybackRate=.82
+      video.playsInline=true
+      video.setAttribute('aria-hidden','true')
+      video.className='poster'
+      video.onplaying=()=>{
+        video.classList.remove('poster')
+        video.classList.toggle('show',clip===video && playing)
+      }
+      video.onerror=()=>video.classList.remove('show','poster')
+      scene.after(video)
     }
     if(!ready)return
-    if(!clip.hasAttribute('src'))clip.src='assets/video/'+(matchMedia('(max-width:700px)').matches?'ski-small':'ski')+'.mp4'
-    if(!clip.ended && clip.paused)clip.play().catch(()=>clip.classList.remove('show','poster'))
+    const video=clip
+    if(!video.hasAttribute('src'))video.src=video.dataset.src
+    if(!video.ended && video.paused)video.play().catch(()=>video.classList.remove('show','poster'))
   }
   if(allowVideo){
     const deferVideo=()=>setTimeout(()=>{ready=true;syncVideo()},0)
@@ -354,7 +366,7 @@ function initHome(){
   zoom?.cancel()
   function syncZoom(){
     if(!zoom)return
-    if(current===0 || motion.matches){zoom.cancel();return}
+    if((allowVideo && activeFilm()) || motion.matches){zoom.cancel();return}
     if(progress.playState==='running')zoom.play()
     else zoom.pause()
   }
@@ -387,9 +399,9 @@ function initHome(){
   }).observe(hero)
   let change=0
   async function showSlide(index){
-    current=(index+dots.length)%dots.length
+    const next=(index+dots.length)%dots.length
     const seq=++change
-    const chosen=dots[current]
+    const chosen=dots[next]
     const {photo,id,place}=chosen.dataset
     const picture=scene.lastElementChild.cloneNode(true)
     $('source',picture).srcset=`assets/photos/${photo}-small.webp`
@@ -397,10 +409,13 @@ function initHome(){
     image.src=`assets/photos/${photo}.webp`
     try { await image.decode() } catch { if(!image.naturalWidth)return }
     if(seq!==change)return
+    current=next
     if(clip){
-      clip.classList.remove('show','poster')
       clip.pause()
-      clip.currentTime=0
+      clip.remove()
+      clip.removeAttribute('src')
+      clip.load()
+      clip=null
     }
     if(zoom){
       zoom.cancel()

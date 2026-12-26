@@ -724,9 +724,10 @@ html:not(.js) .compact :is(.dirfilter,.search-meta){display:none}
 .hero>video.show~.hero-inner .video-credit{display:block}
 .home .landscape img[src$="/tyrol.webp"]{object-position:58% center}
 @media(max-width:700px){.home .landscape img[src$="/tyrol.webp"]{object-position:42% center}}
-.home .landscape img[src$="/bay.webp"]{transform-origin:98% 38%}
+.home .hero>video[data-film="fethiye"],.home .landscape img[src$="/fethiye.webp"]{object-position:67% center}
 @media(max-width:700px){
- .home .landscape img[src$="/bay.webp"]{object-position:center top;transform-origin:98% 26%}
+ .home .hero:has(.landscape picture:last-child img[src$="/fethiye.webp"]){background:#033444}
+ .home .hero>video[data-film="fethiye"],.home .landscape img[src$="/fethiye.webp"]{height:clamp(258px,70vw,384px);object-position:center;mask-image:linear-gradient(black 69%,transparent)}
  .video-credit{bottom:auto;top:76px;font-size:12px}
  .home .hero-inner{padding-top:clamp(196px,51vw,258px)}
 }

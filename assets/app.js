@@ -336,9 +336,9 @@ function initHome(){
       const video=document.createElement('video')
       clip=video
       const suffix=matchMedia('(max-width:700px)').matches?'-small':''
-      video.poster='assets/photos/'+dots[current].dataset.photo+suffix+'.webp'
+      video.poster='assets/photos/'+dots[current].dataset.photo+suffix+'.webp?v=2'
       video.dataset.film=film
-      video.dataset.src='assets/video/'+film+suffix+'.mp4'
+      video.dataset.src='assets/video/'+film+suffix+'.mp4?v=2'
       video.muted=true
       if(film==='fethiye')video.defaultPlaybackRate=.82
       video.playsInline=true
@@ -403,10 +403,11 @@ function initHome(){
     const seq=++change
     const chosen=dots[next]
     const {photo,id,place}=chosen.dataset
+    const version=films[id] ? "?v=2" : ""
     const picture=scene.lastElementChild.cloneNode(true)
-    $('source',picture).srcset=`assets/photos/${photo}-small.webp`
+    $('source',picture).srcset=`assets/photos/${photo}-small.webp${version}`
     const image=$('img',picture)
-    image.src=`assets/photos/${photo}.webp`
+    image.src=`assets/photos/${photo}.webp${version}`
     try { await image.decode() } catch { if(!image.naturalWidth)return }
     if(seq!==change)return
     current=next

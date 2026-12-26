@@ -22,7 +22,7 @@ function withPreference(link,lang){
 if(languagePicker && $('#home-language')){
   const url=new URL(location.href)
   const {languages,countries,categories,areas,trips}=JSON.parse($('#atlas-data').textContent)
-  const {words,paths,monthlyPicks,climateAreas}=JSON.parse($('#home-language').textContent)
+  const {words,paths,monthlyPicks,climateAreas,comparisons}=JSON.parse($('#home-language').textContent)
   const lang=[url.searchParams.get('lang'),savedLanguage(),'en'].find(l=>languages.includes(l))
   languageIndex=languages.indexOf(lang)
   languagePicker.value=lang
@@ -111,6 +111,11 @@ if(languagePicker && $('#home-language')){
       else breeze.textContent=translate('Daytime wind')+' '+number.format(wind)+' '+translate('km/h')
       return card
     })
+    for(const [i,link] of all('[data-compare]').entries()){
+      const spots=comparisons?.[month.selectedIndex]?.[i]||[]
+      $('span',link).textContent=spots.map(key=>areas[key].name[languageIndex]).join(' · ')
+      link.href=(lang==='en'?'':lang+'/')+'compare/?activity='+link.dataset.compare+'&month='+(month.selectedIndex+1)
+    }
     $('#season-list').replaceChildren(...items)
     $('.season-picks').hidden=!items.length
   }

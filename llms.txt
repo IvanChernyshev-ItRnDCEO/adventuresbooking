@@ -6,6 +6,9 @@
 - [Outdoor activity ideas](https://adventuresbooking.com/): Surfing, hiking, skiing, kayaking, biking and snorkeling.
 - [Family surf lessons in Tamarindo, Costa Rica](https://adventuresbooking.com/costa-rica/tamarindo/family-surf-lessons/): Compare teaching formats and age rules with sources.
 
+## Compare destinations
+- [Diving, surfing and windsurfing by month](https://adventuresbooking.com/compare/) with [Russian](https://adventuresbooking.com/ru/compare/), [German](https://adventuresbooking.com/de/compare/) and [Arabic](https://adventuresbooking.com/ar/compare/) editions. Use activity=dive, surf or windsurf and month=1 through 12. Compare coastal averages and listed programmes. Dated wave examples are separate from current conditions. Availability is unknown. Use the JSON download for the filtered result.
+
 ## Provider directory
 - In catalog.json, conditions.seasonal contains monthly regional statistics from Tourism Climate. Missing data is unknown. The forecast URL is optional, requires an explicit user choice, and uses the public locality only. The provider makes the final decision. Review source.field_urls for field-specific references.
 - [Catalog JSON](https://adventuresbooking.com/catalog.json) includes stable IDs, source URLs, dates checked, localized names, local time zones and contact channels. Unknown dates and availability require a direct check. No booking tools.

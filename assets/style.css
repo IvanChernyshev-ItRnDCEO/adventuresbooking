@@ -725,3 +725,27 @@ html:not(.js) .compact :is(.dirfilter,.search-meta){display:none}
 @media(max-width:740px){
  .video-credit{bottom:auto;top:76px;font-size:12px}
 }
+
+/* Activity comparisons keep the month selected in the season panel. */
+.season-picks .warm-title{margin:24px 0 12px;font-size:20px;letter-spacing:-.02em}
+.compare-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:16px}
+.compare-cards a{position:relative;isolation:isolate;min-height:188px;overflow:hidden;border-radius:17px;padding:20px;display:flex;align-items:flex-end;justify-content:space-between;gap:7px}
+.compare-cards img,.compare-cards a:after{position:absolute;inset:0;width:100%;height:100%;z-index:-1;object-fit:cover;transition:transform .35s}
+.compare-cards a:after{content:"";background:linear-gradient(180deg,#071d2100,#04181999 53%,#05191af5)}
+.compare-cards h3{font-size:clamp(20px,1.7vw,27px);line-height:1.13;color:white}
+.compare-cards span{display:block;color:#f1fffa;font-size:14px;margin-top:8px}
+.compare-cards svg{color:#ffdc76;align-self:flex-end;margin-bottom:1px}
+.compare-cards a:hover img{transform:scale(1.05)}
+@media(max-width:1040px){
+ .compare-cards a{min-height:164px;padding:14px}
+ .compare-cards h3{font-size:19px}
+ .compare-cards span{font-size:13px}
+}
+@media(max-width:780px){
+ .compare-cards{grid-template-columns:1fr;gap:10px}
+ .compare-cards a{min-height:120px}
+ .compare-cards img{object-position:center 40%}
+ .compare-cards a:after{background:linear-gradient(180deg,#071d2122,#05191aef)}
+ .compare-cards span{margin-top:5px}
+}
+@media(prefers-reduced-motion:reduce){.compare-cards a:hover img{transform:none}}

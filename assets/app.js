@@ -324,26 +324,28 @@ function initHome(){
     !['slow-2g','2g'].includes(navigator.connection?.effectiveType)
   let clip,ready=false,current=0
   function syncVideo(){
-    if(!allowVideo||!ready)return
+    if(!allowVideo)return
     if(current!==0 || motion.matches || !playing || !visible || document.hidden || document.querySelector('dialog[open]')){
       clip?.pause()
       return
     }
     if(!clip){
       clip=document.createElement('video')
-      clip.poster=$('img',scene).currentSrc
+      clip.poster=matchMedia('(max-width:700px)').matches?'assets/photos/tyrol-small.webp':'assets/photos/tyrol.webp'
       clip.muted=true
       clip.playsInline=true
       clip.setAttribute('aria-hidden','true')
-      clip.src='assets/video/'+(matchMedia('(max-width:700px)').matches?'ski-small':'ski')+'.mp4'
-      clip.onplaying=()=>clip.classList.toggle('show',current===0 && playing)
-      clip.onerror=()=>clip.classList.remove('show')
+      clip.className='poster'
+      clip.onplaying=()=>{clip.classList.remove('poster');clip.classList.toggle('show',current===0 && playing)}
+      clip.onerror=()=>clip.classList.remove('show','poster')
       scene.after(clip)
     }
-    if(!clip.ended && clip.paused)clip.play().catch(()=>clip.classList.remove('show'))
+    if(!ready)return
+    if(!clip.hasAttribute('src'))clip.src='assets/video/'+(matchMedia('(max-width:700px)').matches?'ski-small':'ski')+'.mp4'
+    if(!clip.ended && clip.paused)clip.play().catch(()=>clip.classList.remove('show','poster'))
   }
   if(allowVideo){
-    const deferVideo=()=>setTimeout(()=>{ready=true;syncVideo()},350)
+    const deferVideo=()=>setTimeout(()=>{ready=true;syncVideo()},0)
     if(document.readyState==='complete')deferVideo()
     else window.addEventListener('load',deferVideo,{once:true})
   }
@@ -396,7 +398,7 @@ function initHome(){
     try { await image.decode() } catch { if(!image.naturalWidth)return }
     if(seq!==change)return
     if(clip){
-      clip.classList.remove('show')
+      clip.classList.remove('show','poster')
       clip.pause()
       clip.currentTime=0
     }

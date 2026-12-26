@@ -385,3 +385,87 @@ function initHome(){
   window.addEventListener('hashchange',handleFragment)
   handleFragment()
 }
+
+// Separate the climatology from an opt-in, time-stamped point forecast.
+// The only coordinates sent to MET are public map points. The calendar date is filtered locally.
+if(document.querySelector('[data-sea]')){
+  const forecasts=new Map()
+  const lang=document.documentElement.lang
+  const getWind=async url=>{
+    const old=forecasts.get(url)
+    if(old && old.until>Date.now())return old.pending
+    const slot={until:Date.now()+60000}
+    slot.pending=(async()=>{
+      const controller=new AbortController()
+      const timer=setTimeout(()=>controller.abort(),12000)
+      try{
+        const response=await fetch(url,{credentials:'omit',referrerPolicy:'origin',signal:controller.signal})
+        if(!response.ok)throw Error('Forecast unavailable')
+        const {properties}=await response.json()
+        const {updated_at,units}=properties.meta
+        if(units.wind_speed!=='m/s'||units.wind_from_direction!=='degrees'||!Number.isFinite(Date.parse(updated_at)))throw Error('Unexpected units')
+        slot.until=Date.parse(response.headers.get('expires'))||Date.now()+3600000
+        return properties
+      } finally {clearTimeout(timer)}
+    })()
+    forecasts.set(url,slot)
+    return slot.pending
+  }
+  for(const panel of all('[data-sea]')){
+    const {api,zone,wait,error,updated,emptyDay,unit}=panel.dataset
+    const month=$('[data-month]',panel),day=$('input',panel),button=$('button',panel),out=$('output',panel)
+    const iso=new Intl.DateTimeFormat('sv-SE',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'})
+    const clock=new Intl.DateTimeFormat('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'})
+    const today=()=>iso.format(new Date())
+    let seq=0
+    const setMonth=value=>{
+      if(!month)return
+      month.value=String(value)
+      for(const row of all('[data-m]',panel))row.hidden=row.dataset.m!==month.value
+    }
+    function clear(){
+      seq++
+      out.textContent=''
+      button.disabled=false
+    }
+    day.min=day.value=today()
+    setMonth(Number(day.value.slice(5,7)))
+    if(month)month.addEventListener('change',()=>{
+      clear()
+      setMonth(month.value)
+      if(Number(day.value.slice(5,7))!==Number(month.value))day.value=''
+    })
+    day.addEventListener('input',()=>{
+      clear()
+      if(day.value)setMonth(Number(day.value.slice(5,7)))
+    })
+    button.addEventListener('click',async()=>{
+      day.min=today()
+      if(!day.reportValidity())return
+      const requested=day.value, current=++seq
+      if(Date.parse(requested)-Date.parse(day.min)>10*86400000){out.textContent=emptyDay;return}
+      button.disabled=true
+      out.textContent=wait
+      try{
+        const {meta,timeseries}=await getWind(api)
+        if(current!==seq)return
+        const timestamp=new Date(meta.updated_at)
+        if(Date.now()-timestamp.getTime()>24*3600000)throw Error('Stale forecast')
+        const rows=[]
+        for(const entry of timeseries){
+          const time=new Date(entry.time)
+          if(iso.format(time)!==requested || +time < Date.now()-3600000)continue
+          const v=entry.data.instant.details
+          const {wind_speed:s,wind_from_direction:d}=v
+          if(!Number.isFinite(s)||s<0||!Number.isFinite(d)||d<0||d>360)continue
+          rows.push([clock.format(time),Math.round(s*3.6),Math.round(d)%360])
+        }
+        if(!rows.length){out.textContent=emptyDay;return}
+        const parts=rows.filter(([t],i)=>i===0||i===rows.length-1||Number(t.slice(0,2))%3===0||rows.length<=8)
+        out.textContent=[requested+' · '+zone,...parts.map(([time,s,d])=>'\u2066'+time+'   ·   '+s+' '+unit+'   ·   '+d+'°\u2069'),updated+' '+timestamp.toLocaleString(lang,{timeZone:zone,dateStyle:'short',timeStyle:'short'})].join('\n')
+      }catch{if(current===seq)out.textContent=error}
+      finally{if(current===seq)button.disabled=false}
+    })
+    $('.wind-date',panel).hidden=false
+  }
+}

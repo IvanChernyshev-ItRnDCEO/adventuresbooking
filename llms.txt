@@ -7,6 +7,7 @@
 - [Family surf lessons in Tamarindo, Costa Rica](https://adventuresbooking.com/costa-rica/tamarindo/family-surf-lessons/): Compare teaching formats and age rules with sources.
 
 ## Provider directory
+- In catalog.json, conditions.seasonal contains monthly regional statistics from Tourism Climate. Missing data is unknown. The forecast URL is optional, requires an explicit user choice, and uses the public locality only. The provider makes the final decision. Review source.field_urls for field-specific references.
 - [Catalog JSON](https://adventuresbooking.com/catalog.json) includes stable IDs, source URLs, dates checked, localized names, local time zones and contact channels. Unknown dates and availability require a direct check. No booking tools.
 - [Turkey (en)](https://adventuresbooking.com/turkey/)
 - [Turkey (ru)](https://adventuresbooking.com/ru/turkey/)
@@ -20,6 +21,14 @@
 - [Egypt (de)](https://adventuresbooking.com/de/egypt/)
 - [Vietnam (en)](https://adventuresbooking.com/vietnam/)
 - [Vietnam (ru)](https://adventuresbooking.com/ru/vietnam/)
+- [Mauritius (en)](https://adventuresbooking.com/mauritius/)
+- [Mauritius (ru)](https://adventuresbooking.com/ru/mauritius/)
+- [Mauritius (de)](https://adventuresbooking.com/de/mauritius/)
+- [Mauritius (ar)](https://adventuresbooking.com/ar/mauritius/)
+- [Seychelles (en)](https://adventuresbooking.com/seychelles/)
+- [Seychelles (ru)](https://adventuresbooking.com/ru/seychelles/)
+- [Seychelles (de)](https://adventuresbooking.com/de/seychelles/)
+- [Seychelles (ar)](https://adventuresbooking.com/ar/seychelles/)
 
 ## Planning data
 - [Activity ideas and questions](https://adventuresbooking.com/activities.json): Read-only editorial content.

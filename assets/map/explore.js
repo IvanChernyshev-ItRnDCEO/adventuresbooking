@@ -387,6 +387,14 @@ get('world').onclick=()=>{
 }
 function update(){
  clearTimeout(timer)
+ if(location.protocol!=='file:' && location.hash==='#explore'){
+  const url=new URL(location.href)
+  for(const [param,value] of [['country',country.value],['activity',kind.value]]){
+   if(value)url.searchParams.set(param,value)
+   else url.searchParams.delete(param)
+  }
+  if(url.href!==location.href)history.replaceState(history.state,'',url.href)
+ }
  selected=null;view='places';normalize();renderSide();orient()
 }
 country.onchange=kind.onchange=update
@@ -418,6 +426,9 @@ get('tabs').onclick=e=>{
  renderSide();renderPins()
 }
 translate()
+const params=new URL(location.href).searchParams
+if(Object.hasOwn(countries,params.get('country')))country.value=params.get('country')
+if(Object.hasOwn(categories,params.get('activity')))kind.value=params.get('activity')
 root.hidden=false
 size();normalize();renderSide();orient(false)
 new ResizeObserver(size).observe(stage)

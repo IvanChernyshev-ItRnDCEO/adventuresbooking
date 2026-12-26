@@ -323,30 +323,61 @@ function initHome(){
   const allowVideo=variant!=='0' && !motion.matches && !navigator.connection?.saveData &&
     !['slow-2g','2g'].includes(navigator.connection?.effectiveType)
   let clip,ready=false,current=0
-  const films={cruising:'fethiye',skiing:'ski'}
+  const films={cruising:'fethiye',skiing:'ski',surfing:'pacific',kayaking:'fjord',hiking:'ridge'}
   const activeFilm=()=>films[dots[current].dataset.id]
+  const fadeMs=720
+  let upcoming=null
+  function newFilm(index){
+    const video=document.createElement('video')
+    const suffix=matchMedia('(max-width:700px)').matches?'-small':''
+    const {id,photo}=dots[index].dataset
+    const film=films[id]
+    video.poster='assets/photos/'+photo+suffix+'.webp?v=2'
+    video.dataset.film=film
+    video.dataset.src='assets/video/'+film+suffix+'.mp4?v=2'
+    video.muted=true
+    video.defaultPlaybackRate=.82
+    video.playsInline=true
+    video.setAttribute('aria-hidden','true')
+    video.className='poster'
+    return video
+  }
+  function release(video){
+    if(!video)return
+    video.onplaying=video.ontimeupdate=video.onerror=null
+    video.pause()
+    video.remove()
+    video.removeAttribute('src')
+    video.load()
+  }
   function syncVideo(){
     if(!allowVideo)return
-    const film=activeFilm()
-    if(!film || motion.matches || !playing || !visible || document.hidden || document.querySelector('dialog[open]')){
+    if(!activeFilm() || motion.matches || progress.playState!=='running'){
       clip?.pause()
       return
     }
     if(!clip){
-      const video=document.createElement('video')
-      clip=video
-      const suffix=matchMedia('(max-width:700px)').matches?'-small':''
-      video.poster='assets/photos/'+dots[current].dataset.photo+suffix+'.webp?v=2'
-      video.dataset.film=film
-      video.dataset.src='assets/video/'+film+suffix+'.mp4?v=2'
-      video.muted=true
-      if(film==='fethiye')video.defaultPlaybackRate=.82
-      video.playsInline=true
-      video.setAttribute('aria-hidden','true')
-      video.className='poster'
+      clip=upcoming?.dataset.film===activeFilm()?upcoming:newFilm(current)
+      if(upcoming!==clip)release(upcoming)
+      upcoming=null
+      const video=clip
       video.onplaying=()=>{
-        video.classList.remove('poster')
-        video.classList.toggle('show',clip===video && playing)
+        if(clip!==video)return
+        video.classList.replace('poster','show')
+        // End the slide while the outgoing film still has time to dissolve.
+        const end=video.duration/video.playbackRate*1000-fadeMs-100
+        if(Number.isFinite(end)&&end>0){
+          progress.playbackRate=duration/end
+          progress.currentTime=Math.min(duration,video.currentTime/video.playbackRate*1000*progress.playbackRate)
+        }
+      }
+      video.ontimeupdate=()=>{
+        if(clip!==video || video.paused || upcoming || !visible || document.hidden)return
+        if((video.duration-video.currentTime)/video.playbackRate<3.1){
+          upcoming=newFilm((current+1)%dots.length)
+          upcoming.preload='auto'
+          upcoming.src=upcoming.dataset.src
+        }
       }
       video.onerror=()=>video.classList.remove('show','poster')
       scene.after(video)
@@ -378,12 +409,7 @@ function initHome(){
     syncZoom()
     syncVideo()
   }
-  progress.onfinish=async()=>{
-    if(!playing)return
-    if(!locationLink.matches(':hover'))await showSlide(current+1)
-    progress.currentTime=0
-    schedule()
-  }
+  progress.onfinish=()=>{if(playing)showSlide(current+1)}
   all('dialog').forEach(dialog=>dialog.addEventListener('close',schedule))
   function stop(){
     playing=false
@@ -408,16 +434,22 @@ function initHome(){
     $('source',picture).srcset=`assets/photos/${photo}-small.webp${version}`
     const image=$('img',picture)
     image.src=`assets/photos/${photo}.webp${version}`
-    try { await image.decode() } catch { if(!image.naturalWidth)return }
+    if(upcoming?.dataset.film!==films[id] || upcoming.readyState<2){
+      try { await image.decode() } catch { /* Continue with the video if the poster fails. */ }
+    }
     if(seq!==change)return
     current=next
-    if(clip){
-      clip.pause()
-      clip.remove()
-      clip.removeAttribute('src')
-      clip.load()
-      clip=null
+    const outgoing=clip
+    clip=null
+    if(outgoing){
+      outgoing.onplaying=outgoing.ontimeupdate=null
+      outgoing.className='outgoing'
+      if(!motion.matches){
+        outgoing.animate([{opacity:1},{opacity:0}],{duration:fadeMs,easing:'ease-in-out',fill:'forwards'}).onfinish=()=>release(outgoing)
+      }else release(outgoing)
     }
+    progress.playbackRate=1
+    progress.currentTime=0
     if(zoom){
       zoom.cancel()
       zoom.effect.target=image
@@ -425,7 +457,7 @@ function initHome(){
     }
     const previous=scene.lastElementChild
     scene.append(picture)
-    syncVideo()
+    schedule()
     if(!motion.matches && picture.animate){
       picture.animate([{opacity:0},{opacity:1}],{duration:750}).onfinish=()=>previous.remove()
       $('.scene-copy').animate([{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:500})
@@ -440,7 +472,7 @@ function initHome(){
     dots.forEach(dot=>dot.setAttribute('aria-pressed',chosen===dot))
   }
   schedule()
-  function selectSlide(n){progress.currentTime=0;showSlide(n)}
+  function selectSlide(n){showSlide(n)}
   dots.forEach((el,n)=>el.addEventListener('click',()=>selectSlide(n)))
   all('[data-step]').forEach(btn=>btn.addEventListener('click',()=>selectSlide(current+Number(btn.dataset.step))))
   let touch

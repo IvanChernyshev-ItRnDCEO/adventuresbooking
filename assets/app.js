@@ -35,18 +35,51 @@ document.addEventListener('keydown',e=>{
 })
 if ($('.dirfilter')) {
   const box=$('.dirfilter'), filters=all('select',box), rows=all('[data-entry]')
+  const lookup=$('#lookup'), more=$('[data-more]'), less=$('[data-less]')
+  const batch=6
+  let limit=batch
+  const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+  const labels=lookup ? Object.fromEntries(Array.from(filters[1].options,o=>[o.value,o.text])) : {}
+  const index=lookup ? rows.map(row=>normalize([$('small',row),$('h3',row),$('p',row)].map(el=>el.textContent).join(' ')+' '+labels[row.dataset.type])) : []
   const refresh=()=>{
+    const terms=lookup ? normalize(lookup.value).trim().split(/\s+/) : []
     let n=0
-    for(const row of rows){
-      row.hidden=filters.some(f=>f.value && row.dataset[f.dataset.filter]!==f.value)
-      if(!row.hidden)n++
-    }
-    $('[data-total]').textContent=n
+    rows.forEach((row,i)=>{
+      const match=filters.every(f=>!f.value || row.dataset[f.dataset.filter]===f.value)
+        && terms.every(term=>index[i].includes(term))
+      row.hidden=!match || (lookup && n>=limit)
+      if(match)n++
+    })
+    $('[data-total]').textContent=lookup && n>limit ? limit+' of '+n : n
     $('[data-empty]').hidden=n!==0
+    if(lookup){
+      more.parentElement.hidden=n<=batch
+      more.hidden=limit>=n
+      less.hidden=limit===batch
+      $('[data-reset]').disabled=!lookup.value && filters.every(f=>!f.value)
+    }
+  }
+  if(lookup){
+    lookup.oninput=change
+    more.onclick=()=>{
+      const next=limit
+      limit+=batch
+      refresh()
+      all('[data-entry]:not([hidden])')[next]?.focus({preventScroll:true})
+    }
+    less.onclick=()=>{
+      limit=batch
+      refresh()
+      lookup.focus({preventScroll:true})
+      box.scrollIntoView()
+    }
+    refresh()
   }
   function applyHash(){
     const anchor=location.hash.slice(1)
     if(anchor.startsWith('type-')||rows.some(r=>r.id && r.id===anchor)){
+      limit=batch
+      if(lookup)lookup.value=''
       filters[0].value=''
       filters[1].value=anchor.startsWith('type-')?anchor.slice(5):''
       refresh()
@@ -54,13 +87,14 @@ if ($('.dirfilter')) {
     }
   }
   function change(){
+    limit=batch
     if(location.hash.startsWith('#type-')||rows.some(r=>r.id && '#'+r.id===location.hash))
       history.replaceState(null,'',location.href.split('#')[0]+'#directory')
     refresh()
   }
   box.hidden=false
   box.addEventListener('change',change)
-  $('[data-reset]').onclick=()=>{for(const f of filters)f.value='';change()}
+  $('[data-reset]').onclick=()=>{if(lookup)lookup.value='';for(const f of filters)f.value='';change()}
   window.addEventListener('hashchange',applyHash)
   applyHash()
   if($('#entry-data')){
@@ -93,7 +127,32 @@ function initHome(){
   const getIdea=id=>ideas.find(a=>a.id===id)
   const dots=all('[data-slide]')
   const scene=$('.landscape')
-  const locationLink=$('.location a')
+  const hero=$('.hero'), locationLink=$('.lead [data-idea]')
+  const motion=matchMedia('(prefers-reduced-motion: reduce)')
+  const rotation=$('#rotation')
+  let playing=!motion.matches, timer, visible=true
+  function schedule(){
+    clearTimeout(timer)
+    rotation.setAttribute('aria-label',playing?'Pause slideshow':'Play slideshow')
+    hero.classList.toggle('paused',!playing)
+    if(!playing || document.hidden || !visible)return
+    timer=setTimeout(()=>{
+      if(!document.querySelector('dialog[open]') && !locationLink.matches(':hover'))showSlide(current+1)
+      schedule()
+    },8000)
+  }
+  function stop(){
+    playing=false
+    schedule()
+  }
+  rotation.onclick=()=>{playing=!playing;schedule()}
+  hero.addEventListener('focusin',e=>{if(e.target!==rotation)stop()})
+  motion.addEventListener('change',stop)
+  document.addEventListener('visibilitychange',schedule)
+  if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{
+    visible=entry.isIntersecting
+    schedule()
+  }).observe(hero)
   let current=0
   let change=0
   async function showSlide(index){
@@ -107,21 +166,34 @@ function initHome(){
     image.src=`assets/photos/${photo}.webp`
     try { await image.decode() } catch { if(!image.naturalWidth)return }
     if(seq!==change)return
-    scene.replaceChildren(picture)
+    const previous=scene.lastElementChild
+    scene.append(picture)
+    if(!motion.matches && picture.animate){
+      picture.animate([{opacity:0},{opacity:1}],{duration:750}).onfinish=()=>previous.remove()
+      $('.scene-copy').animate([{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:500})
+    }else previous.remove()
     locationLink.href='#'+id
     locationLink.dataset.idea=id
-    $('span',locationLink).textContent=place
+    $('.location span').textContent=place
+    $('h1 > span').textContent=chosen.dataset.line
+    $('h1 .accent').textContent=chosen.dataset.accent
+    $('.scene-copy p').textContent=chosen.dataset.copy
+    $('.scene-nav b').textContent=String(current+1).padStart(2,'0')
     dots.forEach(dot=>dot.setAttribute('aria-pressed',chosen===dot))
   }
-  dots.forEach((el,n)=>el.addEventListener('click',()=>showSlide(n)))
-  all('[data-step]').forEach(btn=>btn.addEventListener('click',()=>showSlide(current+Number(btn.dataset.step))))
+  const seasonal=Math.floor(((new Date().getMonth()+1)%12)/3)
+  if(seasonal)showSlide(seasonal)
+  schedule()
+  function selectSlide(n){stop();showSlide(n)}
+  dots.forEach((el,n)=>el.addEventListener('click',()=>selectSlide(n)))
+  all('[data-step]').forEach(btn=>btn.addEventListener('click',()=>selectSlide(current+Number(btn.dataset.step))))
   let touch
   $('.hero').addEventListener('touchstart',e=>{touch=e.touches[0]},{passive:true})
   $('.hero').addEventListener('touchend',e=>{
     if(!touch)return
     const dx=e.changedTouches[0].clientX-touch.clientX
     const dy=e.changedTouches[0].clientY-touch.clientY
-    if(Math.abs(dx)>60 && Math.abs(dx)>2*Math.abs(dy))showSlide(current-Math.sign(dx))
+    if(Math.abs(dx)>60 && Math.abs(dx)>2*Math.abs(dy))selectSlide(current-Math.sign(dx))
     touch=null
   },{passive:true})
 
@@ -130,7 +202,7 @@ function initHome(){
   function expandList(open){
     cards.classList.toggle('expanded',open)
     expand.setAttribute('aria-expanded',open)
-    $('span',expand).textContent=open?'Show fewer':'View all activities'
+    $('span',expand).textContent=open?'Show fewer':'View all ideas'
   }
   expand.onclick=()=>expandList(!cards.classList.contains('expanded'))
 
@@ -291,10 +363,10 @@ function initHome(){
     $('#copy-state').textContent=copied?'Copied. Paste into your AI assistant.':'Select the text above and copy it manually.'
   }
   $('#download').onclick=()=>{
-    const file=new Blob([JSON.stringify(record,null,2)],{type:'application/json'})
+    const file=new Blob([$('#brief').value],{type:'text/plain;charset=utf-8'})
     const link=document.createElement('a')
     link.href=URL.createObjectURL(file)
-    link.download='adventure-brief.json'
+    link.download='adventure-brief.txt'
     link.click()
     setTimeout(()=>URL.revokeObjectURL(link.href),30000)
   }

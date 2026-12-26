@@ -473,3 +473,83 @@ html:not(.js) [data-copy-entry]{display:none}
 }
 .country-links .guide-links{display:flex;align-items:center;gap:6px;max-width:100%;flex-wrap:wrap}
 .guide-links a[lang]{padding:8px 4px;font-size:14px}
+
+/* Home activity finder */
+.home .hero-inner{min-height:clamp(490px,39vw,680px);padding:112px 0 94px}
+.home .lead{padding:0}
+.home .lead h1{font-size:clamp(62px,5.6vw,96px)}
+.home .lead p{margin:18px 0 24px;max-width:23em}
+.home .slidebar{bottom:22px}
+.home .compact{padding-top:40px}
+.compact .row-title{margin-bottom:20px}
+.compact .dirfilter{display:grid;grid-template-columns:1.45fr 1fr 1fr auto auto;gap:18px;background:var(--mint);padding:18px 22px;border-radius:20px;margin-bottom:20px}
+.compact .dirfilter label{min-width:0;margin:0}
+.compact .dirfilter :is(input,select){margin:0}
+.lookup input{background:white;border:1px solid #b2c5bd;border-radius:12px;padding:0 14px;width:100%;min-width:0;height:48px;font-size:16px;font-weight:450}
+.compact [data-reset]:disabled{opacity:.5;cursor:default}
+.compact [role=status]{min-width:120px;text-align:right}
+.home .mini-grid{gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.home .mini-grid a{padding:20px 16px;gap:12px;align-items:flex-start;transition:box-shadow .2s,transform .2s,border-color .2s}
+.home .mini-grid a:hover{box-shadow:0 8px 18px #1338290d}
+.home .mini-grid a>svg{width:17px;color:var(--muted)}
+.home .mini-grid h3{margin:6px 0;line-height:1.18;font-size:20px}
+.home .mini-grid p{font-size:14px}
+.home .mini-grid .stamp{width:44px;height:44px}
+.more-results{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:22px}
+.more-results button{min-height:44px;font-size:15px}
+.guides{margin-top:24px;border-block:1px solid var(--border)}
+.guides summary{font-size:16px;padding:16px 0}
+.guides .country-links{margin:0 0 16px}
+.compact .dir-note{font-size:14px;margin-top:14px}
+@media(max-width:1100px){
+ .home .mini-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .compact .dirfilter{grid-template-columns:1.3fr 1fr 1fr;gap:8px 12px;padding:16px 16px 6px}
+ .compact .dirfilter button{justify-self:start}
+ .compact [role=status]{grid-column:2/-1}
+}
+@media(max-width:700px){
+ .home .hero-inner{min-height:480px;padding:152px 0 86px;align-items:flex-end}
+ .home .lead h1{font-size:clamp(37px,11.6vw,62px)}
+ .home .lead p{margin:15px 0 20px;font-size:16px;max-width:21em}
+ .home .compact{padding-top:28px}
+ .compact .row-title{margin-bottom:16px;gap:6px}
+ .compact .row-title h2{font-size:clamp(23px,6.8vw,32px)}
+ .compact .row-title a{gap:4px;font-size:14px}
+ .compact .dirfilter{grid-template-columns:repeat(2,minmax(0,1fr));padding:14px 12px 2px;gap:10px;margin-bottom:14px}
+ .compact .dirfilter label{grid-column:auto}
+ .compact .dirfilter .lookup{grid-column:1/-1}
+ .compact .dirfilter select{font-size:16px;padding-inline:4px}
+ .home .mini-grid{grid-template-columns:1fr;gap:10px}
+ .home .mini-grid a{padding:14px 12px;gap:10px}
+ .home .mini-grid h3{font-size:18px;margin:3px 0}
+ .more-results{gap:14px}
+ .more-results button{padding-inline:12px;gap:6px}
+}
+
+/* Destination carousel */
+.home .hero:after{background:linear-gradient(180deg,#071d2cb8,transparent 35%,transparent 60%,#061a21a3),linear-gradient(90deg,#051d2ec7,#08243470 43%,transparent 78%)}
+.home .hero-inner{min-height:clamp(530px,42vw,720px);padding:112px 0 96px}
+.home .location{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;gap:8px;margin-bottom:16px}
+.home .location svg{color:var(--yellow);width:18px}
+.home .lead h1{font-size:clamp(70px,6.35vw,110px)}
+.home .lead .accent{color:inherit}
+.home .lead p{max-width:none;margin:20px 0 26px;font-size:clamp(17px,1.35vw,22px)}
+.playback,.scene-nav{display:flex;align-items:center;gap:12px}
+.scene-nav span{font-size:14px;letter-spacing:.1em;color:#ffffffc9;font-variant-numeric:tabular-nums;margin-right:8px}
+.scene-nav b{font-size:18px;color:white}
+#rotation{width:38px;height:38px}
+#rotation svg{width:16px;stroke-width:3}
+.hero:not(.paused) .i-play,.hero.paused .i-pause{display:none}
+@media(max-width:700px){
+ .home .hero:after{background:linear-gradient(#041d30ac,transparent 25%,#03182c70 44%,#031928bc 85%),linear-gradient(90deg,#04172c60,transparent)}
+ .home .hero-inner{min-height:500px;padding:148px 0 90px}
+ .home .lead h1{font-size:clamp(43px,12.6vw,68px)}
+ .home .location{font-size:11px;margin-bottom:12px}
+ .home .lead p{font-size:16px;max-width:22em;min-height:2.9em;margin:16px 0 22px;text-wrap:balance}
+ .scene-nav,.playback{gap:7px}
+ .scene-nav .round{width:38px;height:38px}
+ .scene-nav span{font-size:12px;margin:0 4px 0 0}
+ .scene-nav b{font-size:15px}
+ .home .landscape img{object-position:center}
+}
+@media(max-width:359px){.scene-nav span{display:none}}

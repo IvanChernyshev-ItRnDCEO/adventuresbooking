@@ -29,6 +29,32 @@
       "url": "https://adventuresbooking.com/#surfing"
     },
     {
+      "id": "paragliding",
+      "name": "Paragliding",
+      "place": "Ölüdeniz, Turkey",
+      "idea": "A tandem flight over the lagoon",
+      "intro": "Look down on the curve of the sandbar from a tandem paraglider. Allow time for the drive up Babadağ and a possible wait for the wind.",
+      "questions": [
+        "Where does the transfer leave from?",
+        "What passenger limits apply to this flight?",
+        "What happens if the pilot postpones takeoff?"
+      ],
+      "url": "https://adventuresbooking.com/#paragliding"
+    },
+    {
+      "id": "diving",
+      "name": "Scuba diving",
+      "place": "Kaş, Turkey",
+      "idea": "A first dive off Kaş",
+      "intro": "Curious about the world below the boats? Ask a local instructor to walk you through a first dive, from the equipment fitting to the ride back.",
+      "questions": [
+        "What requirements apply to first-time divers?",
+        "How many people dive with each instructor?",
+        "How much time is spent underwater and how much on the boat?"
+      ],
+      "url": "https://adventuresbooking.com/#diving"
+    },
+    {
       "id": "hiking",
       "name": "Hiking",
       "place": "Dolomites, Italy",
@@ -66,6 +92,45 @@
         "How would a change in wind affect the route or departure?"
       ],
       "url": "https://adventuresbooking.com/#kayaking"
+    },
+    {
+      "id": "kitesurfing",
+      "name": "Kitesurfing",
+      "place": "Mui Ne, Vietnam",
+      "idea": "A first kite lesson in Mui Ne",
+      "intro": "Start with the feel of the wind in the kite. Compare private and shared lessons by the time you get at the controls.",
+      "questions": [
+        "What will we practise in the first session?",
+        "How many students share a kite?",
+        "Can we move the lesson if the wind drops?"
+      ],
+      "url": "https://adventuresbooking.com/#kitesurfing"
+    },
+    {
+      "id": "cruising",
+      "name": "Boat trips",
+      "place": "Fethiye, Turkey",
+      "idea": "A day aboard a wooden gulet",
+      "intro": "Spend a day exploring the coves around Fethiye. Ask which stops are long enough for a swim and whether the boat has a shaded deck.",
+      "questions": [
+        "Which islands are on the planned route?",
+        "How many guests will be on board?",
+        "Are lunch, drinks and transfers included?"
+      ],
+      "url": "https://adventuresbooking.com/#cruising"
+    },
+    {
+      "id": "paddleboarding",
+      "name": "Paddleboarding",
+      "place": "Antalya, Turkey",
+      "idea": "Sunrise on a paddleboard",
+      "intro": "Watch the first light reach the mountains from a board off Antalya. Check the meeting point before arranging an early ride to the beach.",
+      "questions": [
+        "When should we arrive for the sunrise departure?",
+        "Is there a beginner lesson before we set off?",
+        "Which equipment and clothing do you provide?"
+      ],
+      "url": "https://adventuresbooking.com/#paddleboarding"
     },
     {
       "id": "biking",

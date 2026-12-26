@@ -156,6 +156,126 @@
       "lon": 109.15913,
       "precision": "locality",
       "country": "VN"
+    },
+    "cirali": {
+      "lat": 36.41716,
+      "lon": 30.48017,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "datca": {
+      "lat": 36.73778,
+      "lon": 27.68417,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "akyaka": {
+      "lat": 37.0572,
+      "lon": 28.32627,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "alanya": {
+      "lat": 36.54375,
+      "lon": 31.99982,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "cunda": {
+      "lat": 39.332,
+      "lon": 26.66014,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "marmaris": {
+      "lat": 36.855,
+      "lon": 28.27417,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "turgutreis": {
+      "lat": 37.01667,
+      "lon": 27.26667,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "ko-tao": {
+      "lat": 10.09808,
+      "lon": 99.83809,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "ko-chang": {
+      "lat": 12.04888,
+      "lon": 102.29947,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "khao-lak": {
+      "lat": 8.61501,
+      "lon": 98.23994,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "hua-hin": {
+      "lat": 12.57065,
+      "lon": 99.95876,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "ko-lipe": {
+      "lat": 6.4893,
+      "lon": 99.30508,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "ko-samui": {
+      "lat": 9.53567,
+      "lon": 99.93567,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "soma-bay": {
+      "lat": 26.84758,
+      "lon": 33.99041,
+      "precision": "locality",
+      "country": "EG"
+    },
+    "hamata": {
+      "lat": 24.28026,
+      "lon": 35.37922,
+      "precision": "locality",
+      "country": "EG"
+    },
+    "cat-ba": {
+      "lat": 20.72779,
+      "lon": 107.04819,
+      "precision": "locality",
+      "country": "VN"
+    },
+    "ha-long": {
+      "lat": 20.95045,
+      "lon": 107.07336,
+      "precision": "locality",
+      "country": "VN"
+    },
+    "trang-an": {
+      "lat": 20.256667,
+      "lon": 105.896389,
+      "precision": "locality",
+      "country": "VN"
+    },
+    "ho-chi-minh-city": {
+      "lat": 10.82302,
+      "lon": 106.62965,
+      "precision": "locality",
+      "country": "VN"
+    },
+    "can-tho": {
+      "lat": 10.03711,
+      "lon": 105.78825,
+      "precision": "locality",
+      "country": "VN"
     }
   },
   "purpose": "planning_only",
@@ -195,7 +315,34 @@
         "mui-ne",
         "da-nang",
         "phu-quoc",
-        "cam-ranh"
+        "cam-ranh",
+        "cirali",
+        "datca",
+        "akyaka",
+        "alanya",
+        "cunda",
+        "marmaris",
+        "turgutreis",
+        "ko-tao",
+        "ko-chang",
+        "khao-lak",
+        "hua-hin",
+        "ko-lipe",
+        "ko-samui",
+        "soma-bay",
+        "hamata",
+        "cat-ba",
+        "ha-long",
+        "ho-chi-minh-city",
+        "can-tho"
+      ]
+    },
+    {
+      "name": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1438/",
+      "changes": "Converted coordinates to decimal degrees",
+      "area_ids": [
+        "trang-an"
       ]
     }
   ],
@@ -3050,6 +3197,1658 @@
       "climate": null,
       "added": "2026-12-25",
       "revision": "3694505be7be"
+    },
+    {
+      "id": "tr-cirali-boat",
+      "country": "TR",
+      "area_id": "cirali",
+      "category": "boat",
+      "route": "Çıralı → Sazak Bay",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-cirali-boat",
+        "name": "Çıralı Boat Trip · Eren Kaptan",
+        "contact_page": "https://www.ciraliboattrip.com.tr/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 390
+      },
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "From Çıralı to the bays with Captain Eren",
+          "description": "The shared boat visits Sazak and Aquarium bays between 10:30 and 17:00. Lunch is included. Drinks cost extra.",
+          "ask": "Where do we board in Çıralı and which stops allow swimming?",
+          "country": "Turkey",
+          "area": "Çıralı",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/turkey/#tr-cirali-boat"
+        },
+        "ru": {
+          "name": "Из Чиралы в бухты с капитаном Эреном",
+          "description": "С 10:30 до 17:00 катер с группой заходит в бухты Сазак и Аквариум. Обед входит в стоимость, напитки оплачиваются отдельно.",
+          "ask": "Где посадка в Чиралы и в каких бухтах можно будет поплавать?",
+          "country": "Турция",
+          "area": "Чиралы",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-cirali-boat"
+        },
+        "de": {
+          "name": "Mit Kapitän Eren von Çıralı in die Buchten",
+          "description": "Die Gruppentour führt von 10:30 bis 17 Uhr in die Buchten Sazak und Aquarium. Das Mittagessen ist inklusive, Getränke kosten extra.",
+          "ask": "Wo steigen wir in Çıralı ein und in welchen Buchten können wir baden?",
+          "country": "Türkei",
+          "area": "Çıralı",
+          "activity_type": "Bootstouren",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-cirali-boat"
+        },
+        "ar": {
+          "name": "جولة في الخلجان مع القبطان إيرين من تشيرالي",
+          "description": "تمر الرحلة الجماعية بخليجي سازاك وأكواريوم من الساعة 10:30 إلى 17:00. يشمل السعر الغداء وتُدفع تكلفة المشروبات على حدة.",
+          "ask": "أين نركب القارب في تشيرالي وفي أي الخلجان يمكننا السباحة؟",
+          "country": "تركيا",
+          "area": "تشيرالي",
+          "activity_type": "رحلات بالقارب",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-cirali-boat"
+        }
+      },
+      "source": {
+        "url": "https://www.ciraliboattrip.com.tr/",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-26",
+      "revision": "bab844b8920e"
+    },
+    {
+      "id": "tr-datca-dive",
+      "country": "TR",
+      "area_id": "datca",
+      "category": "dive",
+      "route": "Datça harbour",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-datca-dive",
+        "name": "Uçanbalık Dalış Merkezi",
+        "contact_page": "https://www.ucanbalik.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "A first dive with your own instructor",
+          "description": "Look for the Uçanbalık boat in Datça harbour. After a briefing on board, you dive one to one with an instructor.",
+          "ask": "Which berth is the boat at and how long will I spend underwater?",
+          "country": "Turkey",
+          "area": "Datça",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/turkey/#tr-datca-dive"
+        },
+        "ru": {
+          "name": "Первое погружение вдвоём с инструктором",
+          "description": "В гавани Датчи ищите судно Uçanbalık. На борту проходит инструктаж, потом вы погружаетесь один на один с инструктором.",
+          "ask": "У какого причала стоит судно и сколько времени я проведу под водой?",
+          "country": "Турция",
+          "area": "Датча",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-datca-dive"
+        },
+        "de": {
+          "name": "Erster Tauchgang mit Einzelbetreuung",
+          "description": "Im Hafen von Datça liegt die Uçanbalık. Nach der Einweisung an Bord tauchst du allein mit deiner Tauchlehrkraft.",
+          "ask": "An welchem Steg liegt das Boot und wie lange bleibe ich unter Wasser?",
+          "country": "Türkei",
+          "area": "Datça",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-datca-dive"
+        },
+        "ar": {
+          "name": "غطسة أولى مع مدرب خاص",
+          "description": "ابحث عن قارب Uçanbalık في ميناء داتشا. بعد شرح على متنه تنزل إلى الماء برفقة مدرب يرافقك وحدك.",
+          "ask": "عند أي رصيف يرسو القارب وكم يستغرق الغوص؟",
+          "country": "تركيا",
+          "area": "داتشا",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-datca-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.ucanbalik.com/",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-26",
+      "revision": "05be1bd29f99"
+    },
+    {
+      "id": "tr-akyaka-kite",
+      "country": "TR",
+      "area_id": "akyaka",
+      "category": "kite",
+      "route": "Akyaka → Akçapınar beach",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-akyaka-kite",
+        "name": "Kitebase Gökova",
+        "contact_page": "https://www.kitebasegokova.com/",
+        "channels": [
+          "form"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Learn to kitesurf on the Gulf of Gökova",
+          "description": "Kitebase runs beginner lessons at Akçapınar kite beach near Akyaka. Use the beach name when planning your trip from town.",
+          "ask": "Where on the beach do we meet and which equipment is included?",
+          "country": "Turkey",
+          "area": "Akyaka",
+          "activity_type": "Kitesurfing",
+          "url": "https://adventuresbooking.com/turkey/#tr-akyaka-kite"
+        },
+        "ru": {
+          "name": "Первые занятия с кайтом в заливе Гёкова",
+          "description": "Школа проводит занятия для начинающих рядом с Акьякой. Для поездки из посёлка ищите кайт-пляж Акчапынар.",
+          "ask": "В какой части пляжа встречаемся и какое снаряжение входит в урок?",
+          "country": "Турция",
+          "area": "Акьяка",
+          "activity_type": "Кайтсёрфинг",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-akyaka-kite"
+        },
+        "de": {
+          "name": "Kiten lernen am Golf von Gökova",
+          "description": "Kitebase gibt Anfängerkurse am Kitestrand von Akçapınar bei Akyaka. Gib für die Anfahrt den Strand als Ziel an.",
+          "ask": "Wo am Strand treffen wir uns und welche Ausrüstung ist dabei?",
+          "country": "Türkei",
+          "area": "Akyaka",
+          "activity_type": "Kitesurfen",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-akyaka-kite"
+        },
+        "ar": {
+          "name": "تعلم التزلج الشراعي في خليج غوكوفا",
+          "description": "تقدم المدرسة دروسا للمبتدئين قرب أكياكا. عند الانطلاق من البلدة اختر شاطئ أكشابينار المخصص للتزلج الشراعي وجهة لك.",
+          "ask": "أين نلتقي على الشاطئ وما المعدات التي يشملها الدرس؟",
+          "country": "تركيا",
+          "area": "أكياكا",
+          "activity_type": "التزلج الشراعي",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-akyaka-kite"
+        }
+      },
+      "source": {
+        "url": "https://www.kitebasegokova.com/",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-26",
+      "revision": "6ce5350fa613"
+    },
+    {
+      "id": "tr-alanya-boat",
+      "country": "TR",
+      "area_id": "alanya",
+      "category": "boat",
+      "route": "Alanya Castle → Lovers’ Cave",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-alanya-boat",
+        "name": "Alanya Best Tours",
+        "contact_page": "https://www.alanyabesttours.com/en/tour/alanya-boat-tour",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "A pirate boat around Alanya Castle",
+          "description": "Look out for Phosphorus Cave and Lovers’ Cave along the headland. Between swimming stops there is music and entertainment on deck.",
+          "ask": "Which harbour gate should we use if we arrive without a hotel transfer?",
+          "country": "Turkey",
+          "area": "Alanya",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/turkey/#tr-alanya-boat"
+        },
+        "ru": {
+          "name": "На пиратском корабле вокруг крепости Аланьи",
+          "description": "У мыса с крепостью с палубы видны Фосфорная пещера и Пещера влюблённых. Между остановками для купания на борту играют музыку и проводят игры.",
+          "ask": "Через какой вход в порт идти к кораблю, если приедем сами?",
+          "country": "Турция",
+          "area": "Аланья",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-alanya-boat"
+        },
+        "de": {
+          "name": "Im Piratenschiff um die Burg von Alanya",
+          "description": "Am Kap siehst du die Phosphorhöhle und die Höhle der Liebenden. Zwischen den Badepausen gibt es Musik und Unterhaltung an Deck.",
+          "ask": "Welchen Hafeneingang nehmen wir bei eigener Anreise?",
+          "country": "Türkei",
+          "area": "Alanya",
+          "activity_type": "Bootstouren",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-alanya-boat"
+        },
+        "ar": {
+          "name": "على متن سفينة قراصنة حول قلعة ألانيا",
+          "description": "عند الرأس الصخري يظهر كهف الفوسفور وكهف العشاق. بين محطات السباحة يستمتع الركاب بالموسيقى والأنشطة على سطح السفينة.",
+          "ask": "من أي بوابة ندخل الميناء إذا جئنا من دون نقل من الفندق؟",
+          "country": "تركيا",
+          "area": "ألانيا",
+          "activity_type": "رحلات بالقارب",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-alanya-boat"
+        }
+      },
+      "source": {
+        "url": "https://www.alanyabesttours.com/en/tour/alanya-boat-tour",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/alan-ya-turtsiya/",
+        "area": "Alanya",
+        "checked": "2026-12-26",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-26",
+      "revision": "b7a00b705de9"
+    },
+    {
+      "id": "tr-cunda-boat",
+      "country": "TR",
+      "area_id": "cunda",
+      "category": "boat",
+      "route": "Bays of Cunda",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-cunda-boat",
+        "name": "Cunda Tur",
+        "contact_page": "https://www.cundatur.com.tr/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "A boat trip around Cunda with optional lunch",
+          "description": "Cunda Tur offers trips around the island near Ayvalık. Choose a sailing with a meal or one without when comparing departures.",
+          "ask": "Does this trip leave from Cunda or Ayvalık, and which pier should I use?",
+          "country": "Turkey",
+          "area": "Cunda (Alibey)",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/turkey/#tr-cunda-boat"
+        },
+        "ru": {
+          "name": "По бухтам Джунды с обедом или без",
+          "description": "У острова Джунда рядом с Айвалыком есть два варианта прогулки по бухтам. Уточните при выборе рейса, будет ли на борту обед.",
+          "ask": "Этот рейс отправляется с Джунды или из Айвалыка и с какого причала?",
+          "country": "Турция",
+          "area": "Джунда (Алибей)",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-cunda-boat"
+        },
+        "de": {
+          "name": "Bootstour um Cunda mit oder ohne Essen",
+          "description": "Cunda Tur fährt zu den Buchten der Insel bei Ayvalık. Zur Wahl stehen Fahrten mit und ohne Essen an Bord.",
+          "ask": "Startet diese Fahrt in Cunda oder Ayvalık und an welchem Steg?",
+          "country": "Türkei",
+          "area": "Cunda (Alibey)",
+          "activity_type": "Bootstouren",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-cunda-boat"
+        },
+        "ar": {
+          "name": "جولة في خلجان جوندا مع خيار الغداء",
+          "description": "تقدم الشركة جولات في خلجان الجزيرة قرب أيفاليك. يمكنك اختيار رحلة مع وجبة على متن القارب أو من دونها.",
+          "ask": "هل تنطلق هذه الرحلة من جوندا أم من أيفاليك ومن أي رصيف؟",
+          "country": "تركيا",
+          "area": "جوندا (علي بيه)",
+          "activity_type": "رحلات بالقارب",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-cunda-boat"
+        }
+      },
+      "source": {
+        "url": "https://www.cundatur.com.tr/",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-26",
+      "revision": "6f40cd00ca15"
+    },
+    {
+      "id": "tr-marmaris-boat",
+      "country": "TR",
+      "area_id": "marmaris",
+      "category": "boat",
+      "route": "Marmaris → Paradise Island → Turunç",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-marmaris-boat",
+        "name": "Marmaris Water Sports",
+        "contact_page": "https://marmariswatersports.life/en/boat-trips-marmaris",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "By gulet to Turunç village",
+          "description": "The gulet leaves Marmaris harbour. Swim by Paradise Island and go ashore for a walk through Turunç.",
+          "ask": "How long do we have ashore and where do we reboard in Turunç?",
+          "country": "Turkey",
+          "area": "Marmaris",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/turkey/#tr-marmaris-boat"
+        },
+        "ru": {
+          "name": "На гулете в посёлок Турунч",
+          "description": "Гулета выходит из порта Мармариса. У Райского острова можно поплавать, а в Турунче сойти на берег и прогуляться по посёлку.",
+          "ask": "Сколько времени будет на берегу и где снова сесть на гулету в Турунче?",
+          "country": "Турция",
+          "area": "Мармарис",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-marmaris-boat"
+        },
+        "de": {
+          "name": "Mit der Gulet nach Turunç",
+          "description": "Die Gulet legt in Marmaris ab. Vor der Paradiesinsel kannst du schwimmen und in Turunç an Land durch den Ort bummeln.",
+          "ask": "Wie lange bleiben wir an Land und wo steigen wir in Turunç wieder ein?",
+          "country": "Türkei",
+          "area": "Marmaris",
+          "activity_type": "Bootstouren",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-marmaris-boat"
+        },
+        "ar": {
+          "name": "بالمركب الخشبي إلى قرية تورونتش",
+          "description": "ينطلق المركب من ميناء مرمريس. يمكنك السباحة قرب جزيرة الجنة ثم النزول للتجول في قرية تورونتش.",
+          "ask": "كم من الوقت نقضي على البر وأين نعود إلى المركب في تورونتش؟",
+          "country": "تركيا",
+          "area": "مرمريس",
+          "activity_type": "رحلات بالقارب",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-marmaris-boat"
+        }
+      },
+      "source": {
+        "url": "https://marmariswatersports.life/en/boat-trips-marmaris",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/marmaris-turtsiya/",
+        "area": "Marmaris",
+        "checked": "2026-12-26",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-26",
+      "revision": "493bad369e57"
+    },
+    {
+      "id": "tr-turgutreis-boat",
+      "country": "TR",
+      "area_id": "turgutreis",
+      "category": "boat",
+      "route": "Turgutreis harbour → bays",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-turgutreis-boat",
+        "name": "Bodrum Travel · Evoteli",
+        "contact_page": "https://www.bodrumtravel.com.tr/en/daily-excursions/bodrum-turgutreis-day-trip-boat-tour/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Swimming stops from Turgutreis",
+          "description": "The day boat starts in Turgutreis on the western side of the Bodrum peninsula. It visits several bays and breaks for a meal at the second stop.",
+          "ask": "Is a transfer to Turgutreis harbour included for my hotel?",
+          "country": "Turkey",
+          "area": "Turgutreis",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/turkey/#tr-turgutreis-boat"
+        },
+        "ru": {
+          "name": "Из Тургутрейса на купание в бухтах",
+          "description": "Судно выходит из Тургутрейса на западе полуострова Бодрум. За день вы побываете в нескольких бухтах. На второй остановке предусмотрен обед.",
+          "ask": "Входит ли в стоимость трансфер от моего отеля до порта Тургутрейса?",
+          "country": "Турция",
+          "area": "Тургутрейс",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-turgutreis-boat"
+        },
+        "de": {
+          "name": "Badetour ab Turgutreis",
+          "description": "Das Boot startet in Turgutreis im Westen der Halbinsel Bodrum. Es fährt mehrere Buchten an. Beim zweiten Halt gibt es eine Essenspause.",
+          "ask": "Ist die Fahrt von meinem Hotel zum Hafen von Turgutreis inbegriffen?",
+          "country": "Türkei",
+          "area": "Turgutreis",
+          "activity_type": "Bootstouren",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-turgutreis-boat"
+        },
+        "ar": {
+          "name": "جولة سباحة من تورغوت ريس",
+          "description": "ينطلق القارب من تورغوت ريس غرب شبه جزيرة بودروم. يمر بعدة خلجان خلال اليوم ويتوقف للغداء في المحطة الثانية.",
+          "ask": "هل يشمل السعر النقل من فندقي إلى ميناء تورغوت ريس؟",
+          "country": "تركيا",
+          "area": "تورغوت ريس",
+          "activity_type": "رحلات بالقارب",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-turgutreis-boat"
+        }
+      },
+      "source": {
+        "url": "https://www.bodrumtravel.com.tr/en/daily-excursions/bodrum-turgutreis-day-trip-boat-tour/",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-26",
+      "revision": "f92f8d6e3575"
+    },
+    {
+      "id": "th-ko-tao-dive",
+      "country": "TH",
+      "area_id": "ko-tao",
+      "category": "dive",
+      "route": "Sairee Beach, Ko Tao",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-ko-tao-dive",
+        "name": "Roctopus Dive",
+        "contact_page": "https://www.roctopusdive.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Three days of Open Water training on Ko Tao",
+          "description": "Roctopus runs a three-day course for first-time divers. Its base is in the middle of Sairee Beach on Ko Tao.",
+          "ask": "Can I study the theory before I arrive and how many sea dives are in the course?",
+          "country": "Thailand",
+          "area": "Ko Tao",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/thailand/#th-ko-tao-dive"
+        },
+        "ru": {
+          "name": "Курс Open Water за три дня на Ко Тао",
+          "description": "Курс для начинающих занимает три дня. Школа Roctopus находится в центральной части пляжа Сайри на Ко Тао.",
+          "ask": "Можно ли пройти теорию до приезда и сколько погружений в море входит в курс?",
+          "country": "Таиланд",
+          "area": "Ко Тао",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-ko-tao-dive"
+        },
+        "ar": {
+          "name": "دورة الغوص في المياه المفتوحة في كو تاو خلال ثلاثة أيام",
+          "description": "تستغرق دورة المبتدئين ثلاثة أيام. يقع مركز روكتوبوس في وسط شاطئ سايري على جزيرة كو تاو.",
+          "ask": "هل يمكنني دراسة الجزء النظري قبل الوصول وكم غطسة في البحر تشملها الدورة؟",
+          "country": "تايلاند",
+          "area": "كو تاو",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-ko-tao-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.roctopusdive.com/",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/ko-tao-tailand/",
+        "area": "Ko Tao",
+        "checked": "2026-12-26",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-26",
+      "revision": "b187e93cff17"
+    },
+    {
+      "id": "th-ko-chang-dive",
+      "country": "TH",
+      "area_id": "ko-chang",
+      "category": "dive",
+      "route": "Ko Chang",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-ko-chang-dive",
+        "name": "BB Divers",
+        "contact_page": "https://bbdivers.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Try scuba diving from Ko Chang",
+          "description": "BB Divers offers Discover Scuba Diving for newcomers. Choose the Ko Chang branch when enquiring, as the centre also operates on Ko Kood.",
+          "ask": "Where do beginners meet on Ko Chang and is pickup from my beach available?",
+          "country": "Thailand",
+          "area": "Ko Chang",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/thailand/#th-ko-chang-dive"
+        },
+        "ru": {
+          "name": "Пробное погружение на Ко Чанге",
+          "description": "У BB Divers есть вводная программа Discover Scuba Diving. Для первого погружения укажите филиал на Ко Чанге. У школы есть ещё одна база на Ко Куде.",
+          "ask": "Где на Ко Чанге собираются новички и можно ли доехать с вами от моего пляжа?",
+          "country": "Таиланд",
+          "area": "Ко Чанг",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-ko-chang-dive"
+        },
+        "ar": {
+          "name": "تجربة الغوص من جزيرة كو تشانغ",
+          "description": "يقدم مركز بي بي دايفرز تجربة غوص للمبتدئين. اختر فرع كو تشانغ عند الاستفسار لأن للمركز فرعا آخر في كو كود.",
+          "ask": "أين يلتقي المبتدئون في كو تشانغ وهل يمكن نقلي من الشاطئ الذي أقيم قربه؟",
+          "country": "تايلاند",
+          "area": "كو تشانغ",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-ko-chang-dive"
+        }
+      },
+      "source": {
+        "url": "https://bbdivers.com/",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/ko-chang-tailand/",
+        "area": "Ko Chang",
+        "checked": "2026-12-26",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-26",
+      "revision": "aa4c3a6aa74f"
+    },
+    {
+      "id": "th-khao-lak-dive",
+      "country": "TH",
+      "area_id": "khao-lak",
+      "category": "dive",
+      "route": "Khao Lak → house reef",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-khao-lak-dive",
+        "name": "Sea Turtle Divers",
+        "contact_page": "https://www.seaturtledivers.com/en/discover-scuba-diving/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "From a pool to two reef dives in Khao Lak",
+          "description": "Start in the pool with an SSI instructor and make two dives on the local reef the same day. You can join without a dive certificate.",
+          "ask": "Where is the pool and how do we get from there to the reef?",
+          "country": "Thailand",
+          "area": "Khao Lak",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/thailand/#th-khao-lak-dive"
+        },
+        "ru": {
+          "name": "Из бассейна на два погружения в Као Лаке",
+          "description": "Сначала вы тренируетесь в бассейне с инструктором SSI, затем в тот же день дважды погружаетесь на местном рифе. Сертификат дайвера не требуется.",
+          "ask": "Где находится бассейн и как от него добраться до рифа?",
+          "country": "Таиланд",
+          "area": "Као Лак",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-khao-lak-dive"
+        },
+        "ar": {
+          "name": "من المسبح إلى غطستين عند شعاب خاو لاك",
+          "description": "تبدأ في المسبح مع مدرب من SSI ثم تقوم بغطستين عند الشعاب المحلية في اليوم نفسه. لا تحتاج إلى شهادة غوص مسبقة.",
+          "ask": "أين يقع المسبح وكيف ننتقل منه إلى الشعاب؟",
+          "country": "تايلاند",
+          "area": "خاو لاك",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-khao-lak-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.seaturtledivers.com/en/discover-scuba-diving/",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-26",
+      "revision": "efac07b9a4b2"
+    },
+    {
+      "id": "th-hua-hin-kite",
+      "country": "TH",
+      "area_id": "hua-hin",
+      "category": "kite",
+      "route": "Hua Hin beach",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-hua-hin-kite",
+        "name": "Duotone Kiteboarding Club",
+        "contact_page": "https://www.dkb-club.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Kitesurfing lessons with gear in Hua Hin",
+          "description": "The club teaches beginners on the coast of Hua Hin. The lesson includes use of a kite, board, harness and helmet.",
+          "ask": "What time suits the wind on my date and where on the beach should I meet you?",
+          "country": "Thailand",
+          "area": "Hua Hin",
+          "activity_type": "Kitesurfing",
+          "url": "https://adventuresbooking.com/thailand/#th-hua-hin-kite"
+        },
+        "ru": {
+          "name": "Занятия с кайтом и снаряжением в Хуахине",
+          "description": "В Хуахине клуб обучает кайтсёрфингу с нуля. На время урока предоставляют кайт, доску, трапецию и шлем.",
+          "ask": "В какое время в мой день ожидается подходящий ветер и где на пляже встречаемся?",
+          "country": "Таиланд",
+          "area": "Хуахин",
+          "activity_type": "Кайтсёрфинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-hua-hin-kite"
+        },
+        "ar": {
+          "name": "دروس التزلج الشراعي مع المعدات في هوا هين",
+          "description": "يقدم النادي دروسا للمبتدئين على ساحل هوا هين. يشمل الدرس استخدام الطائرة الشراعية واللوح والحزام والخوذة.",
+          "ask": "ما الوقت المناسب للرياح في يوم زيارتي وأين ألتقي بكم على الشاطئ؟",
+          "country": "تايلاند",
+          "area": "هوا هين",
+          "activity_type": "التزلج الشراعي",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-hua-hin-kite"
+        }
+      },
+      "source": {
+        "url": "https://www.dkb-club.com/",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-26",
+      "revision": "a29e554738f7"
+    },
+    {
+      "id": "th-ko-lipe-dive",
+      "country": "TH",
+      "area_id": "ko-lipe",
+      "category": "dive",
+      "route": "Ko Lipe shallows → reef",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-ko-lipe-dive",
+        "name": "KLD School",
+        "contact_page": "https://www.kolipediving.com/try-dive-experience.html",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Shallow-water practice before a first dive on Ko Lipe",
+          "description": "Practise the basics where you can stand in the water. Each instructor takes up to two students for the introductory dive.",
+          "ask": "Can I decide on a second dive after the first one and what park fees apply?",
+          "country": "Thailand",
+          "area": "Ko Lipe",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/thailand/#th-ko-lipe-dive"
+        },
+        "ru": {
+          "name": "Первое погружение на Ко Липе с тренировкой у берега",
+          "description": "Сначала вы отрабатываете навыки у пляжа там, где можно встать на дно. На пробном погружении у одного инструктора не больше двух учеников.",
+          "ask": "Можно ли решить насчёт второго погружения после первого и сколько стоит вход в морской парк?",
+          "country": "Таиланд",
+          "area": "Ко Липе",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-ko-lipe-dive"
+        },
+        "ar": {
+          "name": "التدرب قرب شاطئ كو ليبي قبل الغوص الأول",
+          "description": "تتدرب أولا قرب الشاطئ في مياه يمكنك الوقوف فيها. يرافق كل مدرب متدربين اثنين على الأكثر في تجربة الغوص.",
+          "ask": "هل يمكنني اختيار غطسة ثانية بعد الأولى وما رسوم دخول المتنزه البحري؟",
+          "country": "تايلاند",
+          "area": "كو ليبي",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-ko-lipe-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.kolipediving.com/try-dive-experience.html",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-26",
+      "revision": "0e42bf331e33"
+    },
+    {
+      "id": "th-ko-samui-dive",
+      "country": "TH",
+      "area_id": "ko-samui",
+      "category": "dive",
+      "route": "Ko Samui → open water",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-ko-samui-dive",
+        "name": "Bophut Diving",
+        "contact_page": "https://bophutdiving.com/scuba-diver-description/",
+        "channels": [
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": {
+        "minimum_years": 10
+      },
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Scuba Diver training from Ko Samui",
+          "description": "The course combines theory, pool practice and two boat dives. The resulting qualification is for diving under professional supervision.",
+          "ask": "Which certification can I earn and where does the boat leave from?",
+          "country": "Thailand",
+          "area": "Ko Samui",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/thailand/#th-ko-samui-dive"
+        },
+        "ru": {
+          "name": "Курс Scuba Diver на Самуи",
+          "description": "В курс входят теория, занятия в бассейне и два погружения с лодки. После курса можно погружаться под наблюдением специалиста.",
+          "ask": "Какой сертификат я получу и откуда отправляется лодка?",
+          "country": "Таиланд",
+          "area": "Самуи",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-ko-samui-dive"
+        },
+        "ar": {
+          "name": "دورة غواص مبتدئ في كو ساموي",
+          "description": "تجمع الدورة بين الدراسة النظرية والتدريب في المسبح وغطستين من القارب. تؤهلك الشهادة للغوص تحت إشراف مختص.",
+          "ask": "ما الشهادة التي يمكنني الحصول عليها ومن أين ينطلق القارب؟",
+          "country": "تايلاند",
+          "area": "كو ساموي",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-ko-samui-dive"
+        }
+      },
+      "source": {
+        "url": "https://bophutdiving.com/scuba-diver-description/",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level",
+          "age_policy"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/samui-tailand/",
+        "area": "Ko Samui",
+        "checked": "2026-12-26",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-26",
+      "revision": "06dc7dd98f10"
+    },
+    {
+      "id": "eg-soma-bay-kite",
+      "country": "EG",
+      "area_id": "soma-bay",
+      "category": "kite",
+      "route": "Soma Bay",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-soma-bay-kite",
+        "name": "7 Bft KiteHouse Soma Bay",
+        "contact_page": "https://kitehouse-somabay.com/kitesurfing/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Learning kite control in Soma Bay",
+          "description": "The level 1 and 2 course covers setting up the kite and steering it. Ask about wind before planning your first time on the water.",
+          "ask": "How much time is spent on the water and what happens if the wind drops?",
+          "country": "Egypt",
+          "area": "Soma Bay",
+          "activity_type": "Kitesurfing",
+          "url": "https://adventuresbooking.com/egypt/#eg-soma-bay-kite"
+        },
+        "ru": {
+          "name": "Управление кайтом в Сома-Бей",
+          "description": "На начальном курсе первой и второй ступени учат собирать кайт и управлять им. Перед первым выходом на воду уточните прогноз ветра у школы.",
+          "ask": "Сколько времени займёт практика на воде и что будет, если ветер стихнет?",
+          "country": "Египет",
+          "area": "Сома-Бей",
+          "activity_type": "Кайтсёрфинг",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-soma-bay-kite"
+        },
+        "de": {
+          "name": "Den Kite steuern lernen in Soma Bay",
+          "description": "Im Anfängerkurs der Stufen 1 und 2 lernst du, den Kite aufzubauen und zu steuern. Frag vor der ersten Einheit auf dem Wasser nach dem Wind.",
+          "ask": "Wie viel Zeit verbringen wir auf dem Wasser und was passiert bei Flaute?",
+          "country": "Ägypten",
+          "area": "Soma Bay",
+          "activity_type": "Kitesurfen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-soma-bay-kite"
+        }
+      },
+      "source": {
+        "url": "https://kitehouse-somabay.com/kitesurfing/",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-26",
+      "revision": "81de151803a7"
+    },
+    {
+      "id": "eg-hamata-dive",
+      "country": "EG",
+      "area_id": "hamata",
+      "category": "dive",
+      "route": "Port Hamata → Hamata Islands",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-hamata-dive",
+        "name": "Blue Submarine",
+        "contact_page": "https://www.bluesubmarine.it/en/escursioni-2/diving-center-hamata.html",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Boat diving near the Hamata Islands",
+          "description": "Blue Submarine takes divers from Port Hamata to reefs in the Wadi El Gemal area. A minimum group size applies to the day trip.",
+          "ask": "How many divers are needed for the trip and where is the meeting point?",
+          "country": "Egypt",
+          "area": "Hamata",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/egypt/#eg-hamata-dive"
+        },
+        "ru": {
+          "name": "На дайвинг к островам Хамата",
+          "description": "Из порта Хамата дайверов везут к рифам в районе Вади-эль-Гемаль. Для дневного выхода нужно собрать группу.",
+          "ask": "Сколько дайверов нужно для выхода и где собирается группа?",
+          "country": "Египет",
+          "area": "Хамата",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-hamata-dive"
+        },
+        "de": {
+          "name": "Bootstauchen vor den Hamata-Inseln",
+          "description": "Die Boote von Blue Submarine fahren vom Hafen Hamata zu Riffen im Gebiet Wadi El Gemal. Für die Tagestour gilt eine Mindestteilnehmerzahl.",
+          "ask": "Wie viele Taucher braucht ihr für die Ausfahrt und wo treffen wir uns?",
+          "country": "Ägypten",
+          "area": "Hamata",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-hamata-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.bluesubmarine.it/en/escursioni-2/diving-center-hamata.html",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-26",
+      "revision": "a839bd58b2ab"
+    },
+    {
+      "id": "vn-cat-ba-kayak",
+      "country": "VN",
+      "area_id": "cat-ba",
+      "category": "kayak",
+      "route": "Cat Ba → Lan Ha Bay",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-cat-ba-kayak",
+        "name": "Cat Ba Ventures",
+        "contact_page": "https://catbaventures.com/cat-ba-tours/lan-ha-bay-boat-trip-kayaking-half-day.html",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 240
+      },
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Half a day by boat and kayak in Lan Ha Bay",
+          "description": "Leave Cat Ba in the morning or afternoon. The boat passes a floating fishing village before you take a kayak out among the limestone islands.",
+          "ask": "Can you pick us up at our hotel on Cat Ba and how long do we paddle?",
+          "country": "Vietnam",
+          "area": "Cat Ba",
+          "activity_type": "Kayaking",
+          "url": "https://adventuresbooking.com/vietnam/#vn-cat-ba-kayak"
+        },
+        "ru": {
+          "name": "На лодке и каяке по бухте Ланха за полдня",
+          "description": "С Катба можно отправиться утром или после обеда. Лодка пройдёт мимо плавучей рыбацкой деревни. Дальше вы пересядете в каяк и поплывёте между известняковыми островами.",
+          "ask": "Заберёте ли вы нас из отеля на Катба и сколько времени мы проведём на каяках?",
+          "country": "Вьетнам",
+          "area": "Катба",
+          "activity_type": "Каякинг",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-cat-ba-kayak"
+        }
+      },
+      "source": {
+        "url": "https://catbaventures.com/cat-ba-tours/lan-ha-bay-boat-trip-kayaking-half-day.html",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-26",
+      "revision": "9f865896e789"
+    },
+    {
+      "id": "vn-ha-long-boat",
+      "country": "VN",
+      "area_id": "ha-long",
+      "category": "boat",
+      "route": "Ha Long → Luon Cave",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-ha-long-boat",
+        "name": "Ambassador Cruise",
+        "contact_page": "https://ambassadorcruise.com/ambassador-day-cruise/",
+        "channels": [
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Day cruise from Ha Long to Luon Cave",
+          "description": "The cruise starts at Ha Long International Cruise Port in Bai Chay. At Luon Cave, a kayak or a ride in a bamboo boat costs extra.",
+          "ask": "Where do I check in on my date and can I choose the bamboo boat on board?",
+          "country": "Vietnam",
+          "area": "Ha Long",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/vietnam/#vn-ha-long-boat"
+        },
+        "ru": {
+          "name": "Дневной круиз из Халонга к пещере Луон",
+          "description": "Судно отправляется из международного круизного порта Халонга в районе Байчай. У пещеры Луон можно за доплату выбрать каяк или прогулку на бамбуковой лодке.",
+          "ask": "Где пройти регистрацию в день поездки и можно ли выбрать бамбуковую лодку уже на борту?",
+          "country": "Вьетнам",
+          "area": "Халонг",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-ha-long-boat"
+        }
+      },
+      "source": {
+        "url": "https://ambassadorcruise.com/ambassador-day-cruise/",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/khalong-v-etnam/",
+        "area": "Ha Long",
+        "checked": "2026-12-26",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-26",
+      "revision": "c387fa90ba8d"
+    },
+    {
+      "id": "vn-trang-an-boat",
+      "country": "VN",
+      "area_id": "trang-an",
+      "category": "boat",
+      "route": "Bai Dinh → Trang An → Mua Cave",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-trang-an-boat",
+        "name": "OneVivu Travel · Ninh Binh One Day Tours",
+        "contact_page": "https://ninhbinhonedaytours.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Trang An by boat on a day trip in Ninh Binh",
+          "description": "The day tour pairs a boat ride through Trang An with visits to Bai Dinh Pagoda and Mua Cave. The map shows the landscape complex.",
+          "ask": "Can I join in Ninh Binh and where exactly do we board the boat?",
+          "country": "Vietnam",
+          "area": "Trang An",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/vietnam/#vn-trang-an-boat"
+        },
+        "ru": {
+          "name": "На лодке по Чангану в провинции Ниньбинь",
+          "description": "В поездке на день прогулку на лодке по Чангану совмещают с посещением пагоды Байдинь и пещеры Муа. На карте отмечена территория природного комплекса.",
+          "ask": "Можно ли присоединиться в Ниньбине и где именно садиться в лодку?",
+          "country": "Вьетнам",
+          "area": "Чанган",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-trang-an-boat"
+        }
+      },
+      "source": {
+        "url": "https://ninhbinhonedaytours.com/",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-26",
+      "revision": "e6a317caebb6"
+    },
+    {
+      "id": "vn-ho-chi-minh-city-boat",
+      "country": "VN",
+      "area_id": "ho-chi-minh-city",
+      "category": "boat",
+      "route": "Bach Dang pier → Saigon River",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-ho-chi-minh-city-boat",
+        "name": "Les Rives",
+        "contact_page": "https://lesrivesexperience.com/tours/saigon-sunset-cruise/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Sunset by speedboat on the Saigon River",
+          "description": "Board at Bach Dang pier in Ho Chi Minh City. The speedboat takes you past the riverfront as the city lights come on and returns to the same pier.",
+          "ask": "Is my hotel in the pickup area or should I meet you at the pier?",
+          "country": "Vietnam",
+          "area": "Ho Chi Minh City",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/vietnam/#vn-ho-chi-minh-city-boat"
+        },
+        "ru": {
+          "name": "На катере по реке Сайгон на закате",
+          "description": "От причала Батьданг в Хошимине катер идёт вдоль набережных. Вы увидите, как загораются огни города, и вернётесь к тому же причалу.",
+          "ask": "Мой отель входит в зону трансфера или лучше встретиться у причала?",
+          "country": "Вьетнам",
+          "area": "Хошимин",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-ho-chi-minh-city-boat"
+        }
+      },
+      "source": {
+        "url": "https://lesrivesexperience.com/tours/saigon-sunset-cruise/",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/khoshimin-v-etnam/",
+        "area": "Ho Chi Minh City",
+        "checked": "2026-12-26",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-26",
+      "revision": "96281e75bce3"
+    },
+    {
+      "id": "vn-can-tho-boat",
+      "country": "VN",
+      "area_id": "can-tho",
+      "category": "boat",
+      "route": "Can Tho → Cai Rang market",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-can-tho-boat",
+        "name": "Vemekong Travel · Cantho River Tour",
+        "contact_page": "https://vemekong.com/tours/can-tho-floating-market-small-canals",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-26",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "By sampan to Cai Rang market and the smaller canals",
+          "description": "Take a small wooden boat from Can Tho to the floating market. The route continues along narrow canals and includes a stop at a cacao farm.",
+          "ask": "Which departure gives us time to see the market trading and where do we board?",
+          "country": "Vietnam",
+          "area": "Can Tho",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/vietnam/#vn-can-tho-boat"
+        },
+        "ru": {
+          "name": "На сампане к рынку Кайранг и по малым каналам",
+          "description": "Из Кантхо вы отправитесь на плавучий рынок на небольшой лодке-сампане. Затем пройдёте по узким каналам и заглянете на ферму, где выращивают какао.",
+          "ask": "Во сколько лучше выйти, чтобы застать торговлю на рынке, и где садиться в лодку?",
+          "country": "Вьетнам",
+          "area": "Кантхо",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-can-tho-boat"
+        }
+      },
+      "source": {
+        "url": "https://vemekong.com/tours/can-tho-floating-market-small-canals",
+        "checked": "2026-12-26",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-26",
+      "revision": "bf56a932332f"
     }
   ]
 }

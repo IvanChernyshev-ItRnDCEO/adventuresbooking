@@ -1,0 +1,83 @@
+name: Refresh marine forecast
+on:
+  schedule:
+    - cron: '23 2,5,8,11,14,17,20,23 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: marine-forecast
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    outputs:
+      forecast: ${{ steps.collect.outputs.forecast }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          sparse-checkout: .github/marine
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: marine
+          path: previous
+          persist-credentials: false
+      - name: Fetch and validate NOAA wave fields
+        id: collect
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/waves"
+          "$RUNNER_TEMP/waves/bin/python" -m pip install --only-binary=:all: 'numpy>=2.2,<3' 'Pillow>=12,<14'
+          prior=previous/forecast.json
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then prior=''; fi
+          "$RUNNER_TEMP/waves/bin/python" -B .github/marine/collect.py forecast.json $prior
+          if [[ -s forecast.json ]]; then
+            echo "forecast=$(base64 -w0 forecast.json)" >> "$GITHUB_OUTPUT"
+          fi
+  publish:
+    needs: collect
+    if: needs.collect.outputs.forecast != '' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: marine
+      - name: Publish only complete, current forecasts to the data branch
+        env:
+          FORECAST_B64: ${{ needs.collect.outputs.forecast }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64, datetime as dt, json, os, pathlib
+          dest=pathlib.Path('forecast.json')
+          new=base64.b64decode(os.environ['FORECAST_B64'],validate=True)
+          assert len(new)<75000
+          data=json.loads(new)
+          prev=json.loads(dest.read_bytes())
+          run=dt.datetime.fromisoformat(data['run'].replace('Z','+00:00'))
+          assert 0<=(dt.datetime.now(dt.timezone.utc)-run).total_seconds()<54000
+          assert data['schema']==prev['schema']=='ab.gfswave.v1'
+          assert data['hours']==list(range(3,49,3))
+          assert data['fields']==prev['fields']
+          assert data['areas'].keys()>=prev['areas'].keys()
+          for row in data['areas'].values():
+              assert len(row['values'])==16
+              assert all(len(v)==5 and all(type(n) in (float,int) and 0<=n<=360 for n in v) for v in row['values'])
+          if data['run']>=prev['run']:
+              dest.write_bytes(new)
+          PY
+          if git diff --quiet -- forecast.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- forecast.json
+          git commit -m "Refresh NOAA marine forecast" -- forecast.json
+          git push origin HEAD:refs/heads/marine

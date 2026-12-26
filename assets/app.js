@@ -2,6 +2,88 @@
 const $ = (s, root=document) => root.querySelector(s)
 const all = (s,root=document) => Array.from(root.querySelectorAll(s))
 document.documentElement.classList.add('js')
+const languagePicker=$('#site-language')
+let languageIndex=0, translate=text=>text
+if(languagePicker){
+  const url=new URL(location.href)
+  const {languages,countries,categories,areas,trips}=JSON.parse($('#atlas-data').textContent)
+  const {words,paths}=JSON.parse($('#home-language').textContent)
+  let saved
+  try{saved=localStorage.getItem('ab.site.language')}catch{}
+  const lang=[url.searchParams.get('lang'),saved,'en'].find(l=>languages.includes(l))
+  languageIndex=languages.indexOf(lang)
+  languagePicker.value=lang
+  $('#language-code').textContent=lang.toUpperCase()
+  function remember(l){
+    try{
+      localStorage.setItem('ab.site.language',l)
+      localStorage.setItem('ab.map.language',l)
+    }catch{}
+  }
+  if(url.searchParams.get('lang')===lang)remember(lang)
+  languagePicker.onchange=()=>{
+    remember(languagePicker.value)
+    url.searchParams.set('lang',languagePicker.value)
+    url.searchParams.delete('maplang')
+    url.hash=location.hash
+    location.assign(url)
+  }
+  if(languageIndex){
+    document.documentElement.lang=lang
+    document.documentElement.dir=lang==='ar'?'rtl':'ltr'
+    const local=arr=>arr[languageIndex]||arr[0]
+    for(const arr of [...Object.values(countries),...Object.values(categories)]){
+      if(!Object.hasOwn(words,arr[0]))words[arr[0]]=arr.slice(1)
+    }
+    translate=text=>words[text]?.[languageIndex-1]||text
+    const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT)
+    while(walker.nextNode()){
+      const node=walker.currentNode
+      if(node.parentElement.closest('script,#explore,.language-control,.mini-grid,.country-links,.logo,.brand'))continue
+      const key=node.data.trim()
+      if(key && words[key])node.data=node.data.replace(key,translate(key))
+    }
+    for(const el of all('[aria-label],[placeholder]')){
+      if(el.closest('#explore'))continue
+      for(const attr of ['aria-label','placeholder'])if(el.hasAttribute(attr))el.setAttribute(attr,translate(el.getAttribute(attr)))
+    }
+    for(const dot of all('[data-slide]')){
+      for(const key of ['line','accent','copy','place'])dot.dataset[key]=translate(dot.dataset[key])
+      dot.setAttribute('aria-label',dot.dataset.place)
+    }
+    const byId=new Map(trips.map(t=>[t.id,t]))
+    for(const row of all('#matches a')){
+      const trip=byId.get(row.hash.slice(1))
+      if(!trip)continue
+      const v=trip.versions[lang]
+      row.href=v.path
+      row.hreflang=v.pageLang
+      $('small',row).textContent=local(areas[trip.area].name)+' · '+local(countries[row.dataset.place])+(v.pageLang!==lang?' (EN)':'')
+      $('h3',row).textContent=v.name
+    }
+    for(const link of all('.country-gallery a,#menu .navdrop a')){
+      const [path,fragment]=link.getAttribute('href').split('#')
+      const route=Object.values(paths).find(arr=>arr[0]===path)
+      if(route){
+        link.href=local(route)+(fragment?'#'+fragment:'')
+        if(local(route)===path){
+          link.hreflang='en'
+          const title=$('h3',link)||link
+          title.firstChild.appendData(' (EN)')
+        }
+      }
+      const count=$('span',link)
+      if(count)count.textContent=local(['Activities','Занятий','Aktivitäten','الأنشطة'])+' · '+parseInt(count.textContent)
+    }
+    document.title='Adventures Booking | '+translate('Outdoor adventures')
+    $('[role=status]',$('.dirfilter')).firstChild.data=local(['Results','Найдено','Treffer','النتائج'])+' · '
+    const form=$('#builder').elements
+    form.place.value=translate(form.place.value)
+    form.language.value=local(['English','Русский','Deutsch','العربية'])
+    form.ages.placeholder='8, 12'
+  }
+}
+
 // Keep directory links canonical on a server and usable when opened from a ZIP.
 if (location.protocol==='file:') {
   for (const link of all('a[href]')) {
@@ -50,7 +132,7 @@ if ($('.dirfilter')) {
       row.hidden=!match || (lookup && n>=limit)
       if(match)n++
     })
-    $('[data-total]').textContent=lookup && n>limit ? limit+' of '+n : n
+    $('[data-total]').textContent=lookup && n>limit ? limit+(languageIndex?' / ':' of ')+n : n
     $('[data-empty]').hidden=n!==0
     if(lookup){
       more.parentElement.hidden=n<=batch
@@ -124,6 +206,11 @@ if ($('#planning-data')) initHome()
 function initHome(){
   const data=JSON.parse($('#planning-data').textContent)
   const {ideas,example}=data
+  if(languageIndex)for(const idea of ideas){
+    idea.name=translate(idea.name)
+    idea.place=translate(idea.place)
+    idea.questions=idea.questions.map(translate)
+  }
   const getIdea=id=>ideas.find(a=>a.id===id)
   const dots=all('[data-slide]')
   const scene=$('.landscape')
@@ -133,7 +220,7 @@ function initHome(){
   let playing=!motion.matches, timer, visible=true
   function schedule(){
     clearTimeout(timer)
-    rotation.setAttribute('aria-label',playing?'Pause slideshow':'Play slideshow')
+    rotation.setAttribute('aria-label',translate(playing?'Pause slideshow':'Play slideshow'))
     hero.classList.toggle('paused',!playing)
     if(!playing || document.hidden || !visible)return
     timer=setTimeout(()=>{
@@ -202,7 +289,7 @@ function initHome(){
   function expandList(open){
     cards.classList.toggle('expanded',open)
     expand.setAttribute('aria-expanded',open)
-    $('span',expand).textContent=open?'Show fewer':'View all ideas'
+    $('span',expand).textContent=translate(open?'Show fewer':'View all ideas')
   }
   expand.onclick=()=>expandList(!cards.classList.contains('expanded'))
 
@@ -218,20 +305,20 @@ function initHome(){
   function syncSaved(){
     $('#count').textContent=selected.size
     $('#count').hidden=selected.size===0
-    $('#saved-button').setAttribute('aria-label',`Saved activities (${selected.size})`)
+    $('#saved-button').setAttribute('aria-label',`${translate('Saved activities')} (${selected.size})`)
     all('[data-save]').forEach(button=>{
       const id=button.dataset.save
       const on=selected.has(id)
       button.setAttribute('aria-pressed',on)
-      button.setAttribute('aria-label',on?`Remove ${getIdea(id).name} from saved`:`Save ${getIdea(id).name}`)
+      button.setAttribute('aria-label',translate(on?'Remove from saved':'Save')+' '+getIdea(id).name)
     })
   }
   function drawList(){
     const list=$('#shortlist')
     list.replaceChildren()
-    $('#saves-note').textContent=selected.size?
+    $('#saves-note').textContent=translate(selected.size?
       (persistent?'Saved on this browser. Choose an idea to plan your trip.':'Saved for this visit only. Your browser blocked local storage.'):
-      'Tap the heart on an activity to keep it here while you plan.'
+      'Tap the heart on an activity to keep it here while you plan.')
     for(const id of selected){
       const idea=getIdea(id)
       const row=document.createElement('div')
@@ -312,9 +399,9 @@ function initHome(){
   }
   function validate(){
     const ages=f.ages.value.trim()
-    const children=ages?ages.split(/[,;]/).map(a=>a.trim()):[]
-    f.ages.setCustomValidity(children.every(a=>/^(?:\d|1[0-7])$/.test(a))?'':'Enter ages from 0 to 17 separated by commas, such as 8, 12.')
-    f.end.setCustomValidity(f.start.value&&f.end.value&&f.start.valueAsNumber>f.end.valueAsNumber?'Please choose an end date on or after the start.':'')
+    const children=ages?ages.split(/[,;،]/).map(a=>a.trim()):[]
+    f.ages.setCustomValidity(children.every(a=>/^(?:\d|1[0-7])$/.test(a))?'':translate('Enter ages from 0 to 17 separated by commas, such as 8, 12.'))
+    f.end.setCustomValidity(f.start.value&&f.end.value&&f.start.valueAsNumber>f.end.valueAsNumber?translate('Please choose an end date on or after the start.'):'')
     return children.map(Number)
   }
   form.addEventListener('input',validate)
@@ -346,7 +433,17 @@ function initHome(){
       '',
       'Availability is unknown. Please do not contact providers, reserve places or make payments.'
     ].join('\n')
-    $('#brief').value=brief
+    const local=arr=>arr[languageIndex-1]
+    $('#brief').value=languageIndex ? [
+      local(['Сравни варианты занятий','Vergleiche Angebote','قارن الخيارات'])+' — '+idea.name+' · '+destination,
+      [start,end].filter(Boolean).join(' → '),
+      translate('Adults')+' — '+adults,
+      children.length?translate('Kids’ ages')+' — '+children.join(', '):'',
+      translate('Experience')+' — '+record.level,
+      translate('Guide language')+' — '+record.language,
+      ...idea.questions.map(q=>'• '+q),
+      local(['Уточни цены, даты и условия отмены. Приведи ссылки на источники. Ничего не бронируй и не отправляй.', 'Prüfe Preise, Termine und Stornobedingungen mit Quellen. Nichts buchen oder versenden.', 'تحقق من الأسعار والتواريخ وشروط الإلغاء مع روابط المصادر. لا تحجز ولا ترسل شيئًا.'])
+    ].filter(Boolean).join('\n') : brief
     form.hidden=true
     $('#result').hidden=false
     planner.scrollTop=0
@@ -360,7 +457,7 @@ function initHome(){
       field.focus();field.select()
       try{copied=document.execCommand('copy')}catch{}
     }
-    $('#copy-state').textContent=copied?'Copied. Paste into your AI assistant.':'Select the text above and copy it manually.'
+    $('#copy-state').textContent=copied?translate('Copied. Paste into your AI assistant.'):translate('Select the text above and copy it manually.')
   }
   $('#download').onclick=()=>{
     const file=new Blob([$('#brief').value],{type:'text/plain;charset=utf-8'})

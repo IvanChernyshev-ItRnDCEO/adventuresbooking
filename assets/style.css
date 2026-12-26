@@ -360,7 +360,7 @@ nav .navdrop{border:0;position:relative}
 .directory .bar{height:80px}
 .directory nav{margin-inline-start:auto}
 .directory .brand{direction:ltr}
-.directory .tools{display:none}
+.directory .tools{gap:10px}
 .dir-banner{background:#e5f0e9;overflow:hidden}
 .dir-banner .wrap{position:relative;padding-block:42px 54px}
 .locales,.country-links,.badges,.oplinks,.dirhead,.dir-route,.dirfilter,.mini-grid a,.cl-link{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
@@ -421,7 +421,6 @@ nav .navdrop{border:0;position:relative}
 html:not(.js) [data-copy-entry]{display:none}
 @media(max-width:920px){
  .navdrop>div{position:static;background:#e9f1eb;box-shadow:none;min-width:0}
- .directory .tools{display:flex}
  .directory .bar{height:72px}
  .dir-grid,.mini-grid{grid-template-columns:1fr}
  .dir-banner p{max-width:54%}
@@ -636,7 +635,7 @@ html:not([lang=en]) .home .lead h1 em{font-size:1.05em}
 }
 @media(max-width:700px){
  .home .tools,.home .bar{gap:6px}
- .home .bar{width:94%}
+ :is(.home,.directory) .bar{width:94%}
  .language-control{min-height:39px;padding:0 9px;font-size:13px;gap:4px}
  .language-control .i-globe{width:17px}
  .home .save-link{padding:8px}
@@ -650,8 +649,18 @@ html:not([lang=en]) .home .lead h1 em{font-size:1.05em}
  .home .country-gallery h3{overflow-wrap:anywhere}
 }
 @media(max-width:375px){
- .home .brand b{display:block}
- .home .brand{line-height:1.05}
+ :is(.home,.directory) .brand b{display:block}
+ :is(.home,.directory) .brand{line-height:1.05}
  .home .save-link{padding:6px}
  .home .language-control{padding:0 7px}
+}
+
+@media(min-width:921px) and (max-width:1150px){
+ .directory .bar{width:94%;gap:16px}
+ .directory nav{gap:16px;font-size:14px}
+ .directory .brand{font-size:17px}
+}
+@media(max-width:700px){
+ .directory .bar,.directory .tools{gap:8px}
+ .directory .brand{font-size:16px}
 }

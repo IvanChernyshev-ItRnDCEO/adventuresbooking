@@ -4,24 +4,32 @@ const all = (s,root=document) => Array.from(root.querySelectorAll(s))
 document.documentElement.classList.add('js')
 const languagePicker=$('#site-language')
 let languageIndex=0, translate=text=>text
-if(languagePicker){
-  const url=new URL(location.href)
-  const {languages,countries,categories,areas,trips}=JSON.parse($('#atlas-data').textContent)
-  const {words,paths}=JSON.parse($('#home-language').textContent)
-  let saved
-  try{saved=localStorage.getItem('ab.site.language')}catch{}
-  const lang=[url.searchParams.get('lang'),saved,'en'].find(l=>languages.includes(l))
-  languageIndex=languages.indexOf(lang)
-  languagePicker.value=lang
-  $('#language-code').textContent=lang.toUpperCase()
-  function remember(l){
+function remember(l){
     try{
       localStorage.setItem('ab.site.language',l)
       localStorage.setItem('ab.map.language',l)
     }catch{}
   }
+
+function savedLanguage(){
+  try{return localStorage.getItem('ab.site.language')}catch{return null}
+}
+function withPreference(link,lang){
+  const u=new URL(link.href)
+  u.searchParams.set('lang',lang)
+  link.href=u.href
+}
+if(languagePicker && $('#home-language')){
+  const url=new URL(location.href)
+  const {languages,countries,categories,areas,trips}=JSON.parse($('#atlas-data').textContent)
+  const {words,paths}=JSON.parse($('#home-language').textContent)
+  const lang=[url.searchParams.get('lang'),savedLanguage(),'en'].find(l=>languages.includes(l))
+  languageIndex=languages.indexOf(lang)
+  languagePicker.value=lang
+  $('#language-code').textContent=lang.toUpperCase()
   if(url.searchParams.get('lang')===lang)remember(lang)
   languagePicker.onchange=()=>{
+    const url=new URL(location.href)
     remember(languagePicker.value)
     url.searchParams.set('lang',languagePicker.value)
     url.searchParams.delete('maplang')
@@ -58,6 +66,7 @@ if(languagePicker){
       const v=trip.versions[lang]
       row.href=v.path
       row.hreflang=v.pageLang
+      if(v.pageLang!==lang)withPreference(row,lang)
       $('small',row).textContent=local(areas[trip.area].name)+' · '+local(countries[row.dataset.place])+(v.pageLang!==lang?' (EN)':'')
       $('h3',row).textContent=v.name
     }
@@ -68,6 +77,7 @@ if(languagePicker){
         link.href=local(route)+(fragment?'#'+fragment:'')
         if(local(route)===path){
           link.hreflang='en'
+          withPreference(link,lang)
           const title=$('h3',link)||link
           title.firstChild.appendData(' (EN)')
         }
@@ -81,6 +91,45 @@ if(languagePicker){
     form.place.value=translate(form.place.value)
     form.language.value=local(['English','Русский','Deutsch','العربية'])
     form.ages.placeholder='8, 12'
+  }
+}
+
+// Keep the navigation language when only an English edition is available.
+if(document.body.matches('.directory,.guide')){
+  const current=document.documentElement.lang
+  const requested=new URL(location.href).searchParams.get('lang')
+  const preferred=[requested,savedLanguage()].find(l=>['en','ru','de','ar'].includes(l))
+  const fallback=current==='en' && preferred && !languagePicker?.querySelector('option[value="'+preferred+'"]')
+  const lang=fallback?preferred:current
+  if(languagePicker){
+    languagePicker.value=current
+    languagePicker.onchange=()=>{
+      const option=languagePicker.selectedOptions[0]
+      const target=new URL(option.dataset.path,location.href)
+      if(location.protocol==='file:')target.pathname+='index.html'
+      target.search=location.search
+      target.searchParams.delete('lang')
+      target.searchParams.delete('maplang')
+      target.hash=location.hash
+      remember(option.value)
+      location.assign(target)
+    }
+  }
+  for(const a of all('#menu a[data-routes]')){
+    const routes=JSON.parse(a.dataset.routes)
+    a.href=(routes[lang]||routes.en)+a.hash
+    if(!routes[lang]){
+      withPreference(a,lang)
+      if(!a.firstChild.data.endsWith(' (EN)'))a.firstChild.appendData(' (EN)')
+    }
+  }
+  const home=new URL($('header .bar > a').href)
+  for(const a of all('a[href]')){
+    const destination=new URL(a.href)
+    if(destination.origin!==home.origin || destination.pathname!==home.pathname)continue
+    if(destination.searchParams.has('maplang'))destination.searchParams.set('maplang',lang)
+    if(lang!=='en'||savedLanguage())destination.searchParams.set('lang',lang)
+    a.href=destination.href
   }
 }
 

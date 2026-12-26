@@ -319,40 +319,31 @@ function initHome(){
   const duration=8000
   const progress=$('.slide-time div').animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration,fill:'both'})
   let playing=!motion.matches,visible=true
-  // The winter feature opens first until the next editorial change.
-  const variant=new URL(location.href).searchParams.get('video')
-  const allowVideo=variant!=='0' && !motion.matches && !navigator.connection?.saveData &&
-    !['slow-2g','2g'].includes(navigator.connection?.effectiveType)
-  let clip,ready=false,current=0
-  function syncVideo(){
-    if(!allowVideo||!ready)return
-    if(current!==0 || !playing || !visible || document.hidden || document.querySelector('dialog[open]')){
-      clip?.pause()
-      return
-    }
-    if(!clip){
-      clip=document.createElement('video')
-      clip.muted=true
-      clip.playsInline=true
-      clip.setAttribute('aria-hidden','true')
+  let current=0
+  const watch=$('#watch-ski'), film=$('#ski-film'), clip=$('video',film)
+  watch.onclick=()=>{
+    stop()
+    if(!clip.hasAttribute('src')){
       clip.src='assets/video/'+(matchMedia('(max-width:700px)').matches?'ski-small':'ski')+'.mp4'
-      clip.onplaying=()=>clip.classList.toggle('show',current===0)
-      clip.onerror=()=>clip.classList.remove('show')
-      scene.after(clip)
     }
-    if(!clip.ended && clip.paused)clip.play().catch(()=>clip.classList.remove('show'))
+    openDialog(film)
+    clip.play().catch(()=>{}) // Native controls stay available if playback is blocked.
   }
-  if(allowVideo){
-    const deferVideo=()=>setTimeout(()=>{ready=true;syncVideo()},350)
-    if(document.readyState==='complete')deferVideo()
-    else window.addEventListener('load',deferVideo,{once:true})
+  film.onclose=()=>clip.pause()
+  const zoom=motion.matches ? null : $('img',scene).animate(
+    [{transform:'scale(1)'},{transform:'scale(1.05)'}],{duration,fill:'both'})
+  function syncZoom(){
+    if(!zoom)return
+    if(current!==0 || motion.matches){zoom.cancel();return}
+    if(progress.playState==='running')zoom.play()
+    else zoom.pause()
   }
   function schedule(){
     rotation.setAttribute('aria-label',translate(playing?'Pause slideshow':'Play slideshow'))
     hero.classList.toggle('paused',!playing)
     if(!playing || document.hidden || !visible || document.querySelector('dialog[open]'))progress.pause()
     else progress.play()
-    syncVideo()
+    syncZoom()
   }
   progress.onfinish=async()=>{
     if(!playing)return
@@ -379,16 +370,17 @@ function initHome(){
     const seq=++change
     const chosen=dots[current]
     const {photo,id,place}=chosen.dataset
-    const picture=$('picture',scene).cloneNode(true)
+    const picture=scene.lastElementChild.cloneNode(true)
     $('source',picture).srcset=`assets/photos/${photo}-small.webp`
     const image=$('img',picture)
     image.src=`assets/photos/${photo}.webp`
     try { await image.decode() } catch { if(!image.naturalWidth)return }
     if(seq!==change)return
-    if(clip){
-      clip.classList.remove('show')
-      clip.pause()
-      clip.currentTime=0
+    watch.hidden=id!=='skiing'
+    if(zoom){
+      zoom.cancel()
+      zoom.effect.target=image
+      if(id==='cruising')syncZoom()
     }
     const previous=scene.lastElementChild
     scene.append(picture)

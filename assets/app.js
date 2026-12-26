@@ -331,10 +331,10 @@ function initHome(){
   }
   film.onclose=()=>clip.pause()
   const zoom=motion.matches ? null : $('img',scene).animate(
-    [{transform:'scale(1)'},{transform:'scale(1.05)'}],{duration,fill:'both'})
+    [{transform:'scale(1)'},{transform:'scale(1.18)'}],{duration,fill:'both',easing:'cubic-bezier(.22,.38,.55,.88)'})
   function syncZoom(){
     if(!zoom)return
-    if(current!==0 || motion.matches){zoom.cancel();return}
+    if(motion.matches){zoom.cancel();return}
     if(progress.playState==='running')zoom.play()
     else zoom.pause()
   }
@@ -357,7 +357,7 @@ function initHome(){
     schedule()
   }
   rotation.onclick=()=>{playing=!playing;schedule()}
-  hero.addEventListener('focusin',e=>{if(e.target!==rotation)stop()})
+  hero.addEventListener('focusin',e=>{if(e.target!==rotation && !e.target.closest('[data-step],[data-slide]'))stop()})
   motion.addEventListener('change',stop)
   document.addEventListener('visibilitychange',schedule)
   if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{
@@ -380,7 +380,7 @@ function initHome(){
     if(zoom){
       zoom.cancel()
       zoom.effect.target=image
-      if(id==='cruising')syncZoom()
+      syncZoom()
     }
     const previous=scene.lastElementChild
     scene.append(picture)
@@ -398,7 +398,7 @@ function initHome(){
     dots.forEach(dot=>dot.setAttribute('aria-pressed',chosen===dot))
   }
   schedule()
-  function selectSlide(n){stop();progress.currentTime=0;showSlide(n)}
+  function selectSlide(n){progress.currentTime=0;showSlide(n)}
   dots.forEach((el,n)=>el.addEventListener('click',()=>selectSlide(n)))
   all('[data-step]').forEach(btn=>btn.addEventListener('click',()=>selectSlide(current+Number(btn.dataset.step))))
   let touch

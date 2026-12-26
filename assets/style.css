@@ -722,9 +722,9 @@ html:not(.js) .compact :is(.dirfilter,.search-meta){display:none}
 #ski-film{width:min(980px,94%);background:var(--deep)}
 #ski-film video{display:block;width:100%;max-height:78dvh;background:black}
 .video-credit{font-size:14px;color:white;text-align:center;padding:10px}
-.home .landscape img[src$="/bay.webp"]{transform-origin:68% 52%}
+.home .landscape img[src$="/bay.webp"]{transform-origin:98% 38%}
 @media(max-width:700px){
- .home .landscape img[src$="/bay.webp"]{object-position:center top;transform-origin:62% 30%}
+ .home .landscape img[src$="/bay.webp"]{object-position:center top;transform-origin:98% 26%}
  .home .hero-inner{padding-top:clamp(196px,51vw,258px)}
  #watch-ski{padding:7px 9px;font-size:13px;gap:3px}
  #watch-ski:not([hidden])+span{display:none}

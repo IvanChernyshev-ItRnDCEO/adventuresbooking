@@ -21,12 +21,13 @@
  }
  const surf=activity==='surf',windSport=['kite','windsurf','wingfoil'].includes(activity)
  const diving=activity==='dive',mask=activity==='snorkel',paddle=['kayak','sup'].includes(activity)
+ if(profile.beachOnly)return missing('beachTraining')
  if(profile.river)return missing('river')
  if(profile.openMonths&&Number.isInteger(month)&&!profile.openMonths.includes(month))return missing('closedSeason')
  if(live&&profile.evening&&v)return missing('eveningTrip')
  if(!live&&!v&&peak&&profile.source){
   warn('seasonOnly',85)
-  checks.push('local_conditions','forecast',...(surf?['tide','breaking_surf']:['wind_direction']))
+  checks.push('local_conditions','forecast',...(surf?['tide','breaking_surf']:diving||mask?['visibility','currents']:['wind_direction']))
   return finish()
  }
  if(!v)return missing('missing')
@@ -35,6 +36,7 @@
  if(peak===false&&!live)warn('offPeak',24)
  if(peak===false&&live)reasons.push('offPeak')
  if(surf){
+  if(profile.mobileBeach)warn('confirmBeach',10)
   if(profile.regionalReef)warn('regionalReef',22)
   if(profile.summerLull&&[6,7,8].includes(month)&&!live)warn('summerLull',15)
   const [min,max,target,minPeriod]=({
@@ -254,10 +256,14 @@
   }
   const ru='январ феврал март апрел ма[йеяю] июн июл август сентябр октябр ноябр декабр'.split(' ')
   const i=months.findIndex((name,n)=>raw.includes(name.toLowerCase())||new RegExp('(^|[^а-я])'+ru[n]).test(raw))
-  const country=Object.entries({LK:/шри.?ланк|sri.?lanka|weligama|велигам|мирисс|mirissa|хирикет|hiriket|кабалан|kabalana|سريلانكا/,PT:/португал|portugal|каркавел|carcavel|البرتغال/,MA:/марокк|морокк|m[ao]ro[ck]|тамраг|tamrag|сувейр|essaouira|المغرب/,ES:/испани|канар|тенериф|фуэртевентур|эль.?котильо|spain|spanien|españa|canar|kanar|tenerif|fuerteventura|el.?cotillo|إسبانيا/,ID:/индонези|бали|санур|indones|\bbali\b|sanur|إندونيسيا|بالي/,SC:/сейшел|seychell|beau.?vallon|бо.?валлон|سيشل/,EG:/егип|egypt|ägypt|хургад|hurghada|рас.?судр|ras.?sudr|el.?quseir|лахами|lahami|эль.?кун?сейр|эль.?гуна|el.?gouna|дахаб|dahab|مصر/,TH:/таиланд|тайланд|пхукет|phuket|nai.?yang|най.?янг|bang.?tao|банг.?тао|ko.?jum|ко.?джум|thailand|تايلاند/,TR:/турци|turkey|türkei|антал|antalya|تركيا/,MU:/маврик|mauritius|le.?morne|ле.?морн|موريشيوس/,CR:/коста.рик|costa.rica|санта.?терес|santa.?teresa|tamarindo|тамариндо|كوستاريكا/,VN:/вьетнам|vietnam|дананг|da.?nang|my.?hoa|mỹ.?hòa|ми.?хоа|phan.?rang|фанранг|فيتنام/}).find(([,re])=>re.test(raw))?.[0]
+  const searchText=raw.replace(/[-–]/g,' ')
+  const targets=data.placeTerms.filter(p=>p.terms.some(term=>searchText.includes(term)))
+  const target=targets.length===1?targets[0]:null
+  if(target&&!target.types.includes(activity)){$('#message').textContent=t.unknown;return}
+  const country=target?.country||Object.entries({LK:/шри.?ланк|sri.?lanka|weligama|велигам|мирисс|mirissa|хирикет|hiriket|кабалан|kabalana|سريلانكا/,PT:/португал|portugal|каркавел|carcavel|البرتغال/,MA:/марокк|морокк|m[ao]ro[ck]|тамраг|tamrag|сувейр|essaouira|المغرب/,ES:/испани|канар|тенериф|фуэртевентур|эль.?котильо|spain|spanien|españa|canar|kanar|tenerif|fuerteventura|el.?cotillo|إسبانيا/,ID:/индонези|бали|санур|indones|\bbali\b|sanur|إندونيسيا|بالي/,SC:/сейшел|seychell|beau.?vallon|бо.?валлон|سيشل/,EG:/егип|egypt|ägypt|хургад|hurghada|рас.?судр|ras.?sudr|el.?quseir|лахами|lahami|эль.?кун?сейр|эль.?гуна|el.?gouna|дахаб|dahab|مصر/,TH:/таиланд|тайланд|пхукет|phuket|nai.?yang|най.?янг|bang.?tao|банг.?тао|ko.?jum|ко.?джум|thailand|تايلاند/,TR:/турци|turkey|türkei|антал|antalya|تركيا/,MU:/маврик|mauritius|le.?morne|ле.?морн|موريشيوس/,CR:/коста.рик|costa.rica|санта.?терес|santa.?teresa|tamarindo|тамариндо|كوستاريكا/,VN:/вьетнам|vietnam|дананг|da.?nang|my.?hoa|mỹ.?hòa|ми.?хоа|phan.?rang|фанранг|فيتنام/}).find(([,re])=>re.test(raw))?.[0]
   const level=/продвинут|эксперт|опытн|advanced|expert|fortgeschritten|متقدم/.test(raw)?'advanced':/уверенн|confident|intermediate|geübt|متوسط/.test(raw)?'confident':/перв|учить|учиться|first|erste|أول/.test(raw)?'try':/нович|начина|beginner|anfänger|مبتد/.test(raw)?activity==='surf'?'beginner':'try':/курс|course|kurs|دورة/.test(raw)?'course':/с сертификат|certified|brevet|شهادة/.test(raw)?'cert':'any'
   const priority=/тепл|warm|داف|أدفأ/.test(raw)?'warm':/прозрач|видим|clear|klar|صفاء/.test(raw)?'clear':/небольш|спокойн|calm|klein|هادئ/.test(raw)?'low':null
-  update({activity,month:horizon||(i<0?now():String(i+1)),level,priority,country},horizon&&!/\d/.test(raw)?'':t.note)
+  update({activity,month:horizon||(i<0?now():String(i+1)),level,priority,country,area:target?.id},horizon&&!/\d/.test(raw)?'':t.note)
   if(horizon)$('#query').value=textEntered
  }
  $('#export').onclick=()=>{

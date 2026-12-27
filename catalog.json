@@ -552,6 +552,126 @@
       "lon": 35.41203,
       "precision": "locality",
       "country": "EG"
+    },
+    "tulamben": {
+      "lat": -8.29488,
+      "lon": 115.59419,
+      "precision": "locality",
+      "country": "ID"
+    },
+    "nusa-lembongan": {
+      "lat": -8.6759,
+      "lon": 115.4593,
+      "precision": "locality",
+      "country": "ID"
+    },
+    "gili-trawangan": {
+      "lat": -8.34897,
+      "lon": 116.037,
+      "precision": "locality",
+      "country": "ID"
+    },
+    "pemuteran": {
+      "lat": -8.1734,
+      "lon": 114.6421,
+      "precision": "locality",
+      "country": "ID"
+    },
+    "kuta-lombok": {
+      "lat": -8.8853,
+      "lon": 116.2757,
+      "precision": "locality",
+      "country": "ID"
+    },
+    "unawatuna": {
+      "lat": 6.0212,
+      "lon": 80.2503,
+      "precision": "locality",
+      "country": "LK"
+    },
+    "hikkaduwa": {
+      "lat": 6.1407,
+      "lon": 80.1012,
+      "precision": "locality",
+      "country": "LK"
+    },
+    "arugam-bay": {
+      "lat": 6.84685,
+      "lon": 81.8307,
+      "precision": "locality",
+      "country": "LK"
+    },
+    "kalpitiya": {
+      "lat": 8.2368,
+      "lon": 79.7662,
+      "precision": "locality",
+      "country": "LK"
+    },
+    "jaco": {
+      "lat": 9.61497,
+      "lon": -84.62975,
+      "precision": "locality",
+      "country": "CR"
+    },
+    "puerto-viejo": {
+      "lat": 9.6565,
+      "lon": -82.7536,
+      "precision": "locality",
+      "country": "CR"
+    },
+    "samara-cr": {
+      "lat": 9.88147,
+      "lon": -85.52809,
+      "precision": "locality",
+      "country": "CR"
+    },
+    "baleal": {
+      "lat": 39.3655,
+      "lon": -9.35585,
+      "precision": "locality",
+      "country": "PT"
+    },
+    "sagres": {
+      "lat": 37.00864,
+      "lon": -8.94311,
+      "precision": "locality",
+      "country": "PT"
+    },
+    "lagos": {
+      "lat": 37.10202,
+      "lon": -8.67422,
+      "precision": "locality",
+      "country": "PT"
+    },
+    "nazare": {
+      "lat": 39.60289,
+      "lon": -9.06836,
+      "precision": "locality",
+      "country": "PT"
+    },
+    "albufeira": {
+      "lat": 37.08819,
+      "lon": -8.2503,
+      "precision": "locality",
+      "country": "PT"
+    },
+    "tarifa": {
+      "lat": 36.01393,
+      "lon": -5.60695,
+      "precision": "locality",
+      "country": "ES"
+    },
+    "corralejo": {
+      "lat": 28.73079,
+      "lon": -13.86749,
+      "precision": "locality",
+      "country": "ES"
+    },
+    "cala-serena": {
+      "lat": 39.37959,
+      "lon": 3.24171,
+      "precision": "locality",
+      "country": "ES"
     }
   },
   "purpose": "planning_only",
@@ -628,6 +748,78 @@
       "attribution": "https://www.openstreetmap.org/copyright",
       "area_ids": [
         "wadi-lahami"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/26921798",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "tulamben"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/29190818",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "nusa-lembongan"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/Pemuteran",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "pemuteran"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/Kuta_%28Lombok%29",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "kuta-lombok"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/14847548",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "arugam-bay"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/Kalpitiya",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "kalpitiya"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/Puerto_Viejo_de_Talamanca",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "puerto-viejo"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/36121368",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "baleal"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/32940952",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "cala-serena"
       ]
     },
     {
@@ -718,7 +910,18 @@
         "essaouira",
         "sanur",
         "el-quseir",
-        "bang-tao"
+        "bang-tao",
+        "gili-trawangan",
+        "unawatuna",
+        "hikkaduwa",
+        "jaco",
+        "samara-cr",
+        "sagres",
+        "lagos",
+        "nazare",
+        "albufeira",
+        "tarifa",
+        "corralejo"
       ]
     },
     {
@@ -17053,6 +17256,2575 @@
       },
       "added": "2026-12-27",
       "revision": "085f53e0f4ce"
+    },
+    {
+      "id": "id-tulamben-dive",
+      "country": "ID",
+      "area_id": "tulamben",
+      "category": "dive",
+      "route": "Tulamben, Bali",
+      "time_zone": "Asia/Makassar",
+      "provider": {
+        "id": "id-tulamben-dive",
+        "name": "Liberty Dive Resort",
+        "contact_page": "https://libertydiveresort.com/leisure-diving/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 612500,
+        "currency": "IDR",
+        "unit": "dive",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "guided": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Guided shore dive in Tulamben",
+          "description": "The daytime rate of IDR 612,500 covers one guided shore dive with a full set of gear. The centre lists the USAT Liberty wreck, Drop Off and Coral Garden as possible sites.",
+          "ask": "Which site is planned, what certification is required and can I join without staying at the resort?",
+          "country": "Indonesia",
+          "area": "Tulamben, Bali",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/indonesia/#id-tulamben-dive"
+        },
+        "ru": {
+          "name": "Погружение с берега в Туламбене",
+          "description": "Одно дневное погружение с берега с гидом и полным комплектом снаряжения стоит 612 500 IDR. Среди вариантов у центра затонувшее судно USAT Liberty, стенка Drop Off и риф Coral Garden.",
+          "ask": "Куда планируете идти, какой сертификат нужен и можно ли приехать без проживания в отеле?",
+          "country": "Индонезия",
+          "area": "Туламбен, Бали",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/indonesia/#id-tulamben-dive"
+        }
+      },
+      "source": {
+        "url": "https://libertydiveresort.com/leisure-diving/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "equipment_included",
+          "guided"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -8.25,
+            115.75
+          ],
+          "area_id": "tulamben",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-8.2948&lon=115.5941",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "6b94d1b2bea4"
+    },
+    {
+      "id": "id-nusa-lembongan-dive",
+      "country": "ID",
+      "area_id": "nusa-lembongan",
+      "category": "dive",
+      "route": "Nusa Lembongan",
+      "time_zone": "Asia/Makassar",
+      "provider": {
+        "id": "id-nusa-lembongan-dive",
+        "name": "Lembongan Dive Center",
+        "contact_page": "https://lembongandivecenter.com/fun-dive-nusa-lembongan/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 1450000,
+        "currency": "IDR",
+        "unit": "two_dives",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "guided": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Two guided boat dives off Nusa Lembongan",
+          "description": "A day with two dives costs IDR 1,450,000. Up to four guests share a guide. Lunch and drinks are served on board. The boat may head to Nusa Penida. Manta Point costs an extra IDR 150,000 if conditions allow the trip.",
+          "ask": "Which sites match my experience with currents and what equipment is included?",
+          "country": "Indonesia",
+          "area": "Nusa Lembongan",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/indonesia/#id-nusa-lembongan-dive"
+        },
+        "ru": {
+          "name": "Два погружения с лодки у Нуса-Лембонгана",
+          "description": "Два погружения за день стоят 1 450 000 IDR. На одного гида приходится до четырёх участников. Между погружениями на борту подают обед и напитки. Возможен маршрут к Нуса-Пениде. За выход к Manta Point при подходящих условиях доплата 150 000 IDR.",
+          "ask": "Какие точки подходят с моим опытом погружений на течении и что из снаряжения входит в цену?",
+          "country": "Индонезия",
+          "area": "Нуса-Лембонган",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/indonesia/#id-nusa-lembongan-dive"
+        }
+      },
+      "source": {
+        "url": "https://lembongandivecenter.com/fun-dive-nusa-lembongan/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "guided"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -8.75,
+            115.5
+          ],
+          "area_id": "nusa-lembongan",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-8.6759&lon=115.4593",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "292c90a89809"
+    },
+    {
+      "id": "id-gili-trawangan-dive",
+      "country": "ID",
+      "area_id": "gili-trawangan",
+      "category": "dive",
+      "route": "Gili Trawangan",
+      "time_zone": "Asia/Makassar",
+      "provider": {
+        "id": "id-gili-trawangan-dive",
+        "name": "Trawangan Stingray Divers",
+        "contact_page": "https://www.trawanganstingraydivers.com/dive-course/beginner/padi-discover-scuba-diving/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "format": "half_day"
+      },
+      "price": {
+        "amount": 1350000,
+        "currency": "IDR",
+        "unit": "person",
+        "qualifier": "listed"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": {
+        "minimum_years": 10
+      },
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "First pool session and ocean dive on Gili Trawangan",
+          "description": "Swimmers aged 10 and up can try PADI Discover Scuba Diving in half a day. The regular rate is IDR 1,350,000 per person for the pool session, boat, one sea dive, gear, towel, drinks and snacks.",
+          "ask": "How many beginners go with each instructor and when do we return to the island?",
+          "country": "Indonesia",
+          "area": "Gili Trawangan",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/indonesia/#id-gili-trawangan-dive"
+        },
+        "ru": {
+          "name": "Бассейн и первое погружение у Гили-Травангана",
+          "description": "Пробная программа PADI на полдня для тех, кто умеет плавать, с 10 лет. Базовая цена 1 350 000 IDR с человека включает бассейн, лодку, одно погружение в море, снаряжение, полотенце, напитки и перекус.",
+          "ask": "Сколько новичков будет с инструктором и во сколько вернёмся на остров?",
+          "country": "Индонезия",
+          "area": "Гили-Траванган",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/indonesia/#id-gili-trawangan-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.trawanganstingraydivers.com/dive-course/beginner/padi-discover-scuba-diving/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "level",
+          "age_policy",
+          "equipment_included",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -8.25,
+            116
+          ],
+          "area_id": "gili-trawangan",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-8.3489&lon=116.037",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "f1f09ee14a91"
+    },
+    {
+      "id": "id-pemuteran-snorkel",
+      "country": "ID",
+      "area_id": "pemuteran",
+      "category": "snorkel",
+      "route": "Pemuteran, Bali",
+      "time_zone": "Asia/Makassar",
+      "provider": {
+        "id": "id-pemuteran-snorkel",
+        "name": "Pemuteran Dive Adventures",
+        "contact_page": "https://pemuterandiveadventures.com/",
+        "channels": [
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "guided": true,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Guided snorkelling at Menjangan Island",
+          "description": "The dive centre at Man’s Cottages and Spa in Pemuteran takes snorkellers to Menjangan Island with a guide. Allow for the journey from the village to the boat and ask for the full cost of the island trip.",
+          "ask": "Does the price include the boat, park entry, mask and fins, and does the guide join us in the water?",
+          "country": "Indonesia",
+          "area": "Pemuteran, Bali",
+          "activity_type": "Guided snorkeling",
+          "url": "https://adventuresbooking.com/indonesia/#id-pemuteran-snorkel"
+        },
+        "ru": {
+          "name": "Снорклинг с гидом у острова Менджанган",
+          "description": "Центр при Man’s Cottages and Spa в Пемутеране организует выезды с маской к острову Менджанган. Группу сопровождает гид. При планировании заложите время на дорогу из посёлка к лодке.",
+          "ask": "Входят ли в цену лодка, сбор за посещение парка, маска и ласты? Заходит ли гид в воду с группой?",
+          "country": "Индонезия",
+          "area": "Пемутеран, Бали",
+          "activity_type": "Снорклинг с гидом",
+          "url": "https://adventuresbooking.com/ru/indonesia/#id-pemuteran-snorkel"
+        }
+      },
+      "source": {
+        "url": "https://pemuterandiveadventures.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "guided"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -8,
+            114.5
+          ],
+          "area_id": "pemuteran",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-8.1734&lon=114.6421",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "guide",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "73311f521c79"
+    },
+    {
+      "id": "id-kuta-lombok-surf",
+      "country": "ID",
+      "area_id": "kuta-lombok",
+      "category": "surf",
+      "route": "Kuta, Lombok",
+      "time_zone": "Asia/Makassar",
+      "provider": {
+        "id": "id-kuta-lombok-surf",
+        "name": "Tommy Surf Lesson",
+        "contact_page": "https://www.tommysurflesson.com/surf-lesson/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 600000,
+        "currency": "IDR",
+        "unit": "private_lesson",
+        "qualifier": "listed"
+      },
+      "level": "beginner_friendly",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "other_rates": [
+        {
+          "amount": 400000,
+          "currency": "IDR",
+          "unit": "group_participant",
+          "qualifier": "listed"
+        }
+      ],
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Surf lesson with a boat ride from the Kuta area",
+          "description": "The Lombok school lists IDR 600,000 per person for private instruction or IDR 400,000 in a group. Both formats include a board, boat and teacher. The school quotes land transport separately.",
+          "ask": "Which break and boat departure point will we use, how long is the lesson and can I get a lift from Kuta?",
+          "country": "Indonesia",
+          "area": "Kuta, Lombok",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/indonesia/#id-kuta-lombok-surf"
+        },
+        "ru": {
+          "name": "Урок сёрфинга с выходом на лодке на Ломбоке",
+          "description": "В школе на Ломбоке индивидуальный урок стоит 600 000 IDR с человека, групповой — 400 000 IDR. В обоих случаях включены доска, лодка и инструктор. Трансфер по суше школа считает отдельно.",
+          "ask": "С какой пристани выходит лодка, на какой волне будем учиться, сколько длится урок и можно ли заказать трансфер из Куты?",
+          "country": "Индонезия",
+          "area": "Кута, Ломбок",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/indonesia/#id-kuta-lombok-surf"
+        }
+      },
+      "source": {
+        "url": "https://www.tommysurflesson.com/surf-lesson/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "other_rates",
+          "level",
+          "equipment_included"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -9,
+            116.25
+          ],
+          "area_id": "kuta-lombok",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-8.8853&lon=116.2757",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "4fbacdc058d4"
+    },
+    {
+      "id": "lk-unawatuna-dive",
+      "country": "LK",
+      "area_id": "unawatuna",
+      "category": "dive",
+      "route": "Unawatuna",
+      "time_zone": "Asia/Colombo",
+      "provider": {
+        "id": "lk-unawatuna-dive",
+        "name": "Pearl Divers",
+        "contact_page": "https://unawatunadive.com/dive-rates.php",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 120,
+        "approximate": true
+      },
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Introductory dive with hotel pickup in Unawatuna",
+          "description": "Allow about two hours for a briefing, three exercises in confined water and an open-water dive with an instructor. The centre lists $85 for Unawatuna including local pickup, photos and video. Confirm the currency.",
+          "ask": "What is the minimum age, what currency do you charge and is pickup available at my hotel?",
+          "country": "Sri Lanka",
+          "area": "Unawatuna",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/sri-lanka/#lk-unawatuna-dive"
+        },
+        "ru": {
+          "name": "Пробное погружение с трансфером по Унаватуне",
+          "description": "Примерно за два часа вы пройдёте инструктаж, сделаете три упражнения в закрытой акватории и погрузитесь с инструктором в открытой воде. Для Унаватуны центр указывает 85 $ с местным трансфером, фото и видео. Уточните валюту.",
+          "ask": "С какого возраста принимаете, в какой валюте оплата и забираете ли вы из моего отеля?",
+          "country": "Шри-Ланка",
+          "area": "Унаватуна",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/sri-lanka/#lk-unawatuna-dive"
+        }
+      },
+      "source": {
+        "url": "https://unawatunadive.com/dive-rates.php",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "duration",
+          "level"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            5.75,
+            80.25
+          ],
+          "area_id": "unawatuna",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=6.0212&lon=80.2503",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "460d7a41fb2f"
+    },
+    {
+      "id": "lk-hikkaduwa-surf",
+      "country": "LK",
+      "area_id": "hikkaduwa",
+      "category": "surf",
+      "route": "Hikkaduwa",
+      "time_zone": "Asia/Colombo",
+      "provider": {
+        "id": "lk-hikkaduwa-surf",
+        "name": "Blue Surf Hikkaduwa",
+        "contact_page": "https://bluesurfhikka.com/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 20,
+        "currency": "USD",
+        "unit": "person",
+        "qualifier": "from"
+      },
+      "level": "beginner_friendly",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Surf coaching with a board in Hikkaduwa",
+          "description": "Lessons start at USD 20 per person. Practise on shore and then work with an instructor in the water. A board is included. The school highlights November to April and especially December to March.",
+          "ask": "Which beach suits my level, how long is the lesson and how many learners share a coach?",
+          "country": "Sri Lanka",
+          "area": "Hikkaduwa",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/sri-lanka/#lk-hikkaduwa-surf"
+        },
+        "ru": {
+          "name": "Урок сёрфинга с доской в Хиккадуве",
+          "description": "Уроки стоят от 20 USD с человека. Сначала разбирают технику на берегу, затем инструктор помогает в воде. Доска включена. Школа выделяет сезон с ноября по апрель и особенно период с декабря по март.",
+          "ask": "На каком пляже лучше заниматься с моим уровнем, сколько длится урок и сколько учеников у одного инструктора?",
+          "country": "Шри-Ланка",
+          "area": "Хиккадува",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/sri-lanka/#lk-hikkaduwa-surf"
+        }
+      },
+      "source": {
+        "url": "https://bluesurfhikka.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "level",
+          "equipment_included"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            6.25,
+            80
+          ],
+          "area_id": "hikkaduwa",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=6.1407&lon=80.1012",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "780ea93003c0"
+    },
+    {
+      "id": "lk-arugam-bay-surf",
+      "country": "LK",
+      "area_id": "arugam-bay",
+      "category": "surf",
+      "route": "Arugam Bay",
+      "time_zone": "Asia/Colombo",
+      "provider": {
+        "id": "lk-arugam-bay-surf",
+        "name": "Simbu Surf School",
+        "contact_page": "https://simbusurfschool.com/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 75,
+        "on_water_minutes": 60
+      },
+      "price": {
+        "amount": 6000,
+        "currency": "LKR",
+        "unit": "person",
+        "qualifier": "from"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Beginner surf lesson at Baby Point",
+          "description": "Start with 15 minutes on ocean safety and surf basics, then spend an hour surfing at Baby Point. A soft-top board and rash vest are included from LKR 6,000 per person. The school moves its beach base with the seasons.",
+          "ask": "Is the beach base open on our dates and will the lesson take place at Baby Point?",
+          "country": "Sri Lanka",
+          "area": "Arugam Bay",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/sri-lanka/#lk-arugam-bay-surf"
+        },
+        "ru": {
+          "name": "Первый урок сёрфинга на Baby Point",
+          "description": "На Baby Point сначала отводят 15 минут на инструктаж и основы сёрфинга, затем час на катание. От 6 000 LKR с человека с мягкой доской и лайкрой. Место сбора школы меняется по сезону.",
+          "ask": "Будет ли открыта пляжная база в наши даты и пройдёт ли урок именно на Baby Point?",
+          "country": "Шри-Ланка",
+          "area": "Аругам-Бей",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/sri-lanka/#lk-arugam-bay-surf"
+        }
+      },
+      "source": {
+        "url": "https://simbusurfschool.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "level",
+          "equipment_included",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            6.75,
+            82
+          ],
+          "area_id": "arugam-bay",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=6.8468&lon=81.8306",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "ee5650e9e43d"
+    },
+    {
+      "id": "lk-kalpitiya-kite",
+      "country": "LK",
+      "area_id": "kalpitiya",
+      "category": "kite",
+      "route": "Kalpitiya",
+      "time_zone": "Asia/Colombo",
+      "provider": {
+        "id": "lk-kalpitiya-kite",
+        "name": "Valampuri",
+        "contact_page": "https://www.valampuriresort.com/beginner-kitesurf-course/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 540
+      },
+      "price": {
+        "amount": 390,
+        "currency": "EUR",
+        "unit": "course",
+        "qualifier": "listed"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "boat_support": true,
+      "max_group_size": 1,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Nine hours of private kite tuition on Kalpitiya Lagoon",
+          "description": "The EUR 390 course starts with kite control and body dragging, then moves to board recovery and water starts. A radio helmet, kite gear, insurance during lessons and boat support are included. Progress depends on the wind and the rider.",
+          "ask": "Across how many days can we spread the nine hours, and what happens if there is too little wind?",
+          "country": "Sri Lanka",
+          "area": "Kalpitiya",
+          "activity_type": "Kitesurfing",
+          "url": "https://adventuresbooking.com/sri-lanka/#lk-kalpitiya-kite"
+        },
+        "ru": {
+          "name": "Девять часов индивидуальных занятий с кайтом в лагуне Калпитии",
+          "description": "Курс за 390 EUR начинается с управления кайтом и движения за ним без доски. Дальше учатся возвращаться к доске и стартовать с воды. Включены снаряжение, шлем с рацией, страховка на время уроков и сопровождение лодки.",
+          "ask": "На сколько дней можно распределить девять часов и что будет с занятиями, если ветра не хватит?",
+          "country": "Шри-Ланка",
+          "area": "Калпития",
+          "activity_type": "Кайтсёрфинг",
+          "url": "https://adventuresbooking.com/ru/sri-lanka/#lk-kalpitiya-kite"
+        }
+      },
+      "source": {
+        "url": "https://www.valampuriresort.com/beginner-kitesurf-course/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration",
+          "equipment_included",
+          "boat_support",
+          "level",
+          "max_group_size"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            8.25,
+            79.5
+          ],
+          "area_id": "kalpitiya",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=8.2368&lon=79.7662",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "gusts",
+          "launch_area"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "923959d9cadc"
+    },
+    {
+      "id": "cr-jaco-surf",
+      "country": "CR",
+      "area_id": "jaco",
+      "category": "surf",
+      "route": "Jacó",
+      "time_zone": "America/Costa_Rica",
+      "provider": {
+        "id": "cr-jaco-surf",
+        "name": "Surfer Factory",
+        "contact_page": "https://www.surferfactory.com/jaco-surf-lessons-costa-rica",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 120
+      },
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Two-hour beginner surf lesson in Jacó",
+          "description": "Practise standing up, steering and riding a wave. The school lists $49 for standard tuition and $59 for the private option in its beginner programme. Board, rash vest, transport, fruit and a drink are included. Photography costs extra.",
+          "ask": "Which currency applies, is that the rate per person and how far does your pickup service reach?",
+          "country": "Costa Rica",
+          "area": "Jacó",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/costa-rica/#cr-jaco-surf"
+        },
+        "ru": {
+          "name": "Двухчасовой урок сёрфинга в Хако",
+          "description": "На уроке для начинающих разбирают подъём на доску, управление и движение по волне. Указаны 49 $ за обычный урок и 59 $ за частный в этой программе. Включены доска, лайкра, трансфер, фрукты и напиток. Съёмка оплачивается отдельно.",
+          "ask": "В какой валюте указан тариф, это цена за человека и из каких районов забираете?",
+          "country": "Коста-Рика",
+          "area": "Хако",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/costa-rica/#cr-jaco-surf"
+        }
+      },
+      "source": {
+        "url": "https://www.surferfactory.com/jaco-surf-lessons-costa-rica",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level",
+          "duration",
+          "equipment_included"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            9.5,
+            -84.75
+          ],
+          "area_id": "jaco",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=9.6149&lon=-84.6297",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "fe4e71bdb53c"
+    },
+    {
+      "id": "cr-puerto-viejo-surf",
+      "country": "CR",
+      "area_id": "puerto-viejo",
+      "category": "surf",
+      "route": "Puerto Viejo de Talamanca",
+      "time_zone": "America/Costa_Rica",
+      "provider": {
+        "id": "cr-puerto-viejo-surf",
+        "name": "Nativos Surf School",
+        "contact_page": "https://www.nativos-surf-school.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner_friendly",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Personalised surf lessons on the Caribbean coast",
+          "description": "Nativos Surf School in Puerto Viejo de Talamanca offers coaching for children, teenagers and adults. Tell the instructor whether you are learning to stand up or already riding waves so they can suggest a beach and a session.",
+          "ask": "Can we learn as a family, which beach will we use and what are the age limit, price and equipment terms?",
+          "country": "Costa Rica",
+          "area": "Puerto Viejo de Talamanca",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/costa-rica/#cr-puerto-viejo-surf"
+        },
+        "ru": {
+          "name": "Уроки сёрфинга на карибском побережье",
+          "description": "В Пуэрто-Вьехо-де-Таламанка школа Nativos работает с детьми, подростками и взрослыми. При выборе пляжа и занятия расскажите инструктору, учитесь ли вы вставать на доску или уже самостоятельно ловите волны.",
+          "ask": "Можно ли заниматься всей семьёй, где будет урок, какой минимальный возраст и входит ли доска в стоимость?",
+          "country": "Коста-Рика",
+          "area": "Пуэрто-Вьехо-де-Таламанка",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/costa-rica/#cr-puerto-viejo-surf"
+        }
+      },
+      "source": {
+        "url": "https://www.nativos-surf-school.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            9.75,
+            -82.75
+          ],
+          "area_id": "puerto-viejo",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=9.6565&lon=-82.7536",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "bf909bc6eb46"
+    },
+    {
+      "id": "cr-samara-cr-surf",
+      "country": "CR",
+      "area_id": "samara-cr",
+      "category": "surf",
+      "route": "Sámara",
+      "time_zone": "America/Costa_Rica",
+      "provider": {
+        "id": "cr-samara-cr-surf",
+        "name": "Tico’s Surf School",
+        "contact_page": "https://ticossurfschool.com/contact/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "range_minutes": [
+          60,
+          90
+        ]
+      },
+      "price": {
+        "amount": 40000,
+        "currency": "CRC",
+        "unit": "private_lesson",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "other_rates": [
+        {
+          "amount": 35000,
+          "currency": "CRC",
+          "unit": "person",
+          "qualifier": "listed",
+          "people": 2
+        },
+        {
+          "amount": 30000,
+          "currency": "CRC",
+          "unit": "person",
+          "qualifier": "listed",
+          "min_group": 3
+        }
+      ],
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Private and shared surf lessons in Sámara",
+          "description": "Allow 60–90 minutes depending on the waves. A private lesson costs CRC 40,000. Two students sharing a coach pay CRC 35,000 each. From three people the rate is CRC 30,000 each. You can practise with the board afterwards or the next day.",
+          "ask": "Which tide will we use and how long can we keep the boards for practice?",
+          "country": "Costa Rica",
+          "area": "Sámara",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/costa-rica/#cr-samara-cr-surf"
+        },
+        "ru": {
+          "name": "Сёрфинг в Самаре одному, вдвоём или в группе",
+          "description": "Занятие длится 60–90 минут в зависимости от волн. Один ученик платит 40 000 CRC, двое с одним тренером — по 35 000 CRC, от трёх человек — по 30 000 CRC. Самостоятельно потренироваться на доске можно после урока или на следующий день.",
+          "ask": "На какое время прилива запланируем урок и на сколько можно оставить доски для тренировки?",
+          "country": "Коста-Рика",
+          "area": "Самара, Коста-Рика",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/costa-rica/#cr-samara-cr-surf"
+        }
+      },
+      "source": {
+        "url": "https://ticossurfschool.com/offers/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "duration",
+          "price",
+          "other_rates"
+        ],
+        "field_urls": {
+          "channels": "https://ticossurfschool.com/contact/",
+          "contact_page": "https://ticossurfschool.com/contact/"
+        }
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            9.75,
+            -85.5
+          ],
+          "area_id": "samara-cr",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=9.8814&lon=-85.528",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "66c976bb09f8"
+    },
+    {
+      "id": "pt-baleal-surf",
+      "country": "PT",
+      "area_id": "baleal",
+      "category": "surf",
+      "route": "Baleal, Peniche",
+      "time_zone": "Europe/Lisbon",
+      "provider": {
+        "id": "pt-baleal-surf",
+        "name": "Baleal Surf Camp",
+        "contact_page": "https://www.balealsurfcamp.com/surf-lessons/surf-lessons/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 38,
+        "currency": "EUR",
+        "unit": "lesson",
+        "qualifier": "from"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Weekday surf lesson at Baleal",
+          "description": "The school is on Cantinho da Baía. One weekday lesson costs EUR 38 in low season, EUR 43 in spring and early autumn and EUR 48 in July and August. Up to five surfers of similar ability share a coach. Board, wetsuit and insurance are included.",
+          "ask": "How long is a single session and which rate applies on my date?",
+          "country": "Portugal",
+          "area": "Baleal, Peniche",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/portugal/#pt-baleal-surf"
+        },
+        "ru": {
+          "name": "Урок сёрфинга в будний день на Балеале",
+          "description": "Школа находится у пляжа Кантинью-да-Байя. В будни одно занятие стоит 38 EUR с ноября по март, 43 EUR в апреле–июне и сентябре–октябре, 48 EUR в июле и августе. До пяти учеников одного уровня на тренера. Включены доска, гидрокостюм и страховка.",
+          "ask": "Сколько длится разовый урок и какой тариф действует в мою дату?",
+          "country": "Португалия",
+          "area": "Балеал, Пениш",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/portugal/#pt-baleal-surf"
+        },
+        "de": {
+          "name": "Surfkurs unter der Woche in Baleal",
+          "description": "Die Schule liegt am Strand Cantinho da Baía. Unter der Woche kostet ein Kurs von November bis März 38 €, im Juli und August 48 €, sonst 43 €. Maximal fünf Schüler einer Stufe teilen sich einen Coach. Brett, Neoprenanzug und Versicherung sind inklusive.",
+          "ask": "Wie lange dauert eine Einheit und welcher Preis gilt an meinem Termin?",
+          "country": "Portugal",
+          "area": "Baleal, Peniche",
+          "activity_type": "Surfkurse",
+          "url": "https://adventuresbooking.com/de/portugal/#pt-baleal-surf"
+        }
+      },
+      "source": {
+        "url": "https://www.balealsurfcamp.com/surf-lessons/surf-lessons/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "equipment_included"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            39.5,
+            -9.5
+          ],
+          "area_id": "baleal",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=39.3655&lon=-9.3558",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "7bf4e03a0411"
+    },
+    {
+      "id": "pt-sagres-surf",
+      "country": "PT",
+      "area_id": "sagres",
+      "category": "surf",
+      "route": "Sagres",
+      "time_zone": "Europe/Lisbon",
+      "provider": {
+        "id": "pt-sagres-surf",
+        "name": "Sagres Surf School",
+        "contact_page": "https://sagressurfschool.net/group-surf-lesson.php",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 180,
+        "on_water_minutes": 120,
+        "approximate": true
+      },
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": {
+        "minimum_years": 12
+      },
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Group surf lesson with beach transfer from Sagres",
+          "description": "From age 12, allow around three hours for the outing, with roughly two hours in the water. A coach chooses a beach for the group. Transport from Sagres, a board, wetsuit and insurance are included.",
+          "ask": "Which coast will we use, how many people share an instructor and what is the total price?",
+          "country": "Portugal",
+          "area": "Sagres",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/portugal/#pt-sagres-surf"
+        },
+        "ru": {
+          "name": "Групповой урок сёрфинга с выездом из Сагреша",
+          "description": "На выезд принимают с 12 лет. Из трёх часов около двух отводят на катание. Инструктор выбирает пляж для группы. В стоимость входят дорога из Сагреша, доска, гидрокостюм и страховка.",
+          "ask": "На какой берег поедем, сколько человек в группе и какова полная цена?",
+          "country": "Португалия",
+          "area": "Сагреш",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/portugal/#pt-sagres-surf"
+        },
+        "de": {
+          "name": "Surfkurs mit Strandtransfer ab Sagres",
+          "description": "Ab zwölf Jahren kannst du mitkommen. Plane rund drei Stunden ein, davon etwa zwei im Wasser. Der Coach wählt den Strand aus. Fahrt ab Sagres, Brett, Neoprenanzug und Versicherung sind dabei.",
+          "ask": "An welche Küste geht es, wie groß ist die Gruppe und was kostet der Ausflug insgesamt?",
+          "country": "Portugal",
+          "area": "Sagres",
+          "activity_type": "Surfkurse",
+          "url": "https://adventuresbooking.com/de/portugal/#pt-sagres-surf"
+        }
+      },
+      "source": {
+        "url": "https://sagressurfschool.net/group-surf-lesson.php",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "duration",
+          "level",
+          "age_policy",
+          "equipment_included"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            37,
+            -9
+          ],
+          "area_id": "sagres",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=37.0086&lon=-8.9431",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "c81445a8668b"
+    },
+    {
+      "id": "pt-lagos-kayak",
+      "country": "PT",
+      "area_id": "lagos",
+      "category": "kayak",
+      "route": "Lagos, Algarve",
+      "time_zone": "Europe/Lisbon",
+      "provider": {
+        "id": "pt-lagos-kayak",
+        "name": "Lagos Adventure",
+        "contact_page": "https://lagosadventure.com/kayak-ponta-da-piedade/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 150,
+        "approximate": true
+      },
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": {
+        "minimum_years": 4,
+        "adult_required_under": 17
+      },
+      "cancellation": null,
+      "return_transfer": null,
+      "guided": true,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Kayaking around Ponta da Piedade",
+          "description": "Meet at gate ABCD in Lagos Marina. Plan about two and a half hours for the outing, including roughly an hour of paddling. Children can join from age four. Anyone under 17 needs an accompanying adult.",
+          "ask": "Which departure suits a family, what does it cost and how does the route change in swell?",
+          "country": "Portugal",
+          "area": "Lagos, Algarve",
+          "activity_type": "Kayaking",
+          "url": "https://adventuresbooking.com/portugal/#pt-lagos-kayak"
+        },
+        "ru": {
+          "name": "На каяке вдоль скал Понта-да-Пьедаде",
+          "description": "Встреча у ворот ABCD в марине Лагуша. На поездку вдоль скал отведите около двух с половиной часов. На вёслах проведёте примерно час. Детей берут с четырёх лет, до 17 лет нужен сопровождающий взрослый.",
+          "ask": "Какой рейс подойдёт семье, сколько стоит поездка и как изменится маршрут при волнении?",
+          "country": "Португалия",
+          "area": "Лагуш, Алгарве",
+          "activity_type": "Каякинг",
+          "url": "https://adventuresbooking.com/ru/portugal/#pt-lagos-kayak"
+        },
+        "de": {
+          "name": "Kajaktour an der Ponta da Piedade",
+          "description": "Treffpunkt ist Tor ABCD im Hafen von Lagos. Die Tour dauert rund zweieinhalb Stunden, davon etwa eine Stunde im Kajak. Kinder ab vier Jahren dürfen mit. Unter 17 Jahren ist eine erwachsene Begleitperson nötig.",
+          "ask": "Welche Abfahrt passt für Familien, was kostet die Fahrt und wie ändert sich die Route bei Seegang?",
+          "country": "Portugal",
+          "area": "Lagos, Algarve",
+          "activity_type": "Kajaktouren",
+          "url": "https://adventuresbooking.com/de/portugal/#pt-lagos-kayak"
+        }
+      },
+      "source": {
+        "url": "https://lagosadventure.com/kayak-ponta-da-piedade/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "duration",
+          "age_policy",
+          "guided"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "regional",
+        "url": "https://tourismclimate.com/klimat/mesta/algarve-albufeyra-portugaliya/",
+        "area": "Algarve (Albufeira)",
+        "checked": "2026-12-27",
+        "period": "monthly",
+        "forecast": false
+      },
+      "conditions": {
+        "seasonal": {
+          "checked": "2026-12-27",
+          "years": [
+            2023,
+            2025
+          ],
+          "source": "https://tourismclimate.com/",
+          "weather_reference": [
+            37.089,
+            -8.25
+          ],
+          "day_hours_local": [
+            8,
+            18
+          ],
+          "wind_height_m": 10,
+          "marine_coverage": "monthly_means_daily_coverage_unknown",
+          "months": [
+            {
+              "month": 1,
+              "day_wind_kmh": null,
+              "water_c": 16.5,
+              "mean_daily_max_wave_m": 0.9
+            },
+            {
+              "month": 2,
+              "day_wind_kmh": null,
+              "water_c": 15.8,
+              "mean_daily_max_wave_m": 0.89
+            },
+            {
+              "month": 3,
+              "day_wind_kmh": null,
+              "water_c": 15.6,
+              "mean_daily_max_wave_m": 1.03
+            },
+            {
+              "month": 4,
+              "day_wind_kmh": null,
+              "water_c": 16.7,
+              "mean_daily_max_wave_m": 0.79
+            },
+            {
+              "month": 5,
+              "day_wind_kmh": null,
+              "water_c": 16.7,
+              "mean_daily_max_wave_m": 0.54
+            },
+            {
+              "month": 6,
+              "day_wind_kmh": null,
+              "water_c": 18.2,
+              "mean_daily_max_wave_m": 0.55
+            },
+            {
+              "month": 7,
+              "day_wind_kmh": null,
+              "water_c": 18.2,
+              "mean_daily_max_wave_m": 0.47
+            },
+            {
+              "month": 8,
+              "day_wind_kmh": null,
+              "water_c": 18.6,
+              "mean_daily_max_wave_m": 0.49
+            },
+            {
+              "month": 9,
+              "day_wind_kmh": null,
+              "water_c": 17.2,
+              "mean_daily_max_wave_m": 0.5
+            },
+            {
+              "month": 10,
+              "day_wind_kmh": null,
+              "water_c": 18.9,
+              "mean_daily_max_wave_m": 0.8
+            },
+            {
+              "month": 11,
+              "day_wind_kmh": null,
+              "water_c": 18,
+              "mean_daily_max_wave_m": 0.79
+            },
+            {
+              "month": 12,
+              "day_wind_kmh": null,
+              "water_c": 16.6,
+              "mean_daily_max_wave_m": 0.68
+            }
+          ]
+        },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            37,
+            -8.75
+          ],
+          "area_id": "lagos",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=37.102&lon=-8.6742",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "ebb3c5932557"
+    },
+    {
+      "id": "pt-nazare-surf",
+      "country": "PT",
+      "area_id": "nazare",
+      "category": "surf",
+      "route": "Nazaré",
+      "time_zone": "Europe/Lisbon",
+      "provider": {
+        "id": "pt-nazare-surf",
+        "name": "Surfing Nazaré",
+        "contact_page": "https://www.surfingnazare.pt/en/surf-coaching",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 150,
+        "approximate": true
+      },
+      "price": {
+        "amount": 40,
+        "currency": "EUR",
+        "unit": "lesson",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "other_rates": [
+        {
+          "amount": 80,
+          "currency": "EUR",
+          "unit": "private_lesson",
+          "qualifier": "listed"
+        }
+      ],
+      "max_group_size": 4,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Small-group surf coaching in Nazaré",
+          "description": "The school lists EUR 40 for a group lesson and EUR 80 for a private one. The outing takes around two and a half hours with transport, board, wetsuit and insurance. At most four students share a coach. Confirm the teaching beach for your level.",
+          "ask": "Where will we train and what is the alternative if the swell is too big?",
+          "country": "Portugal",
+          "area": "Nazaré",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/portugal/#pt-nazare-surf"
+        },
+        "ru": {
+          "name": "Сёрфинг в малой группе в Назаре",
+          "description": "Групповой урок стоит 40 EUR, индивидуальный — 80 EUR. Поездка занимает примерно два с половиной часа. Включены трансфер, доска, гидрокостюм и страховка. На одного инструктора до четырёх учеников. Пляж подбирают с учётом условий.",
+          "ask": "Где будем тренироваться и какой есть запасной вариант при большой волне?",
+          "country": "Португалия",
+          "area": "Назаре",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/portugal/#pt-nazare-surf"
+        },
+        "de": {
+          "name": "Surftraining in kleiner Gruppe in Nazaré",
+          "description": "Die Schule nennt 40 € für den Gruppenkurs und 80 € für Einzelunterricht. Plane rund zweieinhalb Stunden ein. Transport, Brett, Neoprenanzug und Versicherung sind dabei. Maximal vier Personen teilen sich einen Coach.",
+          "ask": "Wo trainieren wir und welche Alternative gibt es bei zu hohen Wellen?",
+          "country": "Portugal",
+          "area": "Nazaré",
+          "activity_type": "Surfkurse",
+          "url": "https://adventuresbooking.com/de/portugal/#pt-nazare-surf"
+        }
+      },
+      "source": {
+        "url": "https://www.surfingnazare.pt/en/surf-coaching",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "other_rates",
+          "duration",
+          "equipment_included",
+          "max_group_size"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            39.5,
+            -9.25
+          ],
+          "area_id": "nazare",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=39.6028&lon=-9.0683",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "db5f422dda72"
+    },
+    {
+      "id": "pt-albufeira-sup",
+      "country": "PT",
+      "area_id": "albufeira",
+      "category": "sup",
+      "route": "Albufeira",
+      "time_zone": "Europe/Lisbon",
+      "provider": {
+        "id": "pt-albufeira-sup",
+        "name": "Albufeira Surf & SUP",
+        "contact_page": "https://albufeirasurfsup.com/sup/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 120
+      },
+      "price": {
+        "amount": 35,
+        "currency": "EUR",
+        "unit": "person",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": {
+        "minimum_years": 14
+      },
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Paddleboard tour from São Rafael Beach",
+          "description": "Paddle below the cliffs near Albufeira on a two-hour trip from São Rafael. The tour is for ages 14 and up and costs EUR 35 per person with gear and insurance. Hotel transport costs extra. The route to the caves depends on sea conditions.",
+          "ask": "Is the cave route possible on my date and how much is hotel pickup?",
+          "country": "Portugal",
+          "area": "Albufeira",
+          "activity_type": "Paddleboarding",
+          "url": "https://adventuresbooking.com/portugal/#pt-albufeira-sup"
+        },
+        "ru": {
+          "name": "На сапборде от пляжа Сан-Рафаэл",
+          "description": "Два часа на сапборде вдоль скал Албуфейры со стартом на пляже Сан-Рафаэл. С 14 лет. Цена 35 EUR с человека включает снаряжение и страховку. Трансфер из отеля оплачивается отдельно. Подход к пещерам зависит от состояния моря.",
+          "ask": "Можно ли будет подойти к пещерам в выбранный день и сколько стоит трансфер из отеля?",
+          "country": "Португалия",
+          "area": "Албуфейра",
+          "activity_type": "SUP-прогулки",
+          "url": "https://adventuresbooking.com/ru/portugal/#pt-albufeira-sup"
+        },
+        "de": {
+          "name": "SUP-Tour ab dem Strand São Rafael",
+          "description": "Die zweistündige SUP-Tour unter den Klippen von Albufeira startet am Strand São Rafael. Ab 14 Jahren, 35 € pro Person mit Ausrüstung und Versicherung. Der Hoteltransfer kostet extra. Ob es zu den Höhlen geht, hängt vom Seegang ab.",
+          "ask": "Ist die Route zu den Höhlen an meinem Termin möglich und was kostet die Abholung?",
+          "country": "Portugal",
+          "area": "Albufeira",
+          "activity_type": "Stand-up-Paddling",
+          "url": "https://adventuresbooking.com/de/portugal/#pt-albufeira-sup"
+        }
+      },
+      "source": {
+        "url": "https://albufeirasurfsup.com/sup/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration",
+          "age_policy",
+          "equipment_included"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "regional",
+        "url": "https://tourismclimate.com/klimat/mesta/algarve-albufeyra-portugaliya/",
+        "area": "Algarve (Albufeira)",
+        "checked": "2026-12-27",
+        "period": "monthly",
+        "forecast": false
+      },
+      "conditions": {
+        "seasonal": {
+          "checked": "2026-12-27",
+          "years": [
+            2023,
+            2025
+          ],
+          "source": "https://tourismclimate.com/",
+          "weather_reference": [
+            37.089,
+            -8.25
+          ],
+          "day_hours_local": [
+            8,
+            18
+          ],
+          "wind_height_m": 10,
+          "marine_coverage": "monthly_means_daily_coverage_unknown",
+          "months": [
+            {
+              "month": 1,
+              "day_wind_kmh": null,
+              "water_c": 16.5,
+              "mean_daily_max_wave_m": 0.9
+            },
+            {
+              "month": 2,
+              "day_wind_kmh": null,
+              "water_c": 15.8,
+              "mean_daily_max_wave_m": 0.89
+            },
+            {
+              "month": 3,
+              "day_wind_kmh": null,
+              "water_c": 15.6,
+              "mean_daily_max_wave_m": 1.03
+            },
+            {
+              "month": 4,
+              "day_wind_kmh": null,
+              "water_c": 16.7,
+              "mean_daily_max_wave_m": 0.79
+            },
+            {
+              "month": 5,
+              "day_wind_kmh": null,
+              "water_c": 16.7,
+              "mean_daily_max_wave_m": 0.54
+            },
+            {
+              "month": 6,
+              "day_wind_kmh": null,
+              "water_c": 18.2,
+              "mean_daily_max_wave_m": 0.55
+            },
+            {
+              "month": 7,
+              "day_wind_kmh": null,
+              "water_c": 18.2,
+              "mean_daily_max_wave_m": 0.47
+            },
+            {
+              "month": 8,
+              "day_wind_kmh": null,
+              "water_c": 18.6,
+              "mean_daily_max_wave_m": 0.49
+            },
+            {
+              "month": 9,
+              "day_wind_kmh": null,
+              "water_c": 17.2,
+              "mean_daily_max_wave_m": 0.5
+            },
+            {
+              "month": 10,
+              "day_wind_kmh": null,
+              "water_c": 18.9,
+              "mean_daily_max_wave_m": 0.8
+            },
+            {
+              "month": 11,
+              "day_wind_kmh": null,
+              "water_c": 18,
+              "mean_daily_max_wave_m": 0.79
+            },
+            {
+              "month": 12,
+              "day_wind_kmh": null,
+              "water_c": 16.6,
+              "mean_daily_max_wave_m": 0.68
+            }
+          ]
+        },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            37,
+            -8.25
+          ],
+          "area_id": "albufeira",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=37.0881&lon=-8.2503",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "bf9a1bd9cea7"
+    },
+    {
+      "id": "es-tarifa-kite",
+      "country": "ES",
+      "area_id": "tarifa",
+      "category": "kite",
+      "route": "Tarifa",
+      "time_zone": "Europe/Madrid",
+      "provider": {
+        "id": "es-tarifa-kite",
+        "name": "Kitesurf Tarifa Concept",
+        "contact_page": "https://www.kiteconcepttarifa.com/en/kitesurfing-lessons-tarifa.html",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "beach_minutes": 60
+      },
+      "price": {
+        "amount": 30,
+        "currency": "EUR",
+        "unit": "lesson",
+        "qualifier": "listed"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "access": "beach_training_only",
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "First kite control lesson on the beach",
+          "description": "The EUR 30 introduction combines a short theory session with one hour of hands-on kite practice on the sand. The separate beginner course lasts three or four hours. Ask the school where it will teach for the day’s wind.",
+          "ask": "Which beach will we meet at and do you credit the introduction towards the full course?",
+          "country": "Spain",
+          "area": "Tarifa",
+          "activity_type": "Kitesurfing",
+          "url": "https://adventuresbooking.com/spain/#es-tarifa-kite"
+        },
+        "ru": {
+          "name": "Первый урок управления кайтом на пляже",
+          "description": "За 30 EUR школа проводит короткое занятие по теории и час практики управления кайтом на песке. Для дальнейшего обучения есть отдельный курс на три или четыре часа. Место занятия зависит от ветра.",
+          "ask": "На каком пляже встречаемся и зачтёте ли стоимость знакомства с кайтом при продолжении курса?",
+          "country": "Испания",
+          "area": "Тарифа",
+          "activity_type": "Кайтсёрфинг",
+          "url": "https://adventuresbooking.com/ru/spain/#es-tarifa-kite"
+        },
+        "de": {
+          "name": "Erste Kiteübungen am Strand von Tarifa",
+          "description": "Für 30 € gibt es eine kurze Theorieeinheit und eine Stunde praktische Kiteübungen am Strand. Der separate Anfängerkurs dauert drei oder vier Stunden. Der Treffpunkt hängt vom Wind ab.",
+          "ask": "An welchem Strand treffen wir uns und wird die Einführung auf den Kurs angerechnet?",
+          "country": "Spanien",
+          "area": "Tarifa",
+          "activity_type": "Kitesurfen",
+          "url": "https://adventuresbooking.com/de/spain/#es-tarifa-kite"
+        }
+      },
+      "source": {
+        "url": "https://www.kiteconcepttarifa.com/en/kitesurfing-lessons-tarifa.html",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "level",
+          "duration",
+          "access"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            36,
+            -5.75
+          ],
+          "area_id": "tarifa",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=36.0139&lon=-5.6069",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "gusts",
+          "launch_area"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "fc99a19abb69"
+    },
+    {
+      "id": "es-corralejo-windsurf",
+      "country": "ES",
+      "area_id": "corralejo",
+      "category": "windsurf",
+      "route": "Corralejo, Fuerteventura",
+      "time_zone": "Atlantic/Canary",
+      "provider": {
+        "id": "es-corralejo-windsurf",
+        "name": "Gecko Windsurf",
+        "contact_page": "https://www.windsurfcorralejo.com/prices",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "min_on_water_minutes": 120
+      },
+      "price": {
+        "amount": 150,
+        "currency": "EUR",
+        "unit": "person",
+        "qualifier": "listed"
+      },
+      "level": "beginner_friendly",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": true,
+      "equipment_included": true,
+      "max_group_size": 1,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Private windsurf coaching from Corralejo",
+          "description": "The EUR 150 private session gives you at least two hours on the water. The school provides equipment, wetsuit, boots, return transfer and insurance. Riders at intermediate level and above also get feedback on photos.",
+          "ask": "Which launch will we use and do you have a sail suited to my weight and experience?",
+          "country": "Spain",
+          "area": "Corralejo, Fuerteventura",
+          "activity_type": "Windsurfing",
+          "url": "https://adventuresbooking.com/spain/#es-corralejo-windsurf"
+        },
+        "ru": {
+          "name": "Индивидуальный виндсёрфинг из Корралехо",
+          "description": "Индивидуальное занятие за 150 EUR включает минимум два часа на воде. Школа предоставляет комплект для виндсёрфинга, гидрокостюм, обувь, трансфер туда и обратно и страховку. Начиная со среднего уровня предлагают разбор по фото.",
+          "ask": "Откуда будем выходить и есть ли парус под мой вес и опыт?",
+          "country": "Испания",
+          "area": "Корралехо, Фуэртевентура",
+          "activity_type": "Виндсёрфинг",
+          "url": "https://adventuresbooking.com/ru/spain/#es-corralejo-windsurf"
+        },
+        "de": {
+          "name": "Windsurf-Einzeltraining ab Corralejo",
+          "description": "Beim Einzeltraining für 150 € bist du mindestens zwei Stunden auf dem Wasser. Material, Neoprenanzug, Schuhe, Hin- und Rückfahrt und Versicherung sind inklusive. Ab Mittelstufe gibt es auch eine Fotoanalyse.",
+          "ask": "Wo gehen wir aufs Wasser und habt ihr ein Segel für mein Gewicht und meine Erfahrung?",
+          "country": "Spanien",
+          "area": "Corralejo, Fuerteventura",
+          "activity_type": "Windsurfen",
+          "url": "https://adventuresbooking.com/de/spain/#es-corralejo-windsurf"
+        }
+      },
+      "source": {
+        "url": "https://www.windsurfcorralejo.com/prices",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration",
+          "equipment_included",
+          "return_transfer",
+          "level",
+          "max_group_size"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            28.75,
+            -13.75
+          ],
+          "area_id": "corralejo",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=28.7307&lon=-13.8674",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "gusts",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "fb00e40a096c"
+    },
+    {
+      "id": "es-cala-serena-dive",
+      "country": "ES",
+      "area_id": "cala-serena",
+      "category": "dive",
+      "route": "Cala Serena, Mallorca",
+      "time_zone": "Europe/Madrid",
+      "provider": {
+        "id": "es-cala-serena-dive",
+        "name": "Dive Center Mallorca",
+        "contact_page": "https://tauchschule-mallorca.de/home-en/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": {
+        "minimum_years": 10
+      },
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "First dive in Cala Serena",
+          "description": "The centre at ROBINSON Club Cala Serena welcomes outside visitors. From age 10, start with a briefing and practise breathing in shallow water before exploring the bay with the instructor.",
+          "ask": "Where should day visitors check in and what does a first dive with equipment cost?",
+          "country": "Spain",
+          "area": "Cala Serena, Mallorca",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/spain/#es-cala-serena-dive"
+        },
+        "ru": {
+          "name": "Пробное погружение в бухте Кала-Серена",
+          "description": "Центр при ROBINSON Club Cala Serena принимает и тех, кто живёт в другом отеле. С 10 лет. После инструктажа участники осваивают дыхание на мелководье и затем погружаются с инструктором в бухте.",
+          "ask": "Куда подойти тем, кто не живёт в отеле, и сколько стоит погружение со снаряжением?",
+          "country": "Испания",
+          "area": "Кала-Серена, Майорка",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/spain/#es-cala-serena-dive"
+        },
+        "de": {
+          "name": "Schnuppertauchen in Cala Serena",
+          "description": "Die Tauchbasis im ROBINSON Club Cala Serena ist auch für externe Gäste offen. Ab zehn Jahren übst du nach der Einweisung zunächst das Atmen im flachen Wasser. Dann erkundest du mit dem Tauchlehrer die Bucht.",
+          "ask": "Wo melden sich Tagesgäste und was kostet der erste Tauchgang mit Ausrüstung?",
+          "country": "Spanien",
+          "area": "Cala Serena, Mallorca",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/spain/#es-cala-serena-dive"
+        }
+      },
+      "source": {
+        "url": "https://tauchschule-mallorca.de/home-en/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level",
+          "age_policy"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            39.25,
+            3.25
+          ],
+          "area_id": "cala-serena",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=39.3795&lon=3.2417",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "19f932f0df09"
     }
   ]
 }

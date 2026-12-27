@@ -13,6 +13,10 @@ const clock=r=>time(r,{hour:'2-digit',minute:'2-digit',hourCycle:'h23'})
 const maxPeople=r=>Math.min(r.max_group_size||30,30)
 const duration=r=>{
  const d=r.duration||{}, mins=d.total_minutes
+ if(d.range_minutes)return d.range_minutes.join('–')+t(' мин',' min')
+ if(d.beach_minutes)return d.beach_minutes+t(' мин на пляже',' min on the beach')
+ if(d.min_on_water_minutes)return t('от ','at least ')+d.min_on_water_minutes+t(' мин на воде',' min on the water')
+ if(d.format==='half_day')return t('Полдня','Half a day')
  if(d.sessions)return d.sessions+' × '+d.minutes_per_session+t(' мин',' min')
  if(mins)return (d.approximate?'≈ ':'')+(mins%60?mins+t(' мин',' min'):mins/60+t(' ч',' h'))
  if(d.flight_minutes)return d.flight_minutes.join(' – ')+t(' мин в воздухе',' min in the air')
@@ -27,10 +31,13 @@ const duration=r=>{
 function price(r){
  const p=r.price
  if(!p)return t('Цена по запросу','Ask for a price')
- const u={private_lesson:t('индивидуально','private lesson'),lesson:t('за урок','per lesson'),person:t('с человека','per person'),group:t('за группу','per group'),dive:t('за погружение','per dive'),course:t('за курс','per course'),private_hour:t('за час','per hour'),private_lesson_1h:t('за урок','per lesson'),private_lesson_2h:t('за урок','per lesson'),private_stage:t('за этап','per stage'),private_yacht_for_two:t('за двоих','for two')}
+ const u={two_dives:t('за 2 погружения','for 2 dives'),private_lesson:t('индивидуально','private lesson'),lesson:t('за урок','per lesson'),person:t('с человека','per person'),group:t('за группу','per group'),dive:t('за погружение','per dive'),course:t('за курс','per course'),private_hour:t('за час','per hour'),private_lesson_1h:t('за урок','per lesson'),private_lesson_2h:t('за урок','per lesson'),private_stage:t('за этап','per stage'),private_yacht_for_two:t('за двоих','for two')}
  return (p.qualifier==='from'||r.id==='cr-tamarindo-family'?t('от ','from '):'')+money(p.amount,p.currency)+(u[p.unit]?' '+u[p.unit]:'')+(p.tariff_year?' · '+p.tariff_year:'')
 }
 function estimate(r,n,ages,minutes){
+ if(r.id==='cr-samara-cr-surf')return money(n*(n===1?40000:n===2?35000:30000),'CRC')
+ if(r.id==='pt-albufeira-sup')return money(n*35,'EUR')
+ if(r.id==='id-gili-trawangan-dive')return money(n*1350000,'IDR')
  if(r.id==='lk-hiriketiya-surf')return money(n===1?9000:n*(n>=6?6000:7000),'LKR')
  if(r.id==='lk-kabalana-surf'&&n<=2)return money(n===1?7000:12000,'LKR')
  if(r.id==='ma-tamraght-surf'&&n>=2&&n<=5)return money(n*350,'MAD')

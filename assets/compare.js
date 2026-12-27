@@ -251,8 +251,9 @@
  const shortcuts=[dive&&level==='any'&&placings.some(x=>x.programs.some(p=>p.kind==='try'))&&toggle('level','try',t.tryDive),priority==='clear'&&toggle('priority','warm',t.warm),priority==='warm'&&dive&&placings.some(x=>x.v.clear!=null)&&toggle('priority','clear',t.clear),month==='now'&&toggle('month','next',t.next),marine&&month!=='now'&&toggle('month','now',t.now),marine&&toggle('season','',t.seasonLink),country!=='all'&&toggle('country','all',t.all)].filter(Boolean)
  const cycle=ready?t.model+' '+label(live.run)+' UTC':''
  const summary=(marine&&!ready?'':'<p class="scope">'+(marine?cycle:t.season+' · '+(priority==='clear'?'2016–2025':'2023–2025'))+' · '+t.count+' '+count+'</p>')+'<div class="quick">'+shortcuts.join('')+'</div>'
+ const morningAvailable=excluded.some(x=>x.reason==='night'&&live.points[x.id]?.next)
  const dark=excluded.some(x=>x.reason==='night')&&excluded.every(x=>['night','format'].includes(x.reason))
- const hero=marine&&!ready?'':current?show(current):'<div class="result empty"><h2>'+(dark?t.allNight:t.empty)+'</h2>'+(dark?toggle('month','next',t.next):toggle('reset','',t.reset))+'</div>'
+ const hero=marine&&!ready?'':current?show(current):'<div class="result empty"><h2>'+(dark?t.allNight:t.empty)+'</h2>'+(morningAvailable?toggle('month','next',t.next):toggle('reset','',t.reset))+'</div>'
  const list=placings.length<2?'':'<section class="alternatives"><h3>'+t.more+'</h3><div class="rows">'+placings.map(x=>
   '<button class="place" type="button" data-area="'+x.id+'" aria-pressed="'+(x===current)+'"><span><b>'+esc(x.area)+'</b><small>'+esc(x.country)+'</small></span><span class="numbers">'+facts(x).map(pair=>pair.join(' ')).join(' · ')+'<small>'+(marine?label(x.v.valid)+' · ':'')+esc(x.programs.map(p=>p.provider).join(' / '))+'</small></span><span aria-hidden="true">↗</span></button>').join('')+'</div></section>'
  const out=excluded.length&&(!marine||ready)?'<details><summary>'+t.out+' · '+fmt(excluded.length)+'</summary>'+excluded.map(x=>'<p>'+link(urlFor(x.url),x.area)+' · '+t[x.reason]+'</p>').join('')+'</details>':''

@@ -324,6 +324,126 @@
       "lon": 55.43015,
       "precision": "locality",
       "country": "SC"
+    },
+    "alacati": {
+      "lat": 38.28246,
+      "lon": 26.37459,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "foca": {
+      "lat": 38.6703,
+      "lon": 26.75656,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "kusadasi": {
+      "lat": 37.86014,
+      "lon": 27.25713,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "didim": {
+      "lat": 37.38496,
+      "lon": 27.25643,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "istanbul": {
+      "lat": 41.01384,
+      "lon": 28.94966,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "belek": {
+      "lat": 36.8631,
+      "lon": 31.06541,
+      "precision": "locality",
+      "country": "TR"
+    },
+    "ko-kut": {
+      "lat": 11.66222,
+      "lon": 102.56915,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "ko-pha-ngan": {
+      "lat": 9.75778,
+      "lon": 100.02914,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "ko-yao-noi": {
+      "lat": 8.13339,
+      "lon": 98.60986,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "ko-yao-yai": {
+      "lat": 8,
+      "lon": 98.59567,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "chumphon": {
+      "lat": 10.4957,
+      "lon": 99.17971,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "khao-sok": {
+      "lat": 8.91545,
+      "lon": 98.52838,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "ko-mak": {
+      "lat": 11.82027,
+      "lon": 102.48428,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "railay": {
+      "lat": 8.011,
+      "lon": 98.83876,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "hue": {
+      "lat": 16.4619,
+      "lon": 107.59546,
+      "precision": "locality",
+      "country": "VN"
+    },
+    "hanoi": {
+      "lat": 21.0245,
+      "lon": 105.84117,
+      "precision": "locality",
+      "country": "VN"
+    },
+    "hoi-an": {
+      "lat": 15.87944,
+      "lon": 108.335,
+      "precision": "locality",
+      "country": "VN"
+    },
+    "quy-nhon": {
+      "lat": 13.77648,
+      "lon": 109.22367,
+      "precision": "locality",
+      "country": "VN"
+    },
+    "safaga": {
+      "lat": 26.74906,
+      "lon": 33.93891,
+      "precision": "locality",
+      "country": "EG"
+    },
+    "makadi-bay": {
+      "lat": 26.99123,
+      "lon": 33.89952,
+      "precision": "locality",
+      "country": "EG"
     }
   },
   "purpose": "planning_only",
@@ -390,7 +510,27 @@
         "eden-island",
         "sainte-anne",
         "anse-volbert",
-        "beau-vallon"
+        "beau-vallon",
+        "alacati",
+        "foca",
+        "kusadasi",
+        "didim",
+        "istanbul",
+        "belek",
+        "ko-kut",
+        "ko-pha-ngan",
+        "ko-yao-noi",
+        "ko-yao-yai",
+        "chumphon",
+        "khao-sok",
+        "ko-mak",
+        "railay",
+        "hue",
+        "hanoi",
+        "hoi-an",
+        "quy-nhon",
+        "safaga",
+        "makadi-bay"
       ]
     },
     {
@@ -10132,6 +10272,2122 @@
       },
       "added": "2026-12-26",
       "revision": "36930048b69a"
+    },
+    {
+      "id": "tr-alacati-kite",
+      "country": "TR",
+      "area_id": "alacati",
+      "category": "kite",
+      "route": "Alaçatı shallows",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-alacati-kite",
+        "name": "Kite And More",
+        "contact_page": "https://www.alacatikitesurf.com/en",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Kite control on land and in the shallows",
+          "description": "Begin on shore with a training kite. Then practise steering in shallow water and learn to retrieve your board without standing on it.",
+          "ask": "How many days should I allow for the individual or group course?",
+          "country": "Turkey",
+          "area": "Alaçatı",
+          "activity_type": "Kitesurfing",
+          "url": "https://adventuresbooking.com/turkey/#tr-alacati-kite"
+        },
+        "ru": {
+          "name": "Как управлять кайтом на берегу и мелководье",
+          "description": "Сначала вы учитесь управлять тренировочным кайтом на берегу. Потом выходите на мелководье и пробуете возвращаться за доской с помощью тяги кайта.",
+          "ask": "Сколько дней отвести на индивидуальный курс и сколько на групповой?",
+          "country": "Турция",
+          "area": "Алачаты",
+          "activity_type": "Кайтсёрфинг",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-alacati-kite"
+        },
+        "de": {
+          "name": "Den Kite an Land und im flachen Wasser steuern",
+          "description": "Zuerst übst du an Land mit einem Trainerkite. Im flachen Wasser lernst du dann, dich vom Kite zum abgetriebenen Brett ziehen zu lassen.",
+          "ask": "Wie viele Tage brauche ich für den Einzelkurs und wie viele für den Gruppenkurs?",
+          "country": "Türkei",
+          "area": "Alaçatı",
+          "activity_type": "Kitesurfen",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-alacati-kite"
+        },
+        "ar": {
+          "name": "التحكم بالطائرة الشراعية على البر وفي المياه الضحلة",
+          "description": "تبدأ التدريب على الشاطئ بطائرة شراعية صغيرة. ثم تتعلم في المياه الضحلة كيف تستفيد من قوة السحب لاستعادة لوحك.",
+          "ask": "كم يوما أحتاج للدورة الفردية وكم يوما للدورة الجماعية؟",
+          "country": "تركيا",
+          "area": "ألاتشاتي",
+          "activity_type": "التزلج الشراعي",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-alacati-kite"
+        }
+      },
+      "source": {
+        "url": "https://www.alacatikitesurf.com/en",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-27",
+      "revision": "6583561744d1"
+    },
+    {
+      "id": "tr-foca-boat",
+      "country": "TR",
+      "area_id": "foca",
+      "category": "boat",
+      "route": "Eski Foça harbour → Siren Rocks",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-foca-boat",
+        "name": "Serkan Kaptan",
+        "contact_page": "https://serkankaptanfoca.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 360
+      },
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Four swimming stops from Foça",
+          "description": "The boat leaves Eski Foça at 11:00 and returns at 17:00. The route passes the Siren Rocks and allows about 45 minutes for swimming in each bay.",
+          "ask": "Where in Büyük Deniz harbour should I meet the captain before departure?",
+          "country": "Turkey",
+          "area": "Foça",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/turkey/#tr-foca-boat"
+        },
+        "ru": {
+          "name": "Из Фочи в четыре бухты с остановками для купания",
+          "description": "Катер выходит из Эски-Фочи в 11:00 и возвращается в 17:00. По пути вы увидите скалы Сирен. На купание в каждой бухте отводят около 45 минут.",
+          "ask": "Где в порту Бююк Дениз встретиться с капитаном перед выходом?",
+          "country": "Турция",
+          "area": "Фоча",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-foca-boat"
+        },
+        "de": {
+          "name": "Von Foça zu vier Badebuchten",
+          "description": "Das Boot legt um 11 Uhr in Eski Foça ab und kehrt um 17 Uhr zurück. Die Fahrt führt an den Sirenenfelsen vorbei. Pro Bucht bleiben etwa 45 Minuten zum Baden.",
+          "ask": "Wo im Hafen Büyük Deniz treffe ich den Kapitän vor der Abfahrt?",
+          "country": "Türkei",
+          "area": "Foça",
+          "activity_type": "Bootstouren",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-foca-boat"
+        },
+        "ar": {
+          "name": "من فوتشا إلى أربعة خلجان للسباحة",
+          "description": "يغادر القارب ميناء إسكي فوتشا الساعة 11:00 ويعود الساعة 17:00. يمر بصخور السيرينات ويتيح نحو 45 دقيقة للسباحة في كل خليج.",
+          "ask": "أين ألتقي بالقبطان في ميناء بويوك دنيز قبل الإبحار؟",
+          "country": "تركيا",
+          "area": "فوتشا",
+          "activity_type": "رحلات بالقارب",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-foca-boat"
+        }
+      },
+      "source": {
+        "url": "https://serkankaptanfoca.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-27",
+      "revision": "470572654183"
+    },
+    {
+      "id": "tr-kusadasi-dive",
+      "country": "TR",
+      "area_id": "kusadasi",
+      "category": "dive",
+      "route": "Kuşadası, Setur Marina",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-kusadasi-dive",
+        "name": "Kusadasi Diving Center",
+        "contact_page": "https://kusadasidivingcenter.com/en/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "A first dive off Kuşadası",
+          "description": "The centre at Setur Marina calls its introduction a Show Dive. It lists 20 to 25 minutes underwater at a depth of 5 to 7 metres.",
+          "ask": "How long does the whole outing take, including briefing and travel to the site?",
+          "country": "Turkey",
+          "area": "Kuşadası",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/turkey/#tr-kusadasi-dive"
+        },
+        "ru": {
+          "name": "Первое погружение у Кушадасы",
+          "description": "В центре у марины Setur пробное погружение называется Show Dive. По программе под водой проводят 20–25 минут на глубине от 5 до 7 метров.",
+          "ask": "Сколько времени займёт весь выезд с инструктажем и дорогой до места погружения?",
+          "country": "Турция",
+          "area": "Кушадасы",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-kusadasi-dive"
+        },
+        "de": {
+          "name": "Schnuppertauchen vor Kuşadası",
+          "description": "Die Basis an der Setur Marina nennt den Einstieg ins Tauchen „Show Dive“. Geplant sind 20 bis 25 Minuten unter Wasser in fünf bis sieben Metern Tiefe.",
+          "ask": "Wie lange dauert der Ausflug mit Einweisung und Fahrt zum Tauchplatz?",
+          "country": "Türkei",
+          "area": "Kuşadası",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-kusadasi-dive"
+        },
+        "ar": {
+          "name": "أول غطسة قبالة كوش أداسي",
+          "description": "يسمي المركز في مرسى سيتور تجربة المبتدئين Show Dive. تستغرق الغطسة حسب البرنامج من 20 إلى 25 دقيقة على عمق يتراوح بين 5 و7 أمتار.",
+          "ask": "كم تستغرق الرحلة كاملة مع الشرح والانتقال إلى موقع الغوص؟",
+          "country": "تركيا",
+          "area": "كوش أداسي",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-kusadasi-dive"
+        }
+      },
+      "source": {
+        "url": "https://kusadasidivingcenter.com/en/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/kushadasy-turtsiya/",
+        "area": "Kuşadası",
+        "checked": "2026-12-27",
+        "period": "monthly",
+        "forecast": false
+      },
+      "conditions": {
+        "seasonal": {
+          "checked": "2026-12-27",
+          "years": [
+            2023,
+            2025
+          ],
+          "source": "https://tourismclimate.com/",
+          "weather_reference": [
+            37.86,
+            27.26
+          ],
+          "day_hours_local": [
+            8,
+            18
+          ],
+          "wind_height_m": 10,
+          "marine_coverage": "monthly_means_daily_coverage_unknown",
+          "months": [
+            {
+              "month": 1,
+              "day_wind_kmh": null,
+              "water_c": 17.5,
+              "mean_daily_max_wave_m": 0.43
+            },
+            {
+              "month": 2,
+              "day_wind_kmh": null,
+              "water_c": 16,
+              "mean_daily_max_wave_m": 0.47
+            },
+            {
+              "month": 3,
+              "day_wind_kmh": null,
+              "water_c": 16.4,
+              "mean_daily_max_wave_m": 0.42
+            },
+            {
+              "month": 4,
+              "day_wind_kmh": null,
+              "water_c": 17.6,
+              "mean_daily_max_wave_m": 0.42
+            },
+            {
+              "month": 5,
+              "day_wind_kmh": null,
+              "water_c": 19.8,
+              "mean_daily_max_wave_m": 0.36
+            },
+            {
+              "month": 6,
+              "day_wind_kmh": null,
+              "water_c": 23.8,
+              "mean_daily_max_wave_m": 0.43
+            },
+            {
+              "month": 7,
+              "day_wind_kmh": null,
+              "water_c": 25.5,
+              "mean_daily_max_wave_m": 0.48
+            },
+            {
+              "month": 8,
+              "day_wind_kmh": null,
+              "water_c": 26.6,
+              "mean_daily_max_wave_m": 0.43
+            },
+            {
+              "month": 9,
+              "day_wind_kmh": null,
+              "water_c": 25.1,
+              "mean_daily_max_wave_m": 0.4
+            },
+            {
+              "month": 10,
+              "day_wind_kmh": null,
+              "water_c": 22.5,
+              "mean_daily_max_wave_m": 0.32
+            },
+            {
+              "month": 11,
+              "day_wind_kmh": null,
+              "water_c": 20.4,
+              "mean_daily_max_wave_m": 0.42
+            },
+            {
+              "month": 12,
+              "day_wind_kmh": null,
+              "water_c": 18.6,
+              "mean_daily_max_wave_m": 0.37
+            }
+          ]
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=37.8601&lon=27.2571",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "d424c3ba8ea1"
+    },
+    {
+      "id": "tr-didim-dive",
+      "country": "TR",
+      "area_id": "didim",
+      "category": "dive",
+      "route": "Didim → Aegean Sea",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-didim-dive",
+        "name": "Didim Scuba",
+        "contact_page": "https://www.didimscuba.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "certified",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Aegean dives for certified divers",
+          "description": "Didim Scuba offers several sites off the Aegean coast for qualified divers. Tell the team your certification level and when you last dived so they can suggest a site.",
+          "ask": "Which sites fit my certification and where does the dive boat leave from?",
+          "country": "Turkey",
+          "area": "Didim",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/turkey/#tr-didim-dive"
+        },
+        "ru": {
+          "name": "Погружения в Эгейском море с сертификатом дайвера",
+          "description": "У побережья Дидима есть несколько мест для погружений с сертификатом. Чтобы подобрать маршрут, сообщите центру свой уровень и дату последнего погружения.",
+          "ask": "Какие места подходят для моего уровня и откуда отправляется судно?",
+          "country": "Турция",
+          "area": "Дидим",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-didim-dive"
+        },
+        "de": {
+          "name": "Tauchgänge in der Ägäis für zertifizierte Taucher",
+          "description": "Didim Scuba bietet zertifizierten Tauchern mehrere Plätze vor der Ägäisküste an. Nenne der Basis dein Brevet und das Datum deines letzten Tauchgangs für die Auswahl.",
+          "ask": "Welche Plätze passen zu meinem Brevet und wo legt das Tauchboot ab?",
+          "country": "Türkei",
+          "area": "Didim",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-didim-dive"
+        },
+        "ar": {
+          "name": "الغوص في بحر إيجة لحاملي شهادات الغوص",
+          "description": "يوفر المركز عدة مواقع لحاملي شهادات الغوص قبالة ديديم. أخبر الفريق بمستوى شهادتك وتاريخ آخر غطسة ليقترح موقعا مناسبا.",
+          "ask": "ما المواقع المناسبة لمستوى شهادتي ومن أين ينطلق قارب الغوص؟",
+          "country": "تركيا",
+          "area": "ديديم",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-didim-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.didimscuba.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-27",
+      "revision": "0378e6a1c4e9"
+    },
+    {
+      "id": "tr-istanbul-yacht",
+      "country": "TR",
+      "area_id": "istanbul",
+      "category": "yacht",
+      "route": "Istanbul → Bosphorus",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-istanbul-yacht",
+        "name": "Zoe Yacht · Byzs Turizm",
+        "contact_page": "https://www.bosphorusyacht.com/cruises/sunset-cruises/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Sunset on the Bosphorus by private yacht",
+          "description": "On this private evening cruise, look for Dolmabahçe Palace and Ortaköy Mosque from the water. There are several boarding points in central Istanbul.",
+          "ask": "Which pier is nearest my hotel and when should we leave to catch sunset?",
+          "country": "Turkey",
+          "area": "Istanbul",
+          "activity_type": "Yachts & catamarans",
+          "url": "https://adventuresbooking.com/turkey/#tr-istanbul-yacht"
+        },
+        "ru": {
+          "name": "На частной яхте по Босфору на закате",
+          "description": "С воды можно рассмотреть дворец Долмабахче и мечеть Ортакёй. Для вечерней прогулки на яхте только своей компанией можно выбрать один из нескольких причалов в центре Стамбула.",
+          "ask": "Какой причал ближе к моему отелю и когда выйти, чтобы застать закат?",
+          "country": "Турция",
+          "area": "Стамбул",
+          "activity_type": "Яхты и катамараны",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-istanbul-yacht"
+        },
+        "de": {
+          "name": "Mit der Privatyacht bei Sonnenuntergang auf dem Bosporus",
+          "description": "Vom Wasser aus siehst du den Dolmabahçe-Palast und die Ortaköy-Moschee. Für die private Abendfahrt stehen mehrere Anleger im Zentrum von Istanbul zur Wahl.",
+          "ask": "Welcher Anleger liegt meinem Hotel am nächsten und wann sollten wir zum Sonnenuntergang ablegen?",
+          "country": "Türkei",
+          "area": "Istanbul",
+          "activity_type": "Yachten und Katamarane",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-istanbul-yacht"
+        },
+        "ar": {
+          "name": "غروب الشمس في البوسفور على يخت خاص",
+          "description": "شاهد قصر دولمة بهجة ومسجد أورتاكوي من الماء خلال جولة مسائية خاصة بمجموعتك. يمكنك الاختيار بين عدة أرصفة في وسط إسطنبول.",
+          "ask": "ما أقرب رصيف إلى فندقي ومتى علينا الانطلاق لنشهد الغروب؟",
+          "country": "تركيا",
+          "area": "إسطنبول",
+          "activity_type": "اليخوت والكاتاماران",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-istanbul-yacht"
+        }
+      },
+      "source": {
+        "url": "https://www.bosphorusyacht.com/cruises/sunset-cruises/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/stambul-turtsiya/",
+        "area": "Istanbul",
+        "checked": "2026-12-27",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-27",
+      "revision": "6d1b1364b09a"
+    },
+    {
+      "id": "tr-belek-windsurf",
+      "country": "TR",
+      "area_id": "belek",
+      "category": "windsurf",
+      "route": "Belek → Kadriye beach",
+      "time_zone": "Europe/Istanbul",
+      "provider": {
+        "id": "tr-belek-windsurf",
+        "name": "Regnum Carya",
+        "contact_page": "https://www.regnumhotels.com/en/hotels/regnum-carya/beaches-pools/beach-life/water-sports/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Windsurfing at Regnum Carya in Belek",
+          "description": "Regnum Carya lists windsurfing at its beach in Kadriye. Check with the resort before travelling there if you need a board or instruction.",
+          "ask": "Can visitors staying elsewhere use the beach and rent a board with a sail?",
+          "country": "Turkey",
+          "area": "Belek",
+          "activity_type": "Windsurfing",
+          "url": "https://adventuresbooking.com/turkey/#tr-belek-windsurf"
+        },
+        "ru": {
+          "name": "Виндсёрфинг на пляже Regnum Carya в Белеке",
+          "description": "В отеле Regnum Carya в районе Кадрие на пляже предлагают виндсёрфинг. Если вам нужна доска или помощь инструктора, уточните условия до поездки.",
+          "ask": "Могу ли я попасть на пляж и взять доску с парусом, если живу в другом отеле?",
+          "country": "Турция",
+          "area": "Белек",
+          "activity_type": "Виндсёрфинг",
+          "url": "https://adventuresbooking.com/ru/turkey/#tr-belek-windsurf"
+        },
+        "de": {
+          "name": "Windsurfen am Strand des Regnum Carya in Belek",
+          "description": "Das Regnum Carya bietet Windsurfen am Strand in Kadriye an. Kläre vor der Anreise, ob du dort ein Brett oder Unterricht bekommen kannst.",
+          "ask": "Kann ich als externer Gast an den Strand und ein Brett mit Segel mieten?",
+          "country": "Türkei",
+          "area": "Belek",
+          "activity_type": "Windsurfen",
+          "url": "https://adventuresbooking.com/de/turkey/#tr-belek-windsurf"
+        },
+        "ar": {
+          "name": "ركوب الأمواج بالشراع في منتجع ريغنوم كاريا في بيليك",
+          "description": "يوفر المنتجع ركوب الأمواج بالشراع على شاطئ قادرية. إذا كنت بحاجة إلى لوح أو مدرب فاستفسر عن التفاصيل قبل التوجه إلى الشاطئ.",
+          "ask": "هل يمكنني دخول الشاطئ واستئجار لوح بشراع إذا كنت أقيم في فندق آخر؟",
+          "country": "تركيا",
+          "area": "بيليك",
+          "activity_type": "ركوب الأمواج بالشراع",
+          "url": "https://adventuresbooking.com/ar/turkey/#tr-belek-windsurf"
+        }
+      },
+      "source": {
+        "url": "https://www.regnumhotels.com/en/hotels/regnum-carya/beaches-pools/beach-life/water-sports/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/belek-turtsiya/",
+        "area": "Belek",
+        "checked": "2026-12-27",
+        "period": "monthly",
+        "forecast": false
+      },
+      "conditions": {
+        "seasonal": {
+          "checked": "2026-12-27",
+          "years": [
+            2023,
+            2025
+          ],
+          "source": "https://tourismclimate.com/",
+          "weather_reference": [
+            36.862,
+            31.056
+          ],
+          "day_hours_local": [
+            8,
+            18
+          ],
+          "wind_height_m": 10,
+          "marine_coverage": "monthly_means_daily_coverage_unknown",
+          "months": [
+            {
+              "month": 1,
+              "day_wind_kmh": null,
+              "water_c": 18.5,
+              "mean_daily_max_wave_m": 0.75
+            },
+            {
+              "month": 2,
+              "day_wind_kmh": null,
+              "water_c": 17.5,
+              "mean_daily_max_wave_m": 0.57
+            },
+            {
+              "month": 3,
+              "day_wind_kmh": null,
+              "water_c": 17.9,
+              "mean_daily_max_wave_m": 0.62
+            },
+            {
+              "month": 4,
+              "day_wind_kmh": null,
+              "water_c": 19.3,
+              "mean_daily_max_wave_m": 0.58
+            },
+            {
+              "month": 5,
+              "day_wind_kmh": null,
+              "water_c": 22.4,
+              "mean_daily_max_wave_m": 0.51
+            },
+            {
+              "month": 6,
+              "day_wind_kmh": null,
+              "water_c": 26.6,
+              "mean_daily_max_wave_m": 0.39
+            },
+            {
+              "month": 7,
+              "day_wind_kmh": null,
+              "water_c": 29.6,
+              "mean_daily_max_wave_m": 0.45
+            },
+            {
+              "month": 8,
+              "day_wind_kmh": null,
+              "water_c": 30.9,
+              "mean_daily_max_wave_m": 0.44
+            },
+            {
+              "month": 9,
+              "day_wind_kmh": null,
+              "water_c": 29.1,
+              "mean_daily_max_wave_m": 0.44
+            },
+            {
+              "month": 10,
+              "day_wind_kmh": null,
+              "water_c": 25.7,
+              "mean_daily_max_wave_m": 0.4
+            },
+            {
+              "month": 11,
+              "day_wind_kmh": null,
+              "water_c": 22.8,
+              "mean_daily_max_wave_m": 0.65
+            },
+            {
+              "month": 12,
+              "day_wind_kmh": null,
+              "water_c": 20,
+              "mean_daily_max_wave_m": 0.84
+            }
+          ]
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=36.8631&lon=31.0654",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "gusts",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "55a006ca8f52"
+    },
+    {
+      "id": "th-ko-kut-dive",
+      "country": "TH",
+      "area_id": "ko-kut",
+      "category": "dive",
+      "route": "Klong Chao, Ko Kood",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-ko-kut-dive",
+        "name": "Koh Kood Divers",
+        "contact_page": "https://kohkooddivers.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "format": "full_day"
+      },
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "A first day of diving on Ko Kood",
+          "description": "Koh Kood Divers runs a one-day Discover Scuba Diving programme from its base in Klong Chao. The centre offers pickup from resorts around the island.",
+          "ask": "When is pickup from my resort and how many dives are planned for beginners?",
+          "country": "Thailand",
+          "area": "Ko Kood (Ko Kut)",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/thailand/#th-ko-kut-dive"
+        },
+        "ru": {
+          "name": "Первый день дайвинга на Ко Куде",
+          "description": "У центра в Клонг Чао есть однодневная программа Discover Scuba Diving для начинающих. Школа забирает участников из отелей на острове.",
+          "ask": "Во сколько меня заберут из отеля и сколько погружений запланировано для новичков?",
+          "country": "Таиланд",
+          "area": "Ко Куд",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-ko-kut-dive"
+        },
+        "ar": {
+          "name": "يومك الأول في الغوص في كو كود",
+          "description": "يقدم مركز كلونغ تشاو تجربة غوص للمبتدئين تستغرق يوما واحدا ويوفر النقل من منتجعات الجزيرة.",
+          "ask": "متى تنطلق السيارة من منتجعي وكم غطسة يشملها برنامج المبتدئين؟",
+          "country": "تايلاند",
+          "area": "كو كود",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-ko-kut-dive"
+        }
+      },
+      "source": {
+        "url": "https://kohkooddivers.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-27",
+      "revision": "e5d113e8dd3b"
+    },
+    {
+      "id": "th-ko-pha-ngan-dive",
+      "country": "TH",
+      "area_id": "ko-pha-ngan",
+      "category": "dive",
+      "route": "Chaloklum → Sail Rock",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-ko-pha-ngan-dive",
+        "name": "Plongée Koh Phangan Diving",
+        "contact_page": "https://plongeekohphangandiving.com/koh-phangan-diving/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "certified",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Two dives at Sail Rock from Ko Pha Ngan",
+          "description": "The dive shop is in Wok Tum, but the boat leaves from Chaloklum. Certified divers can make two dives at Sail Rock if sea conditions allow.",
+          "ask": "Do I need to visit the shop first or should I go straight to the pier in Chaloklum?",
+          "country": "Thailand",
+          "area": "Ko Pha Ngan",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/thailand/#th-ko-pha-ngan-dive"
+        },
+        "ru": {
+          "name": "С Пангана на два погружения у Сейл-Рок",
+          "description": "Центр находится в Воктуме, а лодка отправляется из Чалоклама. Если море позволит, дайверы с сертификатом дважды погрузятся у скалы Сейл-Рок.",
+          "ask": "Сначала заехать в центр за снаряжением или ехать сразу на причал в Чалокламе?",
+          "country": "Таиланд",
+          "area": "Ко Панган",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-ko-pha-ngan-dive"
+        },
+        "ar": {
+          "name": "غطستان عند سيل روك من كو بانغان",
+          "description": "يقع المركز في ووك توم وينطلق القارب من تشالوكلوم. يمكن لحاملي شهادات الغوص القيام بغطستين عند سيل روك إذا سمحت حالة البحر.",
+          "ask": "هل أمر بالمركز لتجهيز المعدات أولا أم أتوجه مباشرة إلى رصيف تشالوكلوم؟",
+          "country": "تايلاند",
+          "area": "كو بانغان",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-ko-pha-ngan-dive"
+        }
+      },
+      "source": {
+        "url": "https://plongeekohphangandiving.com/koh-phangan-diving/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/ko-pangan-tailand/",
+        "area": "Ko Pha Ngan",
+        "checked": "2026-12-27",
+        "period": "monthly",
+        "forecast": false
+      },
+      "conditions": {
+        "seasonal": {
+          "checked": "2026-12-27",
+          "years": [
+            2023,
+            2025
+          ],
+          "source": "https://tourismclimate.com/",
+          "weather_reference": [
+            9.731,
+            99.995
+          ],
+          "day_hours_local": [
+            8,
+            18
+          ],
+          "wind_height_m": 10,
+          "marine_coverage": "monthly_means_daily_coverage_unknown",
+          "months": [
+            {
+              "month": 1,
+              "day_wind_kmh": null,
+              "water_c": 28.2,
+              "mean_daily_max_wave_m": 0.59
+            },
+            {
+              "month": 2,
+              "day_wind_kmh": null,
+              "water_c": 29.1,
+              "mean_daily_max_wave_m": 0.48
+            },
+            {
+              "month": 3,
+              "day_wind_kmh": null,
+              "water_c": 29.8,
+              "mean_daily_max_wave_m": 0.41
+            },
+            {
+              "month": 4,
+              "day_wind_kmh": null,
+              "water_c": 31.5,
+              "mean_daily_max_wave_m": 0.27
+            },
+            {
+              "month": 5,
+              "day_wind_kmh": null,
+              "water_c": 31.9,
+              "mean_daily_max_wave_m": 0.31
+            },
+            {
+              "month": 6,
+              "day_wind_kmh": null,
+              "water_c": 30.5,
+              "mean_daily_max_wave_m": 0.44
+            },
+            {
+              "month": 7,
+              "day_wind_kmh": null,
+              "water_c": 30.2,
+              "mean_daily_max_wave_m": 0.46
+            },
+            {
+              "month": 8,
+              "day_wind_kmh": null,
+              "water_c": 30.4,
+              "mean_daily_max_wave_m": 0.41
+            },
+            {
+              "month": 9,
+              "day_wind_kmh": null,
+              "water_c": 29.8,
+              "mean_daily_max_wave_m": 0.47
+            },
+            {
+              "month": 10,
+              "day_wind_kmh": null,
+              "water_c": 30.1,
+              "mean_daily_max_wave_m": 0.28
+            },
+            {
+              "month": 11,
+              "day_wind_kmh": null,
+              "water_c": 29.4,
+              "mean_daily_max_wave_m": 0.59
+            },
+            {
+              "month": 12,
+              "day_wind_kmh": null,
+              "water_c": 28.4,
+              "mean_daily_max_wave_m": 0.61
+            }
+          ]
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=9.7577&lon=100.0291",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "200b9b13f7d1"
+    },
+    {
+      "id": "th-ko-yao-noi-sup",
+      "country": "TH",
+      "area_id": "ko-yao-noi",
+      "category": "sup",
+      "route": "Koyao Island Resort bay",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-ko-yao-noi-sup",
+        "name": "Koyao Island Resort",
+        "contact_page": "https://koyao.com/experiences/watersports",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "access": "resort_guests",
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Paddleboarding in the bay on Ko Yao Noi",
+          "description": "Guests at Koyao Island Resort can take a paddleboard or kayak out in the bay. Use of the equipment is included in the stay and does not require advance booking.",
+          "ask": "Where do I collect a board and which part of the bay can I use at low tide?",
+          "country": "Thailand",
+          "area": "Ko Yao Noi",
+          "activity_type": "Paddleboarding",
+          "url": "https://adventuresbooking.com/thailand/#th-ko-yao-noi-sup"
+        },
+        "ru": {
+          "name": "На сапе по бухте Ко Яо Ной",
+          "description": "Гости Koyao Island Resort могут взять сап или каяк для прогулки по бухте. Пользование снаряжением входит в проживание. Заранее бронировать доску не нужно.",
+          "ask": "Где взять доску и в какой части бухты можно кататься во время отлива?",
+          "country": "Таиланд",
+          "area": "Ко Яо Ной",
+          "activity_type": "SUP-прогулки",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-ko-yao-noi-sup"
+        },
+        "ar": {
+          "name": "التجديف وقوفا في خليج كو ياو نوي",
+          "description": "يمكن لنزلاء المنتجع استخدام ألواح التجديف أو قوارب الكاياك في الخليج. يشمل سعر الإقامة استخدام المعدات من دون حجز مسبق.",
+          "ask": "من أين أستلم اللوح وفي أي جزء من الخليج يمكنني التجديف عند الجزر؟",
+          "country": "تايلاند",
+          "area": "كو ياو نوي",
+          "activity_type": "التجديف وقوفًا",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-ko-yao-noi-sup"
+        }
+      },
+      "source": {
+        "url": "https://koyao.com/experiences/watersports",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "access"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-27",
+      "revision": "11144029e80d"
+    },
+    {
+      "id": "th-ko-yao-yai-kayak",
+      "country": "TH",
+      "area_id": "ko-yao-yai",
+      "category": "kayak",
+      "route": "Loh Pa-Red Beach, Ko Yao Yai",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-ko-yao-yai-kayak",
+        "name": "Royal Yao Yai Island Beach Resort",
+        "contact_page": "https://www.royalyaoyaiislandbeachresort.com/facilities/sea-kayaking",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "access": "resort_guests",
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Sea kayaking off Loh Pa-Red Beach",
+          "description": "Royal Yao Yai offers sea kayaking along the coast from its beach on Ko Yao Yai. Guests of the resort can use the kayaks free of charge.",
+          "ask": "Are double kayaks available and how long can we stay out?",
+          "country": "Thailand",
+          "area": "Ko Yao Yai",
+          "activity_type": "Kayaking",
+          "url": "https://adventuresbooking.com/thailand/#th-ko-yao-yai-kayak"
+        },
+        "ru": {
+          "name": "На морском каяке у пляжа Ло Паред",
+          "description": "В отеле Royal Yao Yai на пляже Ло Паред предлагают прогулки на морских каяках вдоль берега. Для гостей отеля каяки бесплатны.",
+          "ask": "Есть ли двухместные каяки и на какое время их выдают?",
+          "country": "Таиланд",
+          "area": "Ко Яо Яй",
+          "activity_type": "Каякинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-ko-yao-yai-kayak"
+        },
+        "ar": {
+          "name": "التجديف بالكاياك قبالة شاطئ لو با ريد",
+          "description": "يقدم المنتجع جولات بالكاياك البحري بمحاذاة الساحل انطلاقا من شاطئه في كو ياو ياي. استخدام القوارب مجاني للنزلاء.",
+          "ask": "هل توجد قوارب لشخصين وكم من الوقت يمكننا استخدامها؟",
+          "country": "تايلاند",
+          "area": "كو ياو ياي",
+          "activity_type": "الكاياك",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-ko-yao-yai-kayak"
+        }
+      },
+      "source": {
+        "url": "https://www.royalyaoyaiislandbeachresort.com/facilities/sea-kayaking",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "access"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-27",
+      "revision": "4e5122028e56"
+    },
+    {
+      "id": "th-chumphon-dive",
+      "country": "TH",
+      "area_id": "chumphon",
+      "category": "dive",
+      "route": "Chumphon → marine park",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-chumphon-dive",
+        "name": "Sensui Dive Center",
+        "contact_page": "https://sensuidive.com/padidivecourses/padidiscoverdiving/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "format": "full_day"
+      },
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": {
+        "minimum_years": 10
+      },
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Try diving in Chumphon Marine Park",
+          "description": "This one-day introduction with a PADI instructor is open to beginners aged ten and up. Sensui provides the equipment and transfers from hotels in Chumphon town.",
+          "ask": "Which medical form should I complete in advance and is park entry included?",
+          "country": "Thailand",
+          "area": "Chumphon",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/thailand/#th-chumphon-dive"
+        },
+        "ru": {
+          "name": "Пробное погружение в морском парке Чумпхона",
+          "description": "За день можно попробовать дайвинг с инструктором PADI. Центр принимает новичков с десяти лет, выдаёт снаряжение и организует трансфер из отелей города Чумпхон.",
+          "ask": "Какую медицинскую анкету заполнить заранее и входит ли в стоимость билет в парк?",
+          "country": "Таиланд",
+          "area": "Чумпхон",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-chumphon-dive"
+        },
+        "ar": {
+          "name": "تجربة الغوص في متنزه تشومفون البحري",
+          "description": "تستغرق التجربة يوما مع مدرب من PADI وتناسب المبتدئين من سن العاشرة. يوفر المركز المعدات والنقل من فنادق مدينة تشومفون.",
+          "ask": "ما الاستمارة الطبية التي أملؤها مسبقا وهل يشمل السعر دخول المتنزه؟",
+          "country": "تايلاند",
+          "area": "تشومفون",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-chumphon-dive"
+        }
+      },
+      "source": {
+        "url": "https://sensuidive.com/padidivecourses/padidiscoverdiving/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level",
+          "age_policy",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-27",
+      "revision": "f9b64453b018"
+    },
+    {
+      "id": "th-khao-sok-canoe",
+      "country": "TH",
+      "area_id": "khao-sok",
+      "category": "canoe",
+      "route": "Sok River, Khao Sok",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-khao-sok-canoe",
+        "name": "Khaosok Discovery",
+        "contact_page": "https://www.khaosokdiscovery.com/activity/khao-sok-river-canoe",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "By canoe along the Sok River",
+          "description": "A local paddler steers the canoe past rainforest and limestone cliffs. The route includes a stop on the riverbank for tea or coffee prepared over a fire.",
+          "ask": "Where is the launch point and is pickup from my accommodation in Khao Sok included?",
+          "country": "Thailand",
+          "area": "Khao Sok",
+          "activity_type": "Canoe trips",
+          "url": "https://adventuresbooking.com/thailand/#th-khao-sok-canoe"
+        },
+        "ru": {
+          "name": "На каноэ по реке Сок",
+          "description": "Местный гребец ведёт каноэ по реке мимо тропического леса и известняковых скал. На остановке у берега вам приготовят чай или кофе на огне.",
+          "ask": "Где спускают каноэ на воду и входит ли в стоимость трансфер от моего отеля в Каосоке?",
+          "country": "Таиланд",
+          "area": "Каосок",
+          "activity_type": "Прогулки на каноэ",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-khao-sok-canoe"
+        },
+        "ar": {
+          "name": "بالكانو على نهر سوك",
+          "description": "يتولى مجدف محلي توجيه القارب بين الغابة الاستوائية ومنحدرات الحجر الجيري. تشمل الجولة استراحة على الضفة لتناول الشاي أو القهوة المحضرة على النار.",
+          "ask": "أين تبدأ الرحلة النهرية وهل يشمل السعر النقل من مكان إقامتي في خاو سوك؟",
+          "country": "تايلاند",
+          "area": "خاو سوك",
+          "activity_type": "رحلات الكانو",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-khao-sok-canoe"
+        }
+      },
+      "source": {
+        "url": "https://www.khaosokdiscovery.com/activity/khao-sok-river-canoe",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-27",
+      "revision": "e18367fa65d3"
+    },
+    {
+      "id": "th-ko-mak-dive",
+      "country": "TH",
+      "area_id": "ko-mak",
+      "category": "dive",
+      "route": "Ko Mak → Ko Chang National Marine Park",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-ko-mak-dive",
+        "name": "Koh Mak Divers",
+        "contact_page": "https://www.kohmakdivers.com/index.php?id=7",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Diving from Ko Mak in the Ko Chang archipelago",
+          "description": "Koh Mak Divers runs trips to the national marine park for divers and snorkellers. The shop is on Ko Mak, a different island from Ko Chang.",
+          "ask": "Which pier on Ko Mak do you use and can a snorkeller join the same boat?",
+          "country": "Thailand",
+          "area": "Ko Mak",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/thailand/#th-ko-mak-dive"
+        },
+        "ru": {
+          "name": "С Ко Мака на дайвинг в архипелаге Ко Чанг",
+          "description": "Koh Mak Divers организует выезды в морской парк для дайверов и любителей плавать с маской. База находится на острове Ко Мак. Учитывайте это, если вы живёте на Ко Чанге.",
+          "ask": "С какого причала на Ко Маке выходит лодка и можно ли поехать вместе с дайверами с маской и трубкой?",
+          "country": "Таиланд",
+          "area": "Ко Мак",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-ko-mak-dive"
+        },
+        "ar": {
+          "name": "الغوص من كو ماك في أرخبيل كو تشانغ",
+          "description": "ينظم المركز رحلات إلى المتنزه البحري للغواصين ومحبي السباحة بالقناع. يقع المركز على جزيرة كو ماك لذا انتبه إلى موقع الانطلاق إذا كنت تقيم في كو تشانغ.",
+          "ask": "من أي رصيف في كو ماك ينطلق القارب وهل يمكن لمن يسبح بالقناع مرافقة الغواصين؟",
+          "country": "تايلاند",
+          "area": "كو ماك",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-ko-mak-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.kohmakdivers.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ],
+        "field_urls": {
+          "channels": "https://www.kohmakdivers.com/index.php?id=7",
+          "contact_page": "https://www.kohmakdivers.com/index.php?id=7"
+        }
+      },
+      "climate": null,
+      "added": "2026-12-27",
+      "revision": "d988db2b2c9a"
+    },
+    {
+      "id": "th-railay-dive",
+      "country": "TH",
+      "area_id": "railay",
+      "category": "dive",
+      "route": "Railay Beach → Krabi dive sites",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-railay-dive",
+        "name": "Railay Dive Center",
+        "contact_page": "https://www.railay-divecenter.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Dive trips from Railay Beach",
+          "description": "The dive centre operates from Railay Beach and can also arrange morning pickup from Ao Nang. Ask which local site the boat will visit on your date.",
+          "ask": "Which side of Railay is the meeting point on and when do we return to the beach?",
+          "country": "Thailand",
+          "area": "Railay Beach",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/thailand/#th-railay-dive"
+        },
+        "ru": {
+          "name": "На дайвинг с пляжа Рейли",
+          "description": "Центр проводит выезды с пляжа Рейли. По утрам можно договориться о трансфере из Ао Нанга. Место погружения уточните на выбранную дату.",
+          "ask": "На какой стороне полуострова Рейли встречаемся и когда вернёмся на пляж?",
+          "country": "Таиланд",
+          "area": "Рейли",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-railay-dive"
+        },
+        "ar": {
+          "name": "رحلات الغوص من شاطئ رايلي",
+          "description": "تنطلق الرحلات من شاطئ رايلي ويمكن للمركز ترتيب النقل صباحا من آو نانغ. استفسر عن موقع الغوص المقرر يوم رحلتك.",
+          "ask": "في أي جانب من رايلي نلتقي ومتى نعود إلى الشاطئ؟",
+          "country": "تايلاند",
+          "area": "شاطئ رايلي",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-railay-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.railay-divecenter.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-27",
+      "revision": "87f16cc482ca"
+    },
+    {
+      "id": "vn-hue-boat",
+      "country": "VN",
+      "area_id": "hue",
+      "category": "boat",
+      "route": "Toa Kham pier → Perfume River",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-hue-boat",
+        "name": "Samtour Vietnam",
+        "contact_page": "https://samtourvietnam.com.vn/tours/hue-night-tour-perfume-river-dinner-cruise-traditional-folk-music/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "An evening on the Perfume River with live music",
+          "description": "Board a dragon boat at Toa Kham pier in Hue. The evening cruise pairs dinner with a live performance of traditional music from the city.",
+          "ask": "Where do I check in at the pier and can you adapt the dinner menu for my group?",
+          "country": "Vietnam",
+          "area": "Hue",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/vietnam/#vn-hue-boat"
+        },
+        "ru": {
+          "name": "Вечер на Ароматной реке с живой музыкой",
+          "description": "У причала Тоакхам в Хюэ вы сядете на лодку с головой дракона на носу. Во время вечерней прогулки на борту подают ужин и исполняют традиционную музыку Хюэ.",
+          "ask": "Где на причале зарегистрироваться на рейс и можно ли заранее выбрать блюда для группы?",
+          "country": "Вьетнам",
+          "area": "Хюэ",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-hue-boat"
+        }
+      },
+      "source": {
+        "url": "https://samtourvietnam.com.vn/tours/hue-night-tour-perfume-river-dinner-cruise-traditional-folk-music/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-27",
+      "revision": "a22f30009b03"
+    },
+    {
+      "id": "vn-hanoi-sup",
+      "country": "VN",
+      "area_id": "hanoi",
+      "category": "sup",
+      "route": "Hanoi → Red River",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-hanoi-sup",
+        "name": "Vietnam SUP Tour",
+        "contact_page": "https://vietnamsuptour.com/tours/sup-class-basic/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Sunset paddleboarding on the Red River",
+          "description": "Look for trip HN01 in Vietnam SUP Tour’s Hanoi listings. It is a sunset paddle on the Red River, rated 5 out of 10 on the operator’s difficulty scale.",
+          "ask": "Where do we launch, how much is the trip and does the price cover a board and buoyancy aid?",
+          "country": "Vietnam",
+          "area": "Hanoi",
+          "activity_type": "Paddleboarding",
+          "url": "https://adventuresbooking.com/vietnam/#vn-hanoi-sup"
+        },
+        "ru": {
+          "name": "На сапе по Красной реке на закате",
+          "description": "Программа HN01 в разделе Ханоя у Vietnam SUP Tour — прогулка на сапе по Красной реке на закате. Организатор оценивает сложность маршрута в 5 баллов из 10.",
+          "ask": "Откуда стартуем, сколько стоит прогулка и входят ли в стоимость доска и спасательный жилет?",
+          "country": "Вьетнам",
+          "area": "Ханой",
+          "activity_type": "SUP-прогулки",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-hanoi-sup"
+        }
+      },
+      "source": {
+        "url": "https://vietnamsuptour.com/tours/sup-class-basic/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/khanoy-v-etnam/",
+        "area": "Hanoi",
+        "checked": "2026-12-27",
+        "period": "monthly",
+        "forecast": false
+      },
+      "added": "2026-12-27",
+      "revision": "f19e41dd3bf3"
+    },
+    {
+      "id": "vn-hoi-an-kayak",
+      "country": "VN",
+      "area_id": "hoi-an",
+      "category": "kayak",
+      "route": "Hoi An → De Vong River",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-hoi-an-kayak",
+        "name": "Hoi An Beach Resort",
+        "contact_page": "https://www.hoianbeachresort.com.vn/activities/kayak-experience/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Rent a kayak on the De Vong River",
+          "description": "Paddle past water coconut palms in a single or double kayak. Hoi An Beach Resort rents boats by the hour and asks for at least an hour’s notice.",
+          "ask": "Can I rent a double kayak if I am staying elsewhere and when is the last launch?",
+          "country": "Vietnam",
+          "area": "Hoi An",
+          "activity_type": "Kayaking",
+          "url": "https://adventuresbooking.com/vietnam/#vn-hoi-an-kayak"
+        },
+        "ru": {
+          "name": "Прокат каяков на реке Девонг",
+          "description": "На реке Девонг можно пройти вдоль зарослей водяных пальм на одноместном или двухместном каяке. Прокат почасовой. Отель просит бронировать минимум за час.",
+          "ask": "Можно ли взять двухместный каяк, если я живу в другом отеле, и во сколько последний выход?",
+          "country": "Вьетнам",
+          "area": "Хойан",
+          "activity_type": "Каякинг",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-hoi-an-kayak"
+        }
+      },
+      "source": {
+        "url": "https://www.hoianbeachresort.com.vn/activities/kayak-experience/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/khoyan-v-etnam/",
+        "area": "Hoi An",
+        "checked": "2026-12-27",
+        "period": "monthly",
+        "forecast": false
+      },
+      "conditions": {
+        "seasonal": {
+          "checked": "2026-12-27",
+          "years": [
+            2023,
+            2025
+          ],
+          "source": "https://tourismclimate.com/",
+          "weather_reference": [
+            15.88,
+            108.338
+          ],
+          "day_hours_local": [
+            8,
+            18
+          ],
+          "wind_height_m": 10,
+          "marine_coverage": "monthly_means_daily_coverage_unknown",
+          "months": [
+            {
+              "month": 1,
+              "day_wind_kmh": null,
+              "water_c": 23.7,
+              "mean_daily_max_wave_m": 1.49
+            },
+            {
+              "month": 2,
+              "day_wind_kmh": null,
+              "water_c": 23.7,
+              "mean_daily_max_wave_m": 1.25
+            },
+            {
+              "month": 3,
+              "day_wind_kmh": null,
+              "water_c": 24.5,
+              "mean_daily_max_wave_m": 1.02
+            },
+            {
+              "month": 4,
+              "day_wind_kmh": null,
+              "water_c": 25.6,
+              "mean_daily_max_wave_m": 0.82
+            },
+            {
+              "month": 5,
+              "day_wind_kmh": null,
+              "water_c": 28,
+              "mean_daily_max_wave_m": 0.64
+            },
+            {
+              "month": 6,
+              "day_wind_kmh": null,
+              "water_c": 30.3,
+              "mean_daily_max_wave_m": 0.46
+            },
+            {
+              "month": 7,
+              "day_wind_kmh": null,
+              "water_c": 30,
+              "mean_daily_max_wave_m": 0.47
+            },
+            {
+              "month": 8,
+              "day_wind_kmh": null,
+              "water_c": 30.8,
+              "mean_daily_max_wave_m": 0.46
+            },
+            {
+              "month": 9,
+              "day_wind_kmh": null,
+              "water_c": 30.6,
+              "mean_daily_max_wave_m": 0.66
+            },
+            {
+              "month": 10,
+              "day_wind_kmh": null,
+              "water_c": 29.2,
+              "mean_daily_max_wave_m": 1.29
+            },
+            {
+              "month": 11,
+              "day_wind_kmh": null,
+              "water_c": 27.1,
+              "mean_daily_max_wave_m": 1.7
+            },
+            {
+              "month": 12,
+              "day_wind_kmh": null,
+              "water_c": 25.3,
+              "mean_daily_max_wave_m": 1.69
+            }
+          ]
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=15.8794&lon=108.335",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "e4dcf1a9161f"
+    },
+    {
+      "id": "vn-quy-nhon-boat",
+      "country": "VN",
+      "area_id": "quy-nhon",
+      "category": "boat",
+      "route": "Quy Nhon → Ky Co → Hon Kho",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-quy-nhon-boat",
+        "name": "Gotour Travel",
+        "contact_page": "https://tourculaoxanh.com.vn/tour-quy-nhon/tour-ky-co-hon-kho-lan-bien-ngam-san-ho/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "format": "full_day"
+      },
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Ky Co beach and the reefs of Hon Kho",
+          "description": "This day trip from Quy Nhon combines a road transfer with a speedboat ride and time to see the coral at Hon Kho. In poor weather the operator may reach Ky Co by road.",
+          "ask": "If we go to Ky Co by road, can we still visit Hon Kho and is snorkelling gear included?",
+          "country": "Vietnam",
+          "area": "Quy Nhon",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/vietnam/#vn-quy-nhon-boat"
+        },
+        "ru": {
+          "name": "Пляж Кико и рифы у Хонкхо",
+          "description": "В поездке из Куинёна на день часть пути проходит на машине, часть на катере. У Хонкхо можно посмотреть кораллы. В плохую погоду до пляжа Кико могут довезти по суше.",
+          "ask": "Если до Кико поедем по суше, получится ли попасть на Хонкхо и выдадут ли маску с трубкой?",
+          "country": "Вьетнам",
+          "area": "Куинён",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-quy-nhon-boat"
+        }
+      },
+      "source": {
+        "url": "https://tourculaoxanh.com.vn/tour-quy-nhon/tour-ky-co-hon-kho-lan-bien-ngam-san-ho/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-27",
+      "revision": "2e8a968afac6"
+    },
+    {
+      "id": "eg-safaga-dive",
+      "country": "EG",
+      "area_id": "safaga",
+      "category": "dive",
+      "route": "Safaga → Red Sea reefs",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-safaga-dive",
+        "name": "United Divers Egypt",
+        "contact_page": "https://united-divers-egypt.com/en/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "A diving day aboard Compass from Safaga",
+          "description": "United Divers has a base at the Dolphin Hotel in Safaga. The centre runs day trips aboard Compass to nearby Red Sea dive sites.",
+          "ask": "Do we meet at the Dolphin Hotel or on the boat and which reefs are planned?",
+          "country": "Egypt",
+          "area": "Safaga",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/egypt/#eg-safaga-dive"
+        },
+        "ru": {
+          "name": "Дневной выезд на дайвинг из Сафаги на судне Compass",
+          "description": "База United Divers находится в отеле Dolphin в Сафаге. На судне Compass центр организует дневные выезды к местным рифам Красного моря.",
+          "ask": "Где встречаемся, в отеле Dolphin или на судне, и к каким рифам планируется выход?",
+          "country": "Египет",
+          "area": "Сафага",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-safaga-dive"
+        },
+        "de": {
+          "name": "Tauchtag ab Safaga an Bord der Compass",
+          "description": "Die Basis von United Divers liegt im Dolphin Hotel in Safaga. Mit der Compass geht es auf Tagesfahrten zu Tauchplätzen im Roten Meer vor der Küste.",
+          "ask": "Treffen wir uns im Dolphin Hotel oder am Boot und welche Riffe sind geplant?",
+          "country": "Ägypten",
+          "area": "Safaga",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-safaga-dive"
+        }
+      },
+      "source": {
+        "url": "https://united-divers-egypt.com/en/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-27",
+      "revision": "5e691bae80cd"
+    },
+    {
+      "id": "eg-makadi-bay-dive",
+      "country": "EG",
+      "area_id": "makadi-bay",
+      "category": "dive",
+      "route": "Madinat Makadi, Makadi Bay",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-makadi-bay-dive",
+        "name": "Scuba World Divers · Madinat Makadi",
+        "contact_page": "https://www.scubaworlddivers.com/makadi-bay/courses/beginner-courses",
+        "channels": [
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": {
+        "minimum_years": 10
+      },
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Open Water training in Makadi Bay",
+          "description": "Allow three to four days for the PADI Open Water course at Madinat Makadi. Children aged 10 to 14 follow the junior certification route.",
+          "ask": "Can an adult and a junior student train together and how are the dives spread across the days?",
+          "country": "Egypt",
+          "area": "Makadi Bay",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/egypt/#eg-makadi-bay-dive"
+        },
+        "ru": {
+          "name": "Курс Open Water в Макади-Бей",
+          "description": "На курс PADI Open Water в Мадинат Макади отведите три или четыре дня. Участники от 10 до 14 лет после успешного завершения курса получают сертификат Junior Open Water Diver.",
+          "ask": "Могут ли взрослый и ребёнок проходить курс вместе и как распределены погружения по дням?",
+          "country": "Египет",
+          "area": "Макади-Бей",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-makadi-bay-dive"
+        },
+        "de": {
+          "name": "Open-Water-Kurs in der Makadi Bay",
+          "description": "Plane für den PADI Open Water Diver in Madinat Makadi drei bis vier Tage ein. Für Kinder von 10 bis 14 Jahren gibt es nach bestandenem Kurs das Junior-Brevet.",
+          "ask": "Können Erwachsene und Kinder zusammen lernen und wie verteilen sich die Tauchgänge auf die Kurstage?",
+          "country": "Ägypten",
+          "area": "Makadi Bay",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-makadi-bay-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.scubaworlddivers.com/makadi-bay/courses/beginner-courses",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level",
+          "age_policy"
+        ]
+      },
+      "climate": null,
+      "added": "2026-12-27",
+      "revision": "3a0c88404b7a"
     }
   ]
 }

@@ -95,12 +95,18 @@ def collect(dest,previous=None):
    print('Latest complete cycle already published',previous['run'])
    return
   try:
-   last=index(run,hours[-1])
+   areas=load_cycle(run)
    break
   except RuntimeError as err:
-   print('Cycle not available:',err,flush=True)
+   print('Incomplete NOAA cycle:',iso(run),err,flush=True)
  else:raise RuntimeError('No fresh complete wave cycle')
- if now-run>=dt.timedelta(hours=15):raise RuntimeError('Cycle too old')
+ if dt.datetime.now(utc)-run>=dt.timedelta(hours=15):raise RuntimeError('Cycle too old')
+ save_cycle(dest,run,areas)
+
+def load_cycle(run):
+ # A late step may appear before an earlier file. Check the full index set
+ # before fetching the grids and discard the entire cycle on a download error.
+ indices={h:index(run,h) for h in reversed(hours)}
  areas={}
  for key,p in points.items():
   lat,lon=p['location']
@@ -110,11 +116,14 @@ def collect(dest,previous=None):
   areas[key]={'point':p['grid'],'km':km,'values':[]}
  for h in hours:
   url=source(run,h)
-  idx,size=last if h==hours[-1] else index(run,h)
+  idx,size=indices[h]
   d=unpack(read(url,size),idx,run,h)
   for key,area in areas.items():
    area['values'].append(sample(d,area['point']))
   print(iso(run),h,areas['tamarin']['values'][-1],flush=True)
+ return areas
+
+def save_cycle(dest,run,areas):
  data={'schema':'ab.gfswave.v1','source':'NOAA GFS Wave 0.25','run':iso(run),'retrieved':iso(dt.datetime.now(utc)),
        'hours':hours,'fields':['wave_m','period_s','wave_from_deg','wind_kmh','wind_from_deg'],
        'files':[source(run,h) for h in hours],'areas':areas}

@@ -13,6 +13,8 @@ const clock=r=>time(r,{hour:'2-digit',minute:'2-digit',hourCycle:'h23'})
 const maxPeople=r=>Math.min(r.max_group_size||30,30)
 const duration=r=>{
  const d=r.duration||{}, mins=d.total_minutes
+ if(d.minimum_minutes)return t('от ','at least ')+d.minimum_minutes+t(' мин',' min')
+ if(d.maximum_minutes)return t('до ','up to ')+d.maximum_minutes+t(' мин',' min')
  if(d.range_minutes)return d.range_minutes.join('–')+t(' мин',' min')
  if(d.beach_minutes)return d.beach_minutes+t(' мин на пляже',' min on the beach')
  if(d.min_on_water_minutes)return t('от ','at least ')+d.min_on_water_minutes+t(' мин на воде',' min on the water')
@@ -73,7 +75,8 @@ function renderGallery(r){
    const c=list[i]
    picture.src=c.src
    picture.alt=c.illustration?illustration+' · '+r.t.activity_type:r.t.area+' · '+c.title
-   $('.sp-count').textContent=(i+1)+' / '+list.length
+   $('.sp-count').hidden=list.length<2
+   $('.sp-count').textContent=list.length>1?(i+1)+' / '+list.length:''
    $('.sp-label').textContent=c.illustration?illustration:areaPic
    credit.innerHTML=c.illustration?t('Иллюстрация Adventures Booking. Фотографии от оператора пока нет.','Adventures Booking artwork. No operator photo yet.'):credits(c)
    modal.querySelectorAll('.sp-thumb').forEach((el,j)=>el.setAttribute('aria-pressed',j===i))

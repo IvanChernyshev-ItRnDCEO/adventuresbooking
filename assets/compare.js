@@ -20,7 +20,7 @@
   return finish()
  }
  const surf=activity==='surf',windSport=['kite','windsurf','wingfoil'].includes(activity)
- const diving=activity==='dive',mask=activity==='snorkel',paddle=['kayak','sup'].includes(activity)
+ const diving=activity==='dive',mask=activity==='snorkel',paddle=['kayak','canoe','sup'].includes(activity)
  if(profile.beachOnly)return missing('beachTraining')
  if(profile.river)return missing('river')
  if(profile.openMonths&&Number.isInteger(month)&&!profile.openMonths.includes(month))return missing('closedSeason')
@@ -33,6 +33,11 @@
  if(!v)return missing('missing')
  const {wave,wind,period,waveDir,windDir,water,clear,windChange,windTurn}=v
  if(!finite(wave)||windSport&&!finite(wind)||live&&!finite(wind))return missing('missing')
+ // Offshore measurements alone cannot rate a vessel or a sheltered channel.
+ if(activity==='boat'||profile.mangrove){
+  checks.push(...(profile.mangrove?['tide','currents']:['skipper','crossing_time']))
+  return missing(profile.mangrove?'channelCheck':'skipperCheck')
+ }
  if(peak===false&&!live)warn('offPeak',24)
  if(peak===false&&live)reasons.push('offPeak')
  if(surf){
@@ -92,7 +97,7 @@
    else score-=windChange+windTurn/10
   }
  }else if(diving||mask||paddle){
-  const [maxWave,maxWind]=({dive:level==='try'?[1.1,22]:[1.6,28],snorkel:[1.25,18],sup:[0.45,12],kayak:[0.75,17]})[activity]
+  const [maxWave,maxWind]=({dive:level==='try'?[1.1,22]:[1.6,28],snorkel:[1.25,18],sup:[0.45,12],kayak:[0.75,17],canoe:[0.45,12]})[activity]
   Object.assign(limits,{maxWave,maxWind})
   checks.push('currents','local_waves',...(paddle?['return_wind','tide']:['visibility','water_temperature']))
   if(wave>maxWave)reject('rough')
@@ -249,7 +254,7 @@
   const textEntered=$('#query').value
   const raw=textEntered.trim().toLowerCase().replaceAll('ё','е')
   const horizon=/завтра|tomorrow|\bmorgen\b|غد/.test(raw)?'tomorrow':/ближайшее утро|next morning|nächster morgen|أقرب صباح/.test(raw)?'next':/сегодня|сейчас|today|\bnow\b|heute|jetzt|اليوم|الآن/.test(raw)?'now':null
-  const activity=/вин[гд].?фойл|wing.?foil|وينغ|الجناح/.test(raw)?'wingfoil':/кайт|kite|كايت|الطائرة الورقية/.test(raw)?'kite':/винд|wind.?surf|بالشراع|الشراعي/.test(raw)?'windsurf':/снорк|snor[kc]|schnorchel|الغطس|الغوص السطحي/.test(raw)?'snorkel':/каяк|каяч|байдар|kayak|kajak|كاياك/.test(raw)?'kayak':/с[ау]п(?:[аеы]|борд|серф|\s|$)|\bsup\b|stand.?up|paddleboard|وقوف/.test(raw)?'sup':/серф|surf|wellenreit|الأمواج/.test(raw)?'surf':/дайв|ныр|погруж|diving|dive|tauch|غوص/.test(raw)?'dive':null
+  const activity=/вин[гд].?фойл|wing.?foil|وينغ|الجناح/.test(raw)?'wingfoil':/кайт|kite|كايت|الطائرة الورقية/.test(raw)?'kite':/винд|wind.?surf|بالشراع|الشراعي/.test(raw)?'windsurf':/снорк|snor[kc]|schnorchel|الغطس|الغوص السطحي/.test(raw)?'snorkel':/каяк|каяч|байдар|kayak|kajak|كاياك/.test(raw)?'kayak':/каноэ|canoe|kanu|كانو/.test(raw)?'canoe':/катер|моторн.*лодк|boat trip|speedboat|bootsfahrt|bootstour|رحلة بالقارب/.test(raw)?'boat':/с[ау]п(?:[аеы]|борд|серф|\s|$)|\bsup\b|stand.?up|paddleboard|وقوف/.test(raw)?'sup':/серф|surf|wellenreit|الأمواج/.test(raw)?'surf':/дайв|ныр|погруж|diving|dive|tauch|غوص/.test(raw)?'dive':null
   if(!activity||/سفاري|рыбал|яхт|мал[ь]?див|maldiv/.test(raw)){
     $('#message').textContent=t.unknown
     return
@@ -345,6 +350,9 @@
    [[t.water,v.water!=null?unit(v.water,'°C'):null],[t.waves,v.wave!=null?unit(v.wave,t.m):null],[t.wind,v.wind!=null?unit(v.wind,t.kmh):null],[t.clarity,dive||activity==='snorkel'?grades[v.clear]:null]].filter(v=>v[1])
  }
  const explain=x=>{
+   if(marine&&x.conditions&&['skipperCheck','channelCheck'].includes(x.reason)){
+     return facts({v:x.conditions}).map(pair=>pair.join(' ')).join(' · ')+'. '+t[x.reason]
+   }
    const range=(values,u)=>values.map(fmt).join('–')+' '+u
    const {wave,wind,maxWave,maxWind,minPeriod}=x.limits
    const band=wave?range(wave,t.m)+(minPeriod?' · '+t.wperiod+' ≥ '+unit(minPeriod,t.s):''):

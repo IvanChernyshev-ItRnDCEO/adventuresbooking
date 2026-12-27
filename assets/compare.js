@@ -170,7 +170,7 @@
     const response=await fetch(endpoint,{cache:'no-cache',credentials:'omit',referrerPolicy:'no-referrer',signal:controller.signal})
     if(!response.ok)throw Error('forecast')
     const body=await response.text()
-    if(body.length>75000)throw Error('size')
+    if(body.length>200000)throw Error('size')
     const candidate=JSON.parse(body)
     const state=marineView(candidate,data.areas)
     if(state.status!=='ready'){

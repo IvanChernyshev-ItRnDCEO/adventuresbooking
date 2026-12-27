@@ -37,7 +37,10 @@ jobs:
           if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then prior=''; fi
           "$RUNNER_TEMP/waves/bin/python" -B .github/marine/collect.py forecast.json $prior
           if [[ -s forecast.json ]]; then
-            echo "forecast=$(base64 -w0 forecast.json)" >> "$GITHUB_OUTPUT"
+            # Compress only the transfer between jobs. The public file stays plain JSON.
+            payload=$(gzip -nc forecast.json | base64 -w0)
+            test "${#payload}" -le 120000
+            echo "forecast=$payload" >> "$GITHUB_OUTPUT"
           fi
   publish:
     needs: collect
@@ -57,10 +60,12 @@ jobs:
         run: |
           set -euo pipefail
           python3 - <<'PY'
-          import base64, datetime as dt, json, os, pathlib
+          import base64, datetime as dt, gzip, io, json, os, pathlib
           dest=pathlib.Path('forecast.json')
-          new=base64.b64decode(os.environ['FORECAST_B64'],validate=True)
-          assert len(new)<75000
+          compressed=base64.b64decode(os.environ['FORECAST_B64'],validate=True)
+          with gzip.GzipFile(fileobj=io.BytesIO(compressed)) as stream:
+              new=stream.read(200001)
+          assert len(new)<=200000
           data=json.loads(new)
           prev=json.loads(dest.read_bytes())
           run=dt.datetime.fromisoformat(data['run'].replace('Z','+00:00'))

@@ -33,8 +33,7 @@ const duration=r=>{
 function price(r){
  const p=r.price
  if(!p)return t('Цена по запросу','Ask for a price')
- const u={two_dives:t('за 2 погружения','for 2 dives'),private_lesson:t('индивидуально','private lesson'),lesson:t('за урок','per lesson'),person:t('с человека','per person'),group:t('за группу','per group'),dive:t('за погружение','per dive'),course:t('за курс','per course'),private_hour:t('за час','per hour'),private_lesson_1h:t('за урок','per lesson'),private_lesson_2h:t('за урок','per lesson'),private_stage:t('за этап','per stage'),private_yacht_for_two:t('за двоих','for two')}
- return (p.qualifier==='from'||r.id==='cr-tamarindo-family'?t('от ','from '):'')+money(p.amount,p.currency)+(u[p.unit]?' '+u[p.unit]:'')+(p.tariff_year?' · '+p.tariff_year:'')
+ return (p.qualifier==='from'||r.id==='cr-tamarindo-family'?t('от ','from '):'')+money(p.amount,p.currency)+(r.priceUnit?' '+r.priceUnit:'')+(p.tariff_year?' · '+p.tariff_year:'')
 }
 function estimate(r,n,ages,minutes){
  if(r.id==='cr-samara-cr-surf')return money(n*(n===1?40000:n===2?35000:30000),'CRC')
@@ -60,7 +59,7 @@ document.body.append(modal)
 const $=s=>modal.querySelector(s)
 let restore=()=>{}, current=null, photoStep
 const icon=(name)=>'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+({back:'M15 5l-7 7 7 7',forward:'M9 5l7 7-7 7',close:'M6 6l12 12M18 6L6 18',pin:'M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1114 0M14 10a2 2 0 11-4 0 2 2 0 114 0',arrow:'M3 12h17M14 6l6 6-6 6'})[name]+'"/></svg>'
-const local=t('По запросу','On request')
+const local=t('Места по запросу','Check availability')
 const openLabel=t('Посмотреть и выбрать дату','Explore and pick a date')
 const illustration=t('Иллюстрация занятия','Activity illustration')
 const areaPic=t('Фото района','Area photo')
@@ -116,6 +115,7 @@ function content(r){
  factual(t('Сбор и выход','Meet and depart'),r.meet&&r.starts.map(v=>r.meet[v]+' → '+v).join('  ·  '))+
  factual(t('Включено','Included'),r.includes||(r.equipment_included?t('Снаряжение','Equipment'):null))+
  factual(t('Стоимость','Pricing'),r.tariff||(r.price?price(r):''))+
+ (r.priceSource?'<div class="sp-fact"><dt>'+t('Цена проверена','Price checked')+'</dt><dd>'+ext(r.priceSource,dateLabel(r.priceChecked))+'</dd></div>':'')+
  factual(t('Участники','Participants'),age)+
  factual(t('Обратите внимание','Good to know'),r.prep)+
  factual(t('Языки','Languages'),langs&&langs+(r.language_scope==='staff_only'?t(' (сотрудники)',' (staff)'):''))+

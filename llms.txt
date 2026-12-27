@@ -65,6 +65,11 @@
 - [Oman (en)](https://adventuresbooking.com/oman/)
 - [Oman (ru)](https://adventuresbooking.com/ru/oman/)
 - [Oman (ar)](https://adventuresbooking.com/ar/oman/)
+- [India (en)](https://adventuresbooking.com/india/)
+- [India (ru)](https://adventuresbooking.com/ru/india/)
+- [Tanzania (en)](https://adventuresbooking.com/tanzania/)
+- [Tanzania (ru)](https://adventuresbooking.com/ru/tanzania/)
+- [Tanzania (de)](https://adventuresbooking.com/de/tanzania/)
 
 ## Planning data
 - [Activity ideas and questions](https://adventuresbooking.com/activities.json): Read-only editorial content.

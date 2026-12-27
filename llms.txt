@@ -16,6 +16,8 @@
 - [Turkey (ru)](https://adventuresbooking.com/ru/turkey/)
 - [Turkey (de)](https://adventuresbooking.com/de/turkey/)
 - [Turkey (ar)](https://adventuresbooking.com/ar/turkey/)
+- [Costa Rica (en)](https://adventuresbooking.com/costa-rica/)
+- [Costa Rica (ru)](https://adventuresbooking.com/ru/costa-rica/)
 - [Thailand (en)](https://adventuresbooking.com/thailand/)
 - [Thailand (ru)](https://adventuresbooking.com/ru/thailand/)
 - [Thailand (ar)](https://adventuresbooking.com/ar/thailand/)
@@ -32,6 +34,19 @@
 - [Seychelles (ru)](https://adventuresbooking.com/ru/seychelles/)
 - [Seychelles (de)](https://adventuresbooking.com/de/seychelles/)
 - [Seychelles (ar)](https://adventuresbooking.com/ar/seychelles/)
+- [Sri Lanka (en)](https://adventuresbooking.com/sri-lanka/)
+- [Sri Lanka (ru)](https://adventuresbooking.com/ru/sri-lanka/)
+- [Spain (en)](https://adventuresbooking.com/spain/)
+- [Spain (ru)](https://adventuresbooking.com/ru/spain/)
+- [Spain (de)](https://adventuresbooking.com/de/spain/)
+- [Portugal (en)](https://adventuresbooking.com/portugal/)
+- [Portugal (ru)](https://adventuresbooking.com/ru/portugal/)
+- [Portugal (de)](https://adventuresbooking.com/de/portugal/)
+- [Morocco (en)](https://adventuresbooking.com/morocco/)
+- [Morocco (ru)](https://adventuresbooking.com/ru/morocco/)
+- [Morocco (de)](https://adventuresbooking.com/de/morocco/)
+- [Indonesia (en)](https://adventuresbooking.com/indonesia/)
+- [Indonesia (ru)](https://adventuresbooking.com/ru/indonesia/)
 
 ## Planning data
 - [Activity ideas and questions](https://adventuresbooking.com/activities.json): Read-only editorial content.

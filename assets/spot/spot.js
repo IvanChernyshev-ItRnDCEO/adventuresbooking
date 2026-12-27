@@ -13,6 +13,7 @@ const clock=r=>time(r,{hour:'2-digit',minute:'2-digit',hourCycle:'h23'})
 const maxPeople=r=>Math.min(r.max_group_size||30,30)
 const duration=r=>{
  const d=r.duration||{}, mins=d.total_minutes
+ if(d.sessions)return d.sessions+' × '+d.minutes_per_session+t(' мин',' min')
  if(mins)return (d.approximate?'≈ ':'')+(mins%60?mins+t(' мин',' min'):mins/60+t(' ч',' h'))
  if(d.flight_minutes)return d.flight_minutes.join(' – ')+t(' мин в воздухе',' min in the air')
  if(r.periods)return t('1 или 2 ч','1 or 2 h')
@@ -26,10 +27,15 @@ const duration=r=>{
 function price(r){
  const p=r.price
  if(!p)return t('Цена по запросу','Ask for a price')
- const u={person:t('с человека','per person'),group:t('за группу','per group'),dive:t('за погружение','per dive'),course:t('за курс','per course'),private_hour:t('за час','per hour'),private_lesson_1h:t('за урок','per lesson'),private_lesson_2h:t('за урок','per lesson'),private_stage:t('за этап','per stage'),private_yacht_for_two:t('за двоих','for two')}
+ const u={private_lesson:t('индивидуально','private lesson'),lesson:t('за урок','per lesson'),person:t('с человека','per person'),group:t('за группу','per group'),dive:t('за погружение','per dive'),course:t('за курс','per course'),private_hour:t('за час','per hour'),private_lesson_1h:t('за урок','per lesson'),private_lesson_2h:t('за урок','per lesson'),private_stage:t('за этап','per stage'),private_yacht_for_two:t('за двоих','for two')}
  return (p.qualifier==='from'||r.id==='cr-tamarindo-family'?t('от ','from '):'')+money(p.amount,p.currency)+(u[p.unit]?' '+u[p.unit]:'')+(p.tariff_year?' · '+p.tariff_year:'')
 }
 function estimate(r,n,ages,minutes){
+ if(r.id==='lk-hiriketiya-surf')return money(n===1?9000:n*(n>=6?6000:7000),'LKR')
+ if(r.id==='lk-kabalana-surf'&&n<=2)return money(n===1?7000:12000,'LKR')
+ if(r.id==='ma-tamraght-surf'&&n>=2&&n<=5)return money(n*350,'MAD')
+ if(r.id==='es-las-americas-surf'&&n>=3)return money(n*45,'EUR')
+ if(r.id==='id-sanur-surf'&&n===1)return money(2100000,'IDR')+' · '+t('за три урока','for three lessons')
  if(r.prices)return r.prices[n-1]?money(r.prices[n-1],'MUR')+' · '+t('за группу','per group'):null
  if(r.id==='sc-la-passe-snorkel')return money(n*65,'EUR')+' / '+money(n*1000,'SCR')
  if(r.id==='cr-tamarindo-family')return money(n*80+ages.filter(a=>a<=12).length*25,'USD')+' '+t('без налога','before tax')
@@ -85,7 +91,7 @@ function content(r){
  const langs=r.languages?.map(code=>new Intl.DisplayNames([lang],{type:'language'}).of(code)).join(', ')
  const unknown=[!r.price&&t('полную стоимость','total cost'),!duration(r)&&t('длительность','duration'),!age&&t('возрастные ограничения','age limits'),(!langs||r.language_scope!=='listed_for_tour')&&t('язык инструктажа','language of instruction'),!refund&&t('правила отмены','cancellation policy')].filter(Boolean)
  const intro=r.intro||p.description
- const bullets=[duration(r),r.max_group_size&&t('До '+r.max_group_size+' чел.','Up to '+r.max_group_size+' guests'),r.level&&(r.level==='beginner_to_intermediate'?t('Начальный и средний уровни','Beginner to intermediate'):t('Для начинающих','Beginner friendly')),r.id==='sc-la-passe-snorkel'&&t('Гид в воде','In-water guide')].filter(Boolean)
+ const bullets=[duration(r),r.max_group_size&&t('До '+r.max_group_size+' чел.','Up to '+r.max_group_size+' guests'),r.level&&(r.level==='intermediate'?t('Для продолжающих','Intermediate'):r.level==='certified'?t('С сертификатом','Certified'):r.level==='beginner_to_intermediate'?t('Начальный и средний уровни','Beginner to intermediate'):t('Для начинающих','Beginner friendly')),r.id==='sc-la-passe-snorkel'&&t('Гид в воде','In-water guide')].filter(Boolean)
  const timeline=r.itinerary?.map(([title,desc])=>'<li><b>'+h(title)+'</b><p>'+h(desc)+'</p></li>').join('')
  const route=document.getElementById(r.id).querySelector('.dir-route')?.textContent.trim()||r.route
  return '<div class="sp-stage"><img class="sp-mainpic" alt=""><span class="sp-label"></span><span class="sp-count"></span>'+
@@ -106,6 +112,7 @@ function content(r){
  factual(t('Отмена','Cancellation'),refund)+
  factual(t('Уточнить','Check with the operator'),unknown.join(', '))+'</dl><div class="sp-sea"></div>')+
  (r.review?block(t('Что отмечают гости','Guest impressions'),'<div class="sp-voice"><p>'+h(r.review)+'</p><small>'+t('По отзывам на сайте оператора. Даты не указаны. Мы не проверяли факт посещения. ','Based on undated testimonials selected by the operator. Visits have not been verified. ')+ext(r.urls[0],t('Отзывы','Read reviews'))+'</small></div>'):'')+
+ (r.marine?'<div class="sp-provider">'+ext('/'+(ru?'ru/':'')+'compare/?activity='+r.category+'&month=next&country='+r.country+'&area='+r.area_id,t('Прогноз волн и ветра','Wave and wind forecast'))+'</div>':'')+
  block(t('Что стоит спросить','A question to consider'),'<p>'+h(p.ask)+'</p><div class="sp-provider"><strong>'+h(r.provider.name)+'</strong>'+ext(r.provider.contact_page,t('Сайт оператора','Operator website'))+'</div><p class="sp-note">'+t('Сверено с сайтом ','Checked on ')+dateLabel(r.checked)+' · '+r.urls.map((u,i)=>ext(u,t('Источник','Source')+(r.urls.length>1?' '+(i+1):''))).join(' · ')+'</p>')+
  '</div>'
 }
@@ -221,6 +228,9 @@ function initRequest(r,panel,jump){
    let warning=''
    if(selected&&r.weekdays&&!r.weekdays.includes('SU MO TU WE TH FR SA'.split(' ')[new Date(selected+'T00:00Z').getUTCDay()])){
      warning=t('Выберите понедельник, вторник, среду или пятницу.','Choose Monday, Tuesday, Wednesday or Friday.')
+   }
+   if(selected&&r.openMonths&&!r.openMonths.includes(Number(selected.slice(5,7)))){
+     warning=t('Для базы Най-Янг выберите дату с апреля по сентябрь.','Choose a date between April and September for the Nai Yang base.')
    }
    for(const o of start.options){
      const cutoff=r.meet?.[o.value]||({morning:'12:00',afternoon:'18:00',flex:'23:59'})[o.value]||o.value

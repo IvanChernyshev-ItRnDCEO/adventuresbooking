@@ -444,6 +444,114 @@
       "lon": 33.89952,
       "precision": "locality",
       "country": "EG"
+    },
+    "weligama": {
+      "lat": 5.97501,
+      "lon": 80.42968,
+      "precision": "locality",
+      "country": "LK"
+    },
+    "hiriketiya": {
+      "lat": 5.9624,
+      "lon": 80.7068,
+      "precision": "locality",
+      "country": "LK"
+    },
+    "kabalana": {
+      "lat": 5.97875,
+      "lon": 80.34627,
+      "precision": "locality",
+      "country": "LK"
+    },
+    "mirissa": {
+      "lat": 5.94655,
+      "lon": 80.45831,
+      "precision": "locality",
+      "country": "LK"
+    },
+    "my-hoa": {
+      "lat": 11.61544,
+      "lon": 109.14786,
+      "precision": "locality",
+      "country": "VN"
+    },
+    "las-americas": {
+      "lat": 28.06403,
+      "lon": -16.73012,
+      "precision": "locality",
+      "country": "ES"
+    },
+    "el-cotillo": {
+      "lat": 28.68264,
+      "lon": -14.00637,
+      "precision": "locality",
+      "country": "ES"
+    },
+    "carcavelos": {
+      "lat": 38.69105,
+      "lon": -9.32215,
+      "precision": "locality",
+      "country": "PT"
+    },
+    "tamraght": {
+      "lat": 30.51395,
+      "lon": -9.67738,
+      "precision": "locality",
+      "country": "MA"
+    },
+    "essaouira": {
+      "lat": 31.5125,
+      "lon": -9.77,
+      "precision": "locality",
+      "country": "MA"
+    },
+    "santa-teresa": {
+      "lat": 9.64381,
+      "lon": -85.17158,
+      "precision": "locality",
+      "country": "CR"
+    },
+    "sanur": {
+      "lat": -8.675,
+      "lon": 115.26111,
+      "precision": "locality",
+      "country": "ID"
+    },
+    "ras-sudr": {
+      "lat": 29.59023,
+      "lon": 32.71537,
+      "precision": "locality",
+      "country": "EG"
+    },
+    "el-quseir": {
+      "lat": 26.10611,
+      "lon": 34.27716,
+      "precision": "locality",
+      "country": "EG"
+    },
+    "bang-tao": {
+      "lat": 8.00621,
+      "lon": 98.29902,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "nai-yang": {
+      "lat": 8.09214,
+      "lon": 98.30052,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "ko-jum": {
+      "lat": 7.8361,
+      "lon": 98.9618,
+      "precision": "locality",
+      "country": "TH"
+    },
+    "wadi-lahami": {
+      "lat": 24.21275,
+      "lon": 35.41203,
+      "precision": "locality",
+      "country": "EG"
     }
   },
   "purpose": "planning_only",
@@ -458,6 +566,77 @@
   "payment": false,
   "provider_messaging": false,
   "location_sources": [
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/N3053007006",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "kabalana"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/15531558",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "my-hoa"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/N3918593871",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "tamraght"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/34443514",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "santa-teresa"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/13245294",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "ras-sudr"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/N2421007679",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "nai-yang"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/Ko_Jum",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "ko-jum"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/N767980745",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "wadi-lahami"
+      ]
+    },
+    {
+      "name": "BeachAtlas",
+      "url": "https://www.beachatlas.com/hiriketiya",
+      "area_ids": [
+        "hiriketiya"
+      ]
+    },
     {
       "name": "GeoNames",
       "url": "https://www.geonames.org/",
@@ -530,7 +709,16 @@
         "hoi-an",
         "quy-nhon",
         "safaga",
-        "makadi-bay"
+        "makadi-bay",
+        "weligama",
+        "mirissa",
+        "las-americas",
+        "el-cotillo",
+        "carcavelos",
+        "essaouira",
+        "sanur",
+        "el-quseir",
+        "bang-tao"
       ]
     },
     {
@@ -773,6 +961,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            36.75,
+            30.75
+          ],
+          "area_id": "antalya",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=36.8969&lon=30.7133",
@@ -795,7 +993,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-21",
-      "revision": "16ba60dae971"
+      "revision": "1cf352aa8128"
     },
     {
       "id": "tr-antalya-sunrise",
@@ -1015,6 +1213,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            36.75,
+            30.75
+          ],
+          "area_id": "antalya",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=36.8969&lon=30.7133",
@@ -1037,7 +1245,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-21",
-      "revision": "324c102bf764"
+      "revision": "26dfda0a3688"
     },
     {
       "id": "tr-antalya-kayak",
@@ -1256,6 +1464,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            36.75,
+            30.75
+          ],
+          "area_id": "antalya",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=36.8969&lon=30.7133",
@@ -1278,7 +1496,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-21",
-      "revision": "a5725873ecaa"
+      "revision": "5c5c14a0355b"
     },
     {
       "id": "tr-ucagiz-kekova",
@@ -1376,8 +1594,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            36,
+            29.75
+          ],
+          "area_id": "ucagiz",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=36.1972&lon=29.8486",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-21",
-      "revision": "ab22a1b534f1"
+      "revision": "78b31aa5fe59"
     },
     {
       "id": "tr-oludeniz-tandem",
@@ -1914,6 +2165,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            36.75,
+            30.75
+          ],
+          "area_id": "antalya",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=36.8969&lon=30.7133",
@@ -1936,7 +2197,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-24",
-      "revision": "eb6f446419f2"
+      "revision": "bdc99bbf030b"
     },
     {
       "id": "tr-kas-discovery",
@@ -2045,8 +2306,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            36,
+            29.75
+          ],
+          "area_id": "kas",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=36.2018&lon=29.6377",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-23",
-      "revision": "3c9a833543d2"
+      "revision": "d93f55f831ee"
     },
     {
       "id": "tr-kas-open-water",
@@ -2147,8 +2441,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            36,
+            29.75
+          ],
+          "area_id": "kas",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=36.2018&lon=29.6377",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-23",
-      "revision": "506d2d70fa25"
+      "revision": "1b69e211ba7c"
     },
     {
       "id": "cr-tamarindo-family",
@@ -2200,7 +2527,16 @@
           "country": "Costa Rica",
           "area": "Tamarindo",
           "activity_type": "Surf lessons",
-          "url": "https://adventuresbooking.com/costa-rica/tamarindo/family-surf-lessons/#cr-tamarindo-family"
+          "url": "https://adventuresbooking.com/costa-rica/#cr-tamarindo-family"
+        },
+        "ru": {
+          "name": "Семейный урок сёрфинга",
+          "description": "Для каждого ребёнка до 12 лет включительно нужен отдельный инструктор. Уточните доплату за занятия.",
+          "ask": "Сколько потребуется инструкторов и какова цена с налогом?",
+          "country": "Коста-Рика",
+          "area": "Тамариндо",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/costa-rica/#cr-tamarindo-family"
         }
       },
       "source": {
@@ -2221,8 +2557,42 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            10.25,
+            -86
+          ],
+          "area_id": "tamarindo",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=10.299&lon=-85.8411",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-21",
-      "revision": "3d19894c58f4"
+      "revision": "8feadce37cc5"
     },
     {
       "id": "cr-tamarindo-surf-every-day",
@@ -2266,7 +2636,16 @@
           "country": "Costa Rica",
           "area": "Tamarindo",
           "activity_type": "Surf lessons",
-          "url": "https://adventuresbooking.com/costa-rica/tamarindo/family-surf-lessons/#cr-tamarindo-surf-every-day"
+          "url": "https://adventuresbooking.com/costa-rica/#cr-tamarindo-surf-every-day"
+        },
+        "ru": {
+          "name": "Урок сёрфинга для детей от 5 лет",
+          "description": "На одного инструктора приходится не больше двух детей. Родители могут попросить о совместном занятии.",
+          "ask": "Смогут ли взрослые и дети начать вместе при одном уровне прилива?",
+          "country": "Коста-Рика",
+          "area": "Тамариндо",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/costa-rica/#cr-tamarindo-surf-every-day"
         }
       },
       "source": {
@@ -2285,8 +2664,42 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            10.25,
+            -86
+          ],
+          "area_id": "tamarindo",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=10.299&lon=-85.8411",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-21",
-      "revision": "6801f217c932"
+      "revision": "c93a2d5e3e75"
     },
     {
       "id": "cr-tamarindo-outsider",
@@ -2330,7 +2743,16 @@
           "country": "Costa Rica",
           "area": "Tamarindo",
           "activity_type": "Surf lessons",
-          "url": "https://adventuresbooking.com/costa-rica/tamarindo/family-surf-lessons/#cr-tamarindo-outsider"
+          "url": "https://adventuresbooking.com/costa-rica/#cr-tamarindo-outsider"
+        },
+        "ru": {
+          "name": "Семейный урок сёрфинга для детей от 6 лет",
+          "description": "Родители могут присоединиться к семейному занятию. До выбора группы узнайте, сколько учеников приходится на одного инструктора.",
+          "ask": "Можно ли заниматься вместе и какой тариф вы предлагаете для семьи?",
+          "country": "Коста-Рика",
+          "area": "Тамариндо",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/costa-rica/#cr-tamarindo-outsider"
         }
       },
       "source": {
@@ -2349,8 +2771,42 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            10.25,
+            -86
+          ],
+          "area_id": "tamarindo",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=10.299&lon=-85.8411",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-21",
-      "revision": "7450845d2228"
+      "revision": "661235472655"
     },
     {
       "id": "tr-fethiye-boat",
@@ -3330,6 +3786,16 @@
             }
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            7.75,
+            98
+          ],
+          "area_id": "kata",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=7.8212&lon=98.307",
@@ -3353,7 +3819,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-25",
-      "revision": "cc7c5c7eafe8"
+      "revision": "7c2cfb0ed46d"
     },
     {
       "id": "th-ko-lanta-dive",
@@ -3558,6 +4024,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            7.5,
+            99
+          ],
+          "area_id": "ko-lanta",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=7.5336&lon=99.0864",
@@ -3580,7 +4056,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-25",
-      "revision": "e8cd4b5858d6"
+      "revision": "fe1c515399d7"
     },
     {
       "id": "th-phi-phi-don-dive",
@@ -3658,8 +4134,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            7.75,
+            98.75
+          ],
+          "area_id": "phi-phi-don",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=7.7404&lon=98.772",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-25",
-      "revision": "0e8b476aea32"
+      "revision": "1d2c8dbeaaac"
     },
     {
       "id": "th-pattaya-dive",
@@ -3861,6 +4370,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            13,
+            100.75
+          ],
+          "area_id": "pattaya",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=12.9333&lon=100.8833",
@@ -3883,7 +4402,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-25",
-      "revision": "1bafddc8cbe4"
+      "revision": "f24de0506a4e"
     },
     {
       "id": "th-bangkok-boat",
@@ -4174,6 +4693,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            27.25,
+            34
+          ],
+          "area_id": "hurghada",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=27.2573&lon=33.8129",
@@ -4196,7 +4725,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-25",
-      "revision": "0625c9699f79"
+      "revision": "435055a5292b"
     },
     {
       "id": "eg-el-gouna-dive",
@@ -4401,6 +4930,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            27.5,
+            33.75
+          ],
+          "area_id": "el-gouna",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=27.3941&lon=33.6782",
@@ -4423,7 +4962,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-25",
-      "revision": "0270ada03e0d"
+      "revision": "0625842cf6da"
     },
     {
       "id": "eg-dahab-dive",
@@ -4625,6 +5164,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            28.25,
+            34.5
+          ],
+          "area_id": "dahab",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=28.482&lon=34.495",
@@ -4647,7 +5196,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-25",
-      "revision": "cf292f6fd25e"
+      "revision": "bf647a90949c"
     },
     {
       "id": "eg-sharm-el-sheikh-dive",
@@ -4848,6 +5397,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            28,
+            34.5
+          ],
+          "area_id": "sharm-el-sheikh",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=27.9158&lon=34.3299",
@@ -4870,7 +5429,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-25",
-      "revision": "061e8e8a3d48"
+      "revision": "ec89b6d2f593"
     },
     {
       "id": "eg-marsa-alam-dive",
@@ -5048,6 +5607,16 @@
             }
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            25,
+            35
+          ],
+          "area_id": "marsa-alam",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=25.063&lon=34.89",
@@ -5070,7 +5639,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-25",
-      "revision": "edc40546434d"
+      "revision": "46bb08f46e50"
     },
     {
       "id": "vn-nha-trang-dive",
@@ -5262,6 +5831,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            12,
+            109.25
+          ],
+          "area_id": "nha-trang",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=12.245&lon=109.1943",
@@ -5284,7 +5863,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-25",
-      "revision": "759e4ba328d3"
+      "revision": "94ce947aba87"
     },
     {
       "id": "vn-mui-ne-kite",
@@ -5356,8 +5935,42 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            10.75,
+            108.25
+          ],
+          "area_id": "mui-ne",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=10.9331&lon=108.2832",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "gusts",
+          "launch_area"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-25",
-      "revision": "55f3ad6b9012"
+      "revision": "eb19b7a037e4"
     },
     {
       "id": "vn-da-nang-surf",
@@ -5529,6 +6142,16 @@
             }
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            16,
+            108.5
+          ],
+          "area_id": "da-nang",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=16.0677&lon=108.2208",
@@ -5552,7 +6175,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-25",
-      "revision": "965051df6967"
+      "revision": "2c1139cb65ba"
     },
     {
       "id": "vn-phu-quoc-dive",
@@ -5745,6 +6368,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            10.25,
+            103.75
+          ],
+          "area_id": "phu-quoc",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=10.224&lon=103.9715",
@@ -5767,7 +6400,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-25",
-      "revision": "8c4cee294138"
+      "revision": "edd716f180f6"
     },
     {
       "id": "vn-cam-ranh-kayak",
@@ -5835,8 +6468,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            12,
+            109.25
+          ],
+          "area_id": "cam-ranh",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=11.9214&lon=109.1591",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-25",
-      "revision": "3694505be7be"
+      "revision": "548001c778cb"
     },
     {
       "id": "tr-cirali-boat",
@@ -6013,8 +6679,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            36.75,
+            27.75
+          ],
+          "area_id": "datca",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=36.7377&lon=27.6841",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-26",
-      "revision": "05be1bd29f99"
+      "revision": "7ba56d7db761"
     },
     {
       "id": "tr-akyaka-kite",
@@ -6896,6 +7595,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            10,
+            99.75
+          ],
+          "area_id": "ko-tao",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=10.098&lon=99.838",
@@ -6918,7 +7627,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-26",
-      "revision": "60735f8eea97"
+      "revision": "130a6c1bb393"
     },
     {
       "id": "th-ko-chang-dive",
@@ -7120,6 +7829,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            12,
+            102.5
+          ],
+          "area_id": "ko-chang",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=12.0488&lon=102.2994",
@@ -7142,7 +7861,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-26",
-      "revision": "18a2b66b5fc4"
+      "revision": "79a7a5766da3"
     },
     {
       "id": "th-khao-lak-dive",
@@ -7220,8 +7939,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            8.5,
+            98
+          ],
+          "area_id": "khao-lak",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=8.615&lon=98.2399",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-26",
-      "revision": "efac07b9a4b2"
+      "revision": "e7b6c32acb56"
     },
     {
       "id": "th-hua-hin-kite",
@@ -7299,8 +8051,42 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            12.5,
+            100
+          ],
+          "area_id": "hua-hin",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=12.5706&lon=99.9587",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "gusts",
+          "launch_area"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-26",
-      "revision": "a29e554738f7"
+      "revision": "4cbb7ec493db"
     },
     {
       "id": "th-ko-lipe-dive",
@@ -7378,8 +8164,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            6.5,
+            99.25
+          ],
+          "area_id": "ko-lipe",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=6.4893&lon=99.305",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-26",
-      "revision": "0e42bf331e33"
+      "revision": "39b6173119a3"
     },
     {
       "id": "th-ko-samui-dive",
@@ -7584,6 +8403,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            9.5,
+            99.75
+          ],
+          "area_id": "ko-samui",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=9.5356&lon=99.9356",
@@ -7606,7 +8435,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-26",
-      "revision": "93f37c6c5f96"
+      "revision": "f702e22e5c3f"
     },
     {
       "id": "eg-soma-bay-kite",
@@ -7684,8 +8513,42 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            26.75,
+            34
+          ],
+          "area_id": "soma-bay",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=26.8475&lon=33.9904",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "gusts",
+          "launch_area"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-26",
-      "revision": "81de151803a7"
+      "revision": "0b180ad901b3"
     },
     {
       "id": "eg-hamata-dive",
@@ -7762,8 +8625,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            24.25,
+            35.5
+          ],
+          "area_id": "hamata",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=24.2802&lon=35.3792",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-26",
-      "revision": "a839bd58b2ab"
+      "revision": "8497d70c6c6f"
     },
     {
       "id": "vn-cat-ba-kayak",
@@ -7834,8 +8730,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            20.75,
+            107
+          ],
+          "area_id": "cat-ba",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=20.7277&lon=107.0481",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-26",
-      "revision": "9f865896e789"
+      "revision": "6f6be7ddac65"
     },
     {
       "id": "vn-ha-long-boat",
@@ -8458,6 +9387,16 @@
             }
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -20.5,
+            57.25
+          ],
+          "area_id": "bel-ombre-mu",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-20.5022&lon=57.4061",
@@ -8481,7 +9420,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-26",
-      "revision": "aa67b2fd40d8"
+      "revision": "7c7d6f2bf81b"
     },
     {
       "id": "mu-le-morne-windsurf",
@@ -8676,6 +9615,16 @@
             }
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -20.5,
+            57.25
+          ],
+          "area_id": "le-morne",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-20.45&lon=57.3166",
@@ -8699,7 +9648,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-26",
-      "revision": "8a45e316fd86"
+      "revision": "3187e2bce140"
     },
     {
       "id": "mu-le-morne-kite",
@@ -8903,6 +9852,16 @@
             }
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -20.5,
+            57.25
+          ],
+          "area_id": "le-morne",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-20.45&lon=57.3166",
@@ -8926,7 +9885,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-26",
-      "revision": "ec474f02fd0c"
+      "revision": "d8538a139b53"
     },
     {
       "id": "mu-tamarin-surf",
@@ -9130,6 +10089,16 @@
             }
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -20.25,
+            57.25
+          ],
+          "area_id": "tamarin",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-20.3255&lon=57.3705",
@@ -9153,7 +10122,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-26",
-      "revision": "8640aaf3010d"
+      "revision": "fd499276c11a"
     },
     {
       "id": "mu-bel-ombre-wingfoil",
@@ -9365,6 +10334,16 @@
             }
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -20.5,
+            57.25
+          ],
+          "area_id": "bel-ombre-mu",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-20.5022&lon=57.4061",
@@ -9387,7 +10366,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-26",
-      "revision": "e7fdec691a65"
+      "revision": "5304d444636f"
     },
     {
       "id": "sc-la-passe-snorkel",
@@ -9502,6 +10481,16 @@
       "climate": null,
       "conditions": {
         "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -4.25,
+            55.75
+          ],
+          "area_id": "la-passe",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-4.348&lon=55.8326",
@@ -9524,7 +10513,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-26",
-      "revision": "9fe62beb611b"
+      "revision": "9850c50d7b29"
     },
     {
       "id": "sc-eden-tina",
@@ -10249,6 +11238,16 @@
             "very_clear"
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -4.5,
+            55.5
+          ],
+          "area_id": "beau-vallon",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-4.6209&lon=55.4301",
@@ -10271,7 +11270,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-26",
-      "revision": "36930048b69a"
+      "revision": "5226017ec906"
     },
     {
       "id": "tr-alacati-kite",
@@ -10358,8 +11357,42 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            38.25,
+            26.25
+          ],
+          "area_id": "alacati",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=38.2824&lon=26.3745",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "gusts",
+          "launch_area"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-27",
-      "revision": "6583561744d1"
+      "revision": "dae1ce796e30"
     },
     {
       "id": "tr-foca-boat",
@@ -10637,6 +11670,16 @@
             }
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            37.75,
+            27
+          ],
+          "area_id": "kusadasi",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=37.8601&lon=27.2571",
@@ -10659,7 +11702,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-27",
-      "revision": "d424c3ba8ea1"
+      "revision": "83f149efee6f"
     },
     {
       "id": "tr-didim-dive",
@@ -10746,8 +11789,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            37.25,
+            27.25
+          ],
+          "area_id": "didim",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=37.3849&lon=27.2564",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-27",
-      "revision": "0378e6a1c4e9"
+      "revision": "1f13ab929e10"
     },
     {
       "id": "tr-istanbul-yacht",
@@ -11029,6 +12105,16 @@
             }
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            36.75,
+            31
+          ],
+          "area_id": "belek",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=36.8631&lon=31.0654",
@@ -11052,7 +12138,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-27",
-      "revision": "55a006ca8f52"
+      "revision": "52ff2e1a2ae8"
     },
     {
       "id": "th-ko-kut-dive",
@@ -11133,8 +12219,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            11.75,
+            102.5
+          ],
+          "area_id": "ko-kut",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=11.6622&lon=102.5691",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-27",
-      "revision": "e5d113e8dd3b"
+      "revision": "9b6313861d77"
     },
     {
       "id": "th-ko-pha-ngan-dive",
@@ -11313,6 +12432,16 @@
             }
           ]
         },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            9.75,
+            100
+          ],
+          "area_id": "ko-pha-ngan",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
         "forecast": {
           "source": "MET Norway",
           "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=9.7577&lon=100.0291",
@@ -11335,7 +12464,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-27",
-      "revision": "200b9b13f7d1"
+      "revision": "15b9fca7efdf"
     },
     {
       "id": "th-ko-yao-noi-sup",
@@ -11414,8 +12543,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            8,
+            98.5
+          ],
+          "area_id": "ko-yao-noi",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=8.1333&lon=98.6098",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-27",
-      "revision": "11144029e80d"
+      "revision": "7ee527e1fc84"
     },
     {
       "id": "th-ko-yao-yai-kayak",
@@ -11494,8 +12656,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            8,
+            98.5
+          ],
+          "area_id": "ko-yao-yai",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=8&lon=98.5956",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-27",
-      "revision": "4e5122028e56"
+      "revision": "422cdb0fae05"
     },
     {
       "id": "th-chumphon-dive",
@@ -11579,8 +12774,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            10.25,
+            99.25
+          ],
+          "area_id": "chumphon",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=10.4957&lon=99.1797",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-27",
-      "revision": "f9b64453b018"
+      "revision": "7bb4de9fed37"
     },
     {
       "id": "th-khao-sok-canoe",
@@ -11739,8 +12967,41 @@
         }
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            11.75,
+            102.5
+          ],
+          "area_id": "ko-mak",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=11.8202&lon=102.4842",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-27",
-      "revision": "d988db2b2c9a"
+      "revision": "36a8c567c4c8"
     },
     {
       "id": "th-railay-dive",
@@ -11817,8 +13078,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            8,
+            98.75
+          ],
+          "area_id": "railay",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=8.0109&lon=98.8387",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-27",
-      "revision": "87f16cc482ca"
+      "revision": "5df2ed88b632"
     },
     {
       "id": "vn-hue-boat",
@@ -12304,8 +13598,41 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            26.75,
+            34
+          ],
+          "area_id": "safaga",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=26.749&lon=33.9389",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-27",
-      "revision": "5e691bae80cd"
+      "revision": "01e083ac547e"
     },
     {
       "id": "eg-makadi-bay-dive",
@@ -12386,8 +13713,3346 @@
         ]
       },
       "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            27,
+            34
+          ],
+          "area_id": "makadi-bay",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=26.9912&lon=33.8995",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
       "added": "2026-12-27",
-      "revision": "3a0c88404b7a"
+      "revision": "3c824b58aa46"
+    },
+    {
+      "id": "lk-weligama-surf",
+      "country": "LK",
+      "area_id": "weligama",
+      "category": "surf",
+      "route": "Weligama",
+      "time_zone": "Asia/Colombo",
+      "provider": {
+        "id": "lk-weligama-surf",
+        "name": "Bandas Surf",
+        "contact_page": "https://www.bandassurf.com/",
+        "channels": [
+          "phone",
+          "whatsapp",
+          "email"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 15,
+        "currency": "USD",
+        "unit": "person",
+        "qualifier": "listed"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "First surf lesson on the main beach",
+          "description": "An instructor joins you in the water at Weligama. The introduction costs USD 15 per person with a board, rash vest and transfer to the lesson. If sea conditions force a cancellation, the school offers a new date or a refund.",
+          "ask": "How long is the lesson, how old must children be and how many learners share an instructor?",
+          "country": "Sri Lanka",
+          "area": "Weligama",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/sri-lanka/#lk-weligama-surf"
+        },
+        "ru": {
+          "name": "Первый урок сёрфинга на главном пляже",
+          "description": "Главный пляж Велигамы. Инструктор заходит в воду с новичком. Включены доска, лайкра и трансфер к месту занятия. При отмене из-за состояния моря предлагают перенос или возврат. Вводный урок стоит 15 USD с человека.",
+          "ask": "С какого возраста берёте детей, сколько длится урок и сколько человек занимается с одним инструктором?",
+          "country": "Шри-Ланка",
+          "area": "Велигама",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/sri-lanka/#lk-weligama-surf"
+        }
+      },
+      "source": {
+        "url": "https://www.bandassurf.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "equipment_included",
+          "level"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            5.75,
+            80.5
+          ],
+          "area_id": "weligama",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=5.975&lon=80.4296",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "6d2d07c0f85d"
+    },
+    {
+      "id": "lk-hiriketiya-surf",
+      "country": "LK",
+      "area_id": "hiriketiya",
+      "category": "surf",
+      "route": "Hiriketiya",
+      "time_zone": "Asia/Colombo",
+      "provider": {
+        "id": "lk-hiriketiya-surf",
+        "name": "Lucky Surf School",
+        "contact_page": "https://www.luckysurfschool.com/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 90
+      },
+      "price": {
+        "amount": 9000,
+        "currency": "LKR",
+        "unit": "private_lesson",
+        "qualifier": "listed"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "other_rates": [
+        {
+          "amount": 7000,
+          "currency": "LKR",
+          "unit": "person",
+          "qualifier": "listed",
+          "min_group": 2,
+          "max_group": 5
+        },
+        {
+          "amount": 6000,
+          "currency": "LKR",
+          "unit": "person",
+          "qualifier": "listed",
+          "min_group": 6
+        }
+      ],
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Learn to surf in white water",
+          "description": "Start on the sand, then ride broken waves. The 90-minute lesson costs LKR 9,000 privately or LKR 7,000 each for two to five people. Riders catching unbroken waves have a separate programme.",
+          "ask": "Can children join, what languages do you teach in and can we reschedule?",
+          "country": "Sri Lanka",
+          "area": "Hiriketiya",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/sri-lanka/#lk-hiriketiya-surf"
+        },
+        "ru": {
+          "name": "Сёрфинг для новичков на пене",
+          "description": "90 минут на берегу и в воде. Урок для новичков с выходом на пену. Есть отдельная программа для тех, кто уже ловит зелёные волны. Индивидуально — 9 000 LKR, в группе от двух до пяти — 7 000 LKR с человека.",
+          "ask": "Берёте ли детей, на каких языках ведёте уроки и можно ли перенести занятие?",
+          "country": "Шри-Ланка",
+          "area": "Хирикетия",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/sri-lanka/#lk-hiriketiya-surf"
+        }
+      },
+      "source": {
+        "url": "https://www.luckysurfschool.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "other_rates",
+          "level",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            5.75,
+            80.75
+          ],
+          "area_id": "hiriketiya",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=5.9624&lon=80.7068",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "7938cc4f3b03"
+    },
+    {
+      "id": "lk-kabalana-surf",
+      "country": "LK",
+      "area_id": "kabalana",
+      "category": "surf",
+      "route": "Kabalana",
+      "time_zone": "Asia/Colombo",
+      "provider": {
+        "id": "lk-kabalana-surf",
+        "name": "Ashen Surf School",
+        "contact_page": "https://ashensurfschool.com/surf-lessons/beginners/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 90
+      },
+      "price": {
+        "amount": 7000,
+        "currency": "LKR",
+        "unit": "private_lesson",
+        "qualifier": "listed"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "other_rates": [
+        {
+          "amount": 12000,
+          "currency": "LKR",
+          "unit": "group",
+          "qualifier": "listed",
+          "people": 2
+        }
+      ],
+      "max_group_size": 2,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Private or paired beginner surf lesson",
+          "description": "The 90-minute introduction at Kabalana Beach includes a board, rash vest and zinc sunblock. The price is LKR 7,000 for one or LKR 12,000 for two together.",
+          "ask": "Where on the beach do first lessons take place and what is the minimum age?",
+          "country": "Sri Lanka",
+          "area": "Kabalana",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/sri-lanka/#lk-kabalana-surf"
+        },
+        "ru": {
+          "name": "Первый урок сёрфинга одному или вдвоём",
+          "description": "Вводный урок на пляже Кабалана, 90 минут. Включены доска, лайкра и цинковая защита от солнца. Есть парный формат. Один ученик платит 7 000 LKR, двое вместе — 12 000 LKR.",
+          "ask": "На какой части пляжа проходит первый урок и с какого возраста можно заниматься?",
+          "country": "Шри-Ланка",
+          "area": "Кабалана",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/sri-lanka/#lk-kabalana-surf"
+        }
+      },
+      "source": {
+        "url": "https://ashensurfschool.com/surf-lessons/beginners/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "other_rates",
+          "max_group_size",
+          "equipment_included",
+          "level",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            5.75,
+            80.25
+          ],
+          "area_id": "kabalana",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=5.9787&lon=80.3462",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "7aed070643ad"
+    },
+    {
+      "id": "lk-mirissa-surf",
+      "country": "LK",
+      "area_id": "mirissa",
+      "category": "surf",
+      "route": "Mirissa",
+      "time_zone": "Asia/Colombo",
+      "provider": {
+        "id": "lk-mirissa-surf",
+        "name": "Viji Surf",
+        "contact_page": "https://vijisurf.com/surf/mirissa/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "intermediate",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Coaching on a right-hand reef break",
+          "description": "Work on wave selection and the bottom turn on Mirissa’s right-hand reef. You should already catch waves on your own. The school usually starts new surfers at Weligama.",
+          "ask": "Where do we enter the water and which tide and skills do you require?",
+          "country": "Sri Lanka",
+          "area": "Mirissa",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/sri-lanka/#lk-mirissa-surf"
+        },
+        "ru": {
+          "name": "Тренировка на правой рифовой волне",
+          "description": "Тренировка на правой рифовой волне для уверенно катающихся. Работа над выбором волны и первым поворотом. Первые уроки школа обычно начинает в Велигаме.",
+          "ask": "Где вход в воду, какая фаза прилива подходит и что я уже должен уметь?",
+          "country": "Шри-Ланка",
+          "area": "Мирисса",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/sri-lanka/#lk-mirissa-surf"
+        }
+      },
+      "source": {
+        "url": "https://vijisurf.com/surf/mirissa/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            5.75,
+            80.5
+          ],
+          "area_id": "mirissa",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=5.9465&lon=80.4583",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "42ca99960d0f"
+    },
+    {
+      "id": "vn-my-hoa-windsurf",
+      "country": "VN",
+      "area_id": "my-hoa",
+      "category": "windsurf",
+      "route": "Mỹ Hòa, Phan Rang",
+      "time_zone": "Asia/Ho_Chi_Minh",
+      "provider": {
+        "id": "vn-my-hoa-windsurf",
+        "name": "Vietnam Surf Camp",
+        "contact_page": "https://vietnamsurfcamp.com/",
+        "channels": [
+          "phone",
+          "whatsapp",
+          "email"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner_friendly",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Windsurfing on Mỹ Hòa lagoon",
+          "description": "Learn to windsurf from scratch or work on technique in the lagoon. The centre also rents boards and sails by ability. It reports its most consistent wind from December to March.",
+          "ask": "How deep is the lagoon at low tide and what is the rate for a windsurf lesson with gear?",
+          "country": "Vietnam",
+          "area": "Mỹ Hòa, Phan Rang",
+          "activity_type": "Windsurfing",
+          "url": "https://adventuresbooking.com/vietnam/#vn-my-hoa-windsurf"
+        },
+        "ru": {
+          "name": "Виндсёрфинг в лагуне Ми-Хоа",
+          "description": "Виндсёрфинг в лагуне Mỹ Hòa. Есть обучение с нуля, тренировки и аренда досок и парусов под уровень ученика. Самый стабильный ветер, по данным школы, с декабря по март.",
+          "ask": "Какая глубина в отлив и сколько стоит урок виндсёрфинга с комплектом снаряжения?",
+          "country": "Вьетнам",
+          "area": "Ми-Хоа, Фанранг",
+          "activity_type": "Виндсёрфинг",
+          "url": "https://adventuresbooking.com/ru/vietnam/#vn-my-hoa-windsurf"
+        }
+      },
+      "source": {
+        "url": "https://vietnamsurfcamp.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            11.5,
+            109.25
+          ],
+          "area_id": "my-hoa",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=11.6154&lon=109.1478",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "gusts",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "59169a173325"
+    },
+    {
+      "id": "es-las-americas-surf",
+      "country": "ES",
+      "area_id": "las-americas",
+      "category": "surf",
+      "route": "Playa de las Américas, Tenerife",
+      "time_zone": "Atlantic/Canary",
+      "provider": {
+        "id": "es-las-americas-surf",
+        "name": "Ocean Life Surf School",
+        "contact_page": "https://www.oceanlifesurfschool.com/en-gb/clases-de-surf",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 120
+      },
+      "price": {
+        "amount": 45,
+        "currency": "EUR",
+        "unit": "person",
+        "qualifier": "listed"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": {
+        "minimum_years": 14
+      },
+      "cancellation": null,
+      "return_transfer": null,
+      "min_group_size": 3,
+      "equipment_included": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "First group surf lesson on Tenerife",
+          "description": "The two-hour introduction runs with at least three participants. The school lists 14+ and EUR 45 per person including gear and insurance.",
+          "ask": "Can a 14-year-old join, and what happens if fewer than three sign up?",
+          "country": "Spain",
+          "area": "Playa de las Américas, Tenerife",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/spain/#es-las-americas-surf"
+        },
+        "ru": {
+          "name": "Первый групповой урок сёрфинга на Тенерифе",
+          "description": "Вводное занятие в группе от трёх человек, 2 часа. На сайте стоит отметка 14+. Включены снаряжение и страховка. В обычной группе цена за человека — 45 EUR.",
+          "ask": "Можно ли прийти в 14 лет и что будет, если не наберётся троих?",
+          "country": "Испания",
+          "area": "Плайя-де-лас-Америкас, Тенерифе",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/spain/#es-las-americas-surf"
+        },
+        "de": {
+          "name": "Erster Gruppen-Surfkurs auf Teneriffa",
+          "description": "Der zweistündige Einstiegskurs findet ab drei Personen statt. Die Schule nennt 14+ und 45 € pro Person inklusive Ausrüstung und Versicherung.",
+          "ask": "Kann man mit 14 teilnehmen und was passiert, wenn sich weniger als drei anmelden?",
+          "country": "Spanien",
+          "area": "Playa de las Américas, Teneriffa",
+          "activity_type": "Surfkurse",
+          "url": "https://adventuresbooking.com/de/spain/#es-las-americas-surf"
+        }
+      },
+      "source": {
+        "url": "https://www.oceanlifesurfschool.com/en-gb/clases-de-surf",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "age_policy",
+          "min_group_size",
+          "equipment_included",
+          "level",
+          "duration"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "regional",
+        "url": "https://tourismclimate.com/klimat/mesta/kanarskie-ostrova-tenerife-ispaniya/",
+        "area": "Canary Islands (Tenerife)",
+        "checked": "2026-12-27",
+        "period": "monthly",
+        "forecast": false
+      },
+      "conditions": {
+        "seasonal": {
+          "checked": "2026-12-27",
+          "years": [
+            2023,
+            2025
+          ],
+          "source": "https://tourismclimate.com/",
+          "weather_reference": [
+            28.0504,
+            -16.71721
+          ],
+          "day_hours_local": [
+            8,
+            18
+          ],
+          "wind_height_m": 10,
+          "marine_coverage": "monthly_means_daily_coverage_unknown",
+          "months": [
+            {
+              "month": 1,
+              "day_wind_kmh": null,
+              "water_c": 21,
+              "mean_daily_max_wave_m": 2.01
+            },
+            {
+              "month": 2,
+              "day_wind_kmh": null,
+              "water_c": 20.2,
+              "mean_daily_max_wave_m": 2.01
+            },
+            {
+              "month": 3,
+              "day_wind_kmh": null,
+              "water_c": 20.4,
+              "mean_daily_max_wave_m": 2.46
+            },
+            {
+              "month": 4,
+              "day_wind_kmh": null,
+              "water_c": 20.7,
+              "mean_daily_max_wave_m": 1.81
+            },
+            {
+              "month": 5,
+              "day_wind_kmh": null,
+              "water_c": 21.4,
+              "mean_daily_max_wave_m": 1.46
+            },
+            {
+              "month": 6,
+              "day_wind_kmh": null,
+              "water_c": 22.5,
+              "mean_daily_max_wave_m": 1.25
+            },
+            {
+              "month": 7,
+              "day_wind_kmh": null,
+              "water_c": 23.3,
+              "mean_daily_max_wave_m": 1.36
+            },
+            {
+              "month": 8,
+              "day_wind_kmh": null,
+              "water_c": 24.1,
+              "mean_daily_max_wave_m": 1.48
+            },
+            {
+              "month": 9,
+              "day_wind_kmh": null,
+              "water_c": 24.3,
+              "mean_daily_max_wave_m": 1.49
+            },
+            {
+              "month": 10,
+              "day_wind_kmh": null,
+              "water_c": 24.3,
+              "mean_daily_max_wave_m": 1.7
+            },
+            {
+              "month": 11,
+              "day_wind_kmh": null,
+              "water_c": 23.3,
+              "mean_daily_max_wave_m": 1.8
+            },
+            {
+              "month": 12,
+              "day_wind_kmh": null,
+              "water_c": 22,
+              "mean_daily_max_wave_m": 2.03
+            }
+          ]
+        },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            28,
+            -16.75
+          ],
+          "area_id": "las-americas",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=28.064&lon=-16.7301",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "0079df13624e"
+    },
+    {
+      "id": "es-el-cotillo-surf",
+      "country": "ES",
+      "area_id": "el-cotillo",
+      "category": "surf",
+      "route": "El Cotillo, Fuerteventura",
+      "time_zone": "Atlantic/Canary",
+      "provider": {
+        "id": "es-el-cotillo-surf",
+        "name": "El Cotillo Surf School",
+        "contact_page": "https://www.elcotillosurfschool.eu/",
+        "channels": [
+          "phone",
+          "whatsapp",
+          "email"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 180
+      },
+      "price": {
+        "amount": 50,
+        "currency": "EUR",
+        "unit": "person",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": true,
+      "equipment_included": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Surf lesson with a ride to the beach",
+          "description": "The three-hour lesson includes theory. EUR 50 per person covers gear, a wetsuit, return transport from El Cotillo, water and a snack.",
+          "ask": "Which beach will we visit and how much time will we spend in the water?",
+          "country": "Spain",
+          "area": "El Cotillo, Fuerteventura",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/spain/#es-el-cotillo-surf"
+        },
+        "ru": {
+          "name": "Урок сёрфинга с выездом на пляж",
+          "description": "Урок 3 часа, включая теорию, с выездом из Эль-Котильо. Включены снаряжение, гидрокостюм, трансфер на пляж и обратно, вода и перекус. Стоимость — 50 EUR с человека.",
+          "ask": "На какой пляж поедем и сколько времени проведём в воде?",
+          "country": "Испания",
+          "area": "Эль-Котильо, Фуэртевентура",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/spain/#es-el-cotillo-surf"
+        },
+        "de": {
+          "name": "Surfstunde mit Fahrt zum Strand",
+          "description": "Die drei Stunden schließen Theorie ein. Die 50 € pro Person decken Ausrüstung, Neoprenanzug, Hin- und Rückfahrt ab El Cotillo, Wasser und einen Snack ab.",
+          "ask": "An welchen Strand fahren wir und wie lange sind wir im Wasser?",
+          "country": "Spanien",
+          "area": "El Cotillo, Fuerteventura",
+          "activity_type": "Surfkurse",
+          "url": "https://adventuresbooking.com/de/spain/#es-el-cotillo-surf"
+        }
+      },
+      "source": {
+        "url": "https://www.elcotillosurfschool.eu/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "equipment_included",
+          "return_transfer",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            28.75,
+            -14.25
+          ],
+          "area_id": "el-cotillo",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=28.6826&lon=-14.0063",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "f42f025880b1"
+    },
+    {
+      "id": "pt-carcavelos-surf",
+      "country": "PT",
+      "area_id": "carcavelos",
+      "category": "surf",
+      "route": "Carcavelos",
+      "time_zone": "Europe/Lisbon",
+      "provider": {
+        "id": "pt-carcavelos-surf",
+        "name": "Carcavelos Surf School",
+        "contact_page": "https://carcavelossurfschool.com/surf-classes/surf-lessons-carcavelos/",
+        "channels": [
+          "phone",
+          "email"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 90
+      },
+      "price": {
+        "amount": 30,
+        "currency": "EUR",
+        "unit": "lesson",
+        "qualifier": "listed"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": {
+        "minimum_years": 12
+      },
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Beginner surf lesson from age 12",
+          "description": "The school lists EUR 30 for a 90-minute beginner lesson at Carcavelos. A board, wetsuit and insurance are included. Students must be at least 12.",
+          "ask": "Can we learn together and what will the full family price and group size be?",
+          "country": "Portugal",
+          "area": "Carcavelos",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/portugal/#pt-carcavelos-surf"
+        },
+        "ru": {
+          "name": "Урок сёрфинга для начинающих от 12 лет",
+          "description": "На занятие принимают с 12 лет. Полтора часа обучения стоят 30 EUR. Включены доска, гидрокостюм и страховка.",
+          "ask": "Можно ли учиться вместе, сколько учеников в группе и сколько заплатит вся семья?",
+          "country": "Португалия",
+          "area": "Каркавелуш",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/portugal/#pt-carcavelos-surf"
+        },
+        "de": {
+          "name": "Anfängerkurs im Surfen ab 12 Jahren",
+          "description": "Die Schule nennt 30 € für 90 Minuten Anfängerunterricht in Carcavelos. Brett, Neoprenanzug und Versicherung sind inklusive. Das Mindestalter ist zwölf Jahre.",
+          "ask": "Können wir gemeinsam lernen, wie groß ist die Gruppe und was kostet es für die Familie?",
+          "country": "Portugal",
+          "area": "Carcavelos",
+          "activity_type": "Surfkurse",
+          "url": "https://adventuresbooking.com/de/portugal/#pt-carcavelos-surf"
+        }
+      },
+      "source": {
+        "url": "https://carcavelossurfschool.com/surf-classes/surf-lessons-carcavelos/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "age_policy",
+          "equipment_included",
+          "level",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            38.5,
+            -9.5
+          ],
+          "area_id": "carcavelos",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=38.691&lon=-9.3221",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "03fcb345def3"
+    },
+    {
+      "id": "ma-tamraght-surf",
+      "country": "MA",
+      "area_id": "tamraght",
+      "category": "surf",
+      "route": "Tamraght",
+      "time_zone": "Africa/Casablanca",
+      "provider": {
+        "id": "ma-tamraght-surf",
+        "name": "Hurley Surf Club Tamraght",
+        "contact_page": "https://hurleysurfclubtamraght.com/en/ecole-de-surf-tamraght/",
+        "channels": [
+          "phone",
+          "email"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 120
+      },
+      "price": {
+        "amount": 350,
+        "currency": "MAD",
+        "unit": "person",
+        "qualifier": "listed"
+      },
+      "level": "intermediate",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "min_group_size": 2,
+      "max_group_size": 5,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Intermediate group surf coaching",
+          "description": "Practise with a coach in a group of two to five. The two-hour intermediate session costs MAD 350 per person. The club runs a separate beginner course.",
+          "ask": "Which break are you using that day, and are a board and wetsuit included?",
+          "country": "Morocco",
+          "area": "Tamraght",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/morocco/#ma-tamraght-surf"
+        },
+        "ru": {
+          "name": "Групповая тренировка по сёрфингу для продолжающих",
+          "description": "Групповая тренировка с инструктором на 2 часа для тех, кто уже начал кататься. От двух до пяти человек. Для новичков есть отдельная программа. Стоимость тренировки — 350 MAD с человека.",
+          "ask": "На каком пляже будем кататься и входят ли в стоимость доска и гидрокостюм?",
+          "country": "Марокко",
+          "area": "Тамрагт",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/morocco/#ma-tamraght-surf"
+        },
+        "de": {
+          "name": "Wellenreiten für Fortgeschrittene in der Gruppe",
+          "description": "Zwei bis fünf Personen trainieren zwei Stunden lang mit einem Coach für 350 MAD pro Person. Für Einsteiger gibt es einen eigenen Kurs.",
+          "ask": "An welchem Spot trainieren wir und sind Brett und Neoprenanzug inklusive?",
+          "country": "Marokko",
+          "area": "Tamraght",
+          "activity_type": "Surfkurse",
+          "url": "https://adventuresbooking.com/de/morocco/#ma-tamraght-surf"
+        }
+      },
+      "source": {
+        "url": "https://hurleysurfclubtamraght.com/en/ecole-de-surf-tamraght/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level",
+          "price",
+          "min_group_size",
+          "max_group_size",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            30.25,
+            -9.75
+          ],
+          "area_id": "tamraght",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=30.5139&lon=-9.6773",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "0ec5425aac58"
+    },
+    {
+      "id": "ma-essaouira-windsurf",
+      "country": "MA",
+      "area_id": "essaouira",
+      "category": "windsurf",
+      "route": "Essaouira",
+      "time_zone": "Africa/Casablanca",
+      "provider": {
+        "id": "ma-essaouira-windsurf",
+        "name": "Explora Watersports",
+        "contact_page": "https://explorawatersports.com/activities-essaouira/windsurf-in-essaouira/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 120
+      },
+      "price": {
+        "amount": 130,
+        "currency": "EUR",
+        "unit": "private_lesson_2h",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "other_rates": [
+        {
+          "amount": 1430,
+          "currency": "MAD",
+          "unit": "private_lesson_2h",
+          "qualifier": "listed"
+        }
+      ],
+      "max_group_size": 1,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Private windsurf lesson in the bay",
+          "description": "Two hours of private windsurf instruction cost EUR 130 or MAD 1,430. You can also share an instructor. Equipment hire has a separate rate list.",
+          "ask": "Which gear is included and can we move the lesson if the wind drops?",
+          "country": "Morocco",
+          "area": "Essaouira",
+          "activity_type": "Windsurfing",
+          "url": "https://adventuresbooking.com/morocco/#ma-essaouira-windsurf"
+        },
+        "ru": {
+          "name": "Индивидуальный урок виндсёрфинга в заливе",
+          "description": "Виндсёрфинг в заливе. Индивидуальные занятия и занятия с разделением времени инструктора. Прокат указан отдельно. Два часа с инструктором один на один стоят 130 EUR или 1 430 MAD.",
+          "ask": "Какое снаряжение входит в цену и можно ли перенести урок при слабом ветре?",
+          "country": "Марокко",
+          "area": "Эс-Сувейра",
+          "activity_type": "Виндсёрфинг",
+          "url": "https://adventuresbooking.com/ru/morocco/#ma-essaouira-windsurf"
+        },
+        "de": {
+          "name": "Windsurf-Einzelunterricht in der Bucht",
+          "description": "Zwei Stunden Einzelunterricht kosten 130 € oder 1.430 MAD. Du kannst dir auch einen Lehrer teilen. Für die Miete gibt es eine eigene Preisliste.",
+          "ask": "Welche Ausrüstung ist inklusive und können wir bei Flaute verschieben?",
+          "country": "Marokko",
+          "area": "Essaouira",
+          "activity_type": "Windsurfen",
+          "url": "https://adventuresbooking.com/de/morocco/#ma-essaouira-windsurf"
+        }
+      },
+      "source": {
+        "url": "https://explorawatersports.com/activities-essaouira/windsurf-in-essaouira/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "other_rates",
+          "max_group_size",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            31.5,
+            -10
+          ],
+          "area_id": "essaouira",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=31.5125&lon=-9.77",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "gusts",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "67d8ee5770fd"
+    },
+    {
+      "id": "cr-santa-teresa-surf",
+      "country": "CR",
+      "area_id": "santa-teresa",
+      "category": "surf",
+      "route": "Santa Teresa",
+      "time_zone": "America/Costa_Rica",
+      "provider": {
+        "id": "cr-santa-teresa-surf",
+        "name": "Santa Teresa Surf Lessons",
+        "contact_page": "https://www.santateresasurflessons.com/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 90,
+        "approximate": true
+      },
+      "price": null,
+      "level": "beginner_friendly",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "max_group_size": 1,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Private surf lesson with pickup",
+          "description": "Allow about 90 minutes for a private lesson. The school supplies a board, rash vest and pickup. It lists $80 without specifying the currency.",
+          "ask": "Which currency is the rate in, where can you pick me up and which beach will we use?",
+          "country": "Costa Rica",
+          "area": "Santa Teresa",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/costa-rica/#cr-santa-teresa-surf"
+        },
+        "ru": {
+          "name": "Индивидуальный урок сёрфинга с трансфером",
+          "description": "Индивидуальный урок около 90 минут. Указаны трансфер и снаряжение, включая доску и лайкру. Школа работает с разным уровнем подготовки. Школа указывает 80 $ без уточнения валюты.",
+          "ask": "В какой валюте указана цена, откуда забираете и на какой пляж поедем?",
+          "country": "Коста-Рика",
+          "area": "Санта-Тереса",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/costa-rica/#cr-santa-teresa-surf"
+        }
+      },
+      "source": {
+        "url": "https://www.santateresasurflessons.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "duration",
+          "equipment_included",
+          "level",
+          "max_group_size"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            9.5,
+            -85.25
+          ],
+          "area_id": "santa-teresa",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=9.6438&lon=-85.1715",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "bed95ad52221"
+    },
+    {
+      "id": "id-sanur-surf",
+      "country": "ID",
+      "area_id": "sanur",
+      "category": "surf",
+      "route": "Sanur, Bali",
+      "time_zone": "Asia/Makassar",
+      "provider": {
+        "id": "id-sanur-surf",
+        "name": "Sanur Surf School",
+        "contact_page": "https://www.sanursurf.com/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "sessions": 3,
+        "minutes_per_session": 120
+      },
+      "price": {
+        "amount": 2100000,
+        "currency": "IDR",
+        "unit": "course",
+        "qualifier": "listed"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "max_group_size": 1,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Starter package of three private surf lessons",
+          "description": "IDR 2,100,000 covers three private two-hour lessons with board and protective gear. The prepaid package is valid for one month and cannot be transferred.",
+          "ask": "Where is the first lesson and does the price cover a boat if we go out to the reef?",
+          "country": "Indonesia",
+          "area": "Sanur, Bali",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/indonesia/#id-sanur-surf"
+        },
+        "ru": {
+          "name": "Курс Starter из трёх индивидуальных уроков сёрфинга",
+          "description": "Пакет Starter включает три индивидуальных урока по 2 часа, доску и защитное снаряжение. Предоплата, срок действия один месяц, передача другому человеку исключена. Цена за весь пакет — 2 100 000 IDR.",
+          "ask": "Где проходит первый урок и включена ли лодка, если понадобится выход на риф?",
+          "country": "Индонезия",
+          "area": "Санур, Бали",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/indonesia/#id-sanur-surf"
+        }
+      },
+      "source": {
+        "url": "https://www.sanursurf.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration",
+          "equipment_included",
+          "max_group_size",
+          "level"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "regional",
+        "url": "https://tourismclimate.com/klimat/mesta/bali-denpasar-indoneziya/",
+        "area": "Bali (Denpasar)",
+        "checked": "2026-12-27",
+        "period": "monthly",
+        "forecast": false
+      },
+      "conditions": {
+        "seasonal": {
+          "checked": "2026-12-27",
+          "years": [
+            2023,
+            2025
+          ],
+          "source": "https://tourismclimate.com/",
+          "weather_reference": [
+            -8.65,
+            115.217
+          ],
+          "day_hours_local": [
+            8,
+            18
+          ],
+          "wind_height_m": 10,
+          "marine_coverage": "monthly_means_daily_coverage_unknown",
+          "months": [
+            {
+              "month": 1,
+              "day_wind_kmh": 9.3,
+              "water_c": 29.3,
+              "mean_daily_max_wave_m": 1.38
+            },
+            {
+              "month": 2,
+              "day_wind_kmh": 8.3,
+              "water_c": 29.6,
+              "mean_daily_max_wave_m": 1.47
+            },
+            {
+              "month": 3,
+              "day_wind_kmh": 7.2,
+              "water_c": 29.7,
+              "mean_daily_max_wave_m": 1.4
+            },
+            {
+              "month": 4,
+              "day_wind_kmh": 8.3,
+              "water_c": 29.7,
+              "mean_daily_max_wave_m": 1.37
+            },
+            {
+              "month": 5,
+              "day_wind_kmh": 10.4,
+              "water_c": 29.2,
+              "mean_daily_max_wave_m": 1.42
+            },
+            {
+              "month": 6,
+              "day_wind_kmh": 12.1,
+              "water_c": 28.7,
+              "mean_daily_max_wave_m": 1.62
+            },
+            {
+              "month": 7,
+              "day_wind_kmh": 13.8,
+              "water_c": 27.8,
+              "mean_daily_max_wave_m": 1.68
+            },
+            {
+              "month": 8,
+              "day_wind_kmh": 13.2,
+              "water_c": 27.3,
+              "mean_daily_max_wave_m": 1.66
+            },
+            {
+              "month": 9,
+              "day_wind_kmh": 12.2,
+              "water_c": 27.6,
+              "mean_daily_max_wave_m": 1.53
+            },
+            {
+              "month": 10,
+              "day_wind_kmh": 10.3,
+              "water_c": 28.8,
+              "mean_daily_max_wave_m": 1.47
+            },
+            {
+              "month": 11,
+              "day_wind_kmh": 8,
+              "water_c": 29.7,
+              "mean_daily_max_wave_m": 1.22
+            },
+            {
+              "month": 12,
+              "day_wind_kmh": 9,
+              "water_c": 30.1,
+              "mean_daily_max_wave_m": 1.39
+            }
+          ]
+        },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -8.75,
+            115.25
+          ],
+          "area_id": "sanur",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-8.675&lon=115.2611",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "44df1d755b7c"
+    },
+    {
+      "id": "eg-ras-sudr-kite",
+      "country": "EG",
+      "area_id": "ras-sudr",
+      "category": "kite",
+      "route": "Ras Sudr",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-ras-sudr-kite",
+        "name": "Soul Kitesurfing Center",
+        "contact_page": "https://www.soulkitesurfing.com/",
+        "channels": [
+          "phone",
+          "whatsapp",
+          "email"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 120
+      },
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "First two hours with a kite",
+          "description": "Try kite control by a shallow lagoon. This two-hour introduction requires no prior experience. The six to eight-hour basic course is a separate option.",
+          "ask": "Can day visitors join, where do we start and what does the session cost?",
+          "country": "Egypt",
+          "area": "Ras Sudr",
+          "activity_type": "Kitesurfing",
+          "url": "https://adventuresbooking.com/egypt/#eg-ras-sudr-kite"
+        },
+        "ru": {
+          "name": "Первое знакомство с кайтом",
+          "description": "Двухчасовое знакомство с кайтом для людей без опыта. Занятия у мелководной лагуны. Базовый курс на 6–8 часов предлагается отдельно.",
+          "ask": "Можно ли приехать без проживания, где встречаемся и сколько стоит занятие?",
+          "country": "Египет",
+          "area": "Рас-Судр",
+          "activity_type": "Кайтсёрфинг",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-ras-sudr-kite"
+        },
+        "de": {
+          "name": "Zwei Stunden zum Kitesurf-Einstieg",
+          "description": "Beim zweistündigen Einstieg an der flachen Lagune brauchst du keine Vorkenntnisse. Den sechs- bis achtstündigen Grundkurs gibt es separat.",
+          "ask": "Kann ich als Tagesgast mitmachen, wo treffen wir uns und was kostet der Kurs?",
+          "country": "Ägypten",
+          "area": "Ras Sudr",
+          "activity_type": "Kitesurfen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-ras-sudr-kite"
+        }
+      },
+      "source": {
+        "url": "https://www.soulkitesurfing.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            29.5,
+            32.5
+          ],
+          "area_id": "ras-sudr",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=29.5902&lon=32.7153",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "gusts",
+          "launch_area"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "e5783dfe458a"
+    },
+    {
+      "id": "eg-el-quseir-dive",
+      "country": "EG",
+      "area_id": "el-quseir",
+      "category": "dive",
+      "route": "El Quseir",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-el-quseir-dive",
+        "name": "Egypt Sea Explorer",
+        "contact_page": "https://www.egyptseaexplorer.com/egypt-sea-explorer/dive-center",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "First dive with an instructor",
+          "description": "The dive centre at Swissôtel Resort El Quseir offers an introduction for first-time divers. Certified divers can arrange separate trips.",
+          "ask": "Can guests of other hotels join, what is the minimum age and where is the dive?",
+          "country": "Egypt",
+          "area": "El Quseir",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/egypt/#eg-el-quseir-dive"
+        },
+        "ru": {
+          "name": "Пробное погружение с инструктором",
+          "description": "База при Swissôtel Resort El Quseir. Пробное погружение с инструктором для новичков. Выходы для сертифицированных дайверов рассматриваются отдельно.",
+          "ask": "Принимаете ли гостей других отелей, с какого возраста и где проходит погружение?",
+          "country": "Египет",
+          "area": "Эль-Кусейр",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-el-quseir-dive"
+        },
+        "de": {
+          "name": "Schnuppertauchen mit Tauchlehrer",
+          "description": "Die Tauchbasis im Swissôtel Resort El Quseir bietet Schnuppertauchen für Einsteiger an. Für zertifizierte Taucher gibt es eigene Ausfahrten.",
+          "ask": "Können Gäste anderer Hotels mitmachen, ab welchem Alter und wo tauchen wir?",
+          "country": "Ägypten",
+          "area": "El Quseir",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-el-quseir-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.egyptseaexplorer.com/egypt-sea-explorer/dive-center",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            26.25,
+            34.25
+          ],
+          "area_id": "el-quseir",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=26.1061&lon=34.2771",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "9670b24520b6"
+    },
+    {
+      "id": "th-bang-tao-sup",
+      "country": "TH",
+      "area_id": "bang-tao",
+      "category": "sup",
+      "route": "Bang Tao, Phuket",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-bang-tao-sup",
+        "name": "Talay Surf",
+        "contact_page": "https://www.talaysurf.com/tour/sunset-sup-tour-phuket/",
+        "channels": [
+          "phone",
+          "email"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 90
+      },
+      "price": null,
+      "level": null,
+      "languages": [
+        "en",
+        "th"
+      ],
+      "language_scope": "tour",
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "starts_local": [
+        "17:00"
+      ],
+      "guided": true,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Sunset paddleboarding with a guide",
+          "description": "Paddle from 17:00 to 18:30 after a briefing in English or Thai. Board and paddle are included. The listed starting price is THB 1,200. A daytime forecast does not cover the whole trip.",
+          "ask": "Does the trip start at Bang Tao, is the rate per person and how do you check evening conditions?",
+          "country": "Thailand",
+          "area": "Bang Tao, Phuket",
+          "activity_type": "Paddleboarding",
+          "url": "https://adventuresbooking.com/thailand/#th-bang-tao-sup"
+        },
+        "ru": {
+          "name": "Вечерняя SUP-прогулка с гидом",
+          "description": "Вечерний маршрут на SUP с 17:00 до 18:30. Включены доска, весло и вводная часть. Гид говорит по-английски или по-тайски. Стоимость от 1 200 THB. Дневной прогноз охватывает только часть прогулки.",
+          "ask": "Стартуем на Банг-Тао, цена указана за человека и как вы проверяете вечерние условия?",
+          "country": "Таиланд",
+          "area": "Банг-Тао, Пхукет",
+          "activity_type": "SUP-прогулки",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-bang-tao-sup"
+        },
+        "ar": {
+          "name": "جولة تجديف وقوفا مع مرشد عند الغروب",
+          "description": "تبدأ الجولة الساعة 17:00 وتنتهي 18:30 مع شرح بالإنجليزية أو التايلاندية. يشمل النشاط اللوح والمجداف ويبدأ السعر من 1200 بات. توقعات النهار لا تغطي الجولة كاملة.",
+          "ask": "هل تنطلق الجولة من بانغ تاو وهل السعر للفرد وكيف تتحققون من ظروف المساء؟",
+          "country": "تايلاند",
+          "area": "بانغ تاو، بوكيت",
+          "activity_type": "التجديف وقوفًا",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-bang-tao-sup"
+        }
+      },
+      "source": {
+        "url": "https://www.talaysurf.com/tour/sunset-sup-tour-phuket/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "languages",
+          "language_scope",
+          "starts_local",
+          "equipment_included",
+          "guided",
+          "duration"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "regional",
+        "url": "https://tourismclimate.com/klimat/mesta/pkhuket-tailand/",
+        "area": "Phuket",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "conditions": {
+        "seasonal": {
+          "checked": "2026-12-26",
+          "years": [
+            2023,
+            2025
+          ],
+          "source": "https://tourismclimate.com/",
+          "weather_reference": [
+            7.8964,
+            98.2954
+          ],
+          "day_hours_local": [
+            8,
+            18
+          ],
+          "wind_height_m": 10,
+          "marine_coverage": "monthly_means_daily_coverage_unknown",
+          "months": [
+            {
+              "month": 1,
+              "day_wind_kmh": 15.8,
+              "water_c": 28.9,
+              "mean_daily_max_wave_m": 0.37
+            },
+            {
+              "month": 2,
+              "day_wind_kmh": 15.7,
+              "water_c": 29.2,
+              "mean_daily_max_wave_m": 0.36
+            },
+            {
+              "month": 3,
+              "day_wind_kmh": 14.6,
+              "water_c": 29.9,
+              "mean_daily_max_wave_m": 0.33
+            },
+            {
+              "month": 4,
+              "day_wind_kmh": 13.2,
+              "water_c": 30.5,
+              "mean_daily_max_wave_m": 0.36
+            },
+            {
+              "month": 5,
+              "day_wind_kmh": 14.7,
+              "water_c": 31,
+              "mean_daily_max_wave_m": 0.65
+            },
+            {
+              "month": 6,
+              "day_wind_kmh": 18.1,
+              "water_c": 30.2,
+              "mean_daily_max_wave_m": 0.89
+            },
+            {
+              "month": 7,
+              "day_wind_kmh": 19.5,
+              "water_c": 29.9,
+              "mean_daily_max_wave_m": 0.96
+            },
+            {
+              "month": 8,
+              "day_wind_kmh": 17.9,
+              "water_c": 30,
+              "mean_daily_max_wave_m": 0.82
+            },
+            {
+              "month": 9,
+              "day_wind_kmh": 20,
+              "water_c": 29.2,
+              "mean_daily_max_wave_m": 0.96
+            },
+            {
+              "month": 10,
+              "day_wind_kmh": 13.4,
+              "water_c": 29.5,
+              "mean_daily_max_wave_m": 0.57
+            },
+            {
+              "month": 11,
+              "day_wind_kmh": 15.5,
+              "water_c": 29.6,
+              "mean_daily_max_wave_m": 0.42
+            },
+            {
+              "month": 12,
+              "day_wind_kmh": 14.8,
+              "water_c": 29.1,
+              "mean_daily_max_wave_m": 0.36
+            }
+          ]
+        },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            8,
+            98
+          ],
+          "area_id": "bang-tao",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=8.0062&lon=98.299",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "4d3996134767"
+    },
+    {
+      "id": "th-nai-yang-kite",
+      "country": "TH",
+      "area_id": "nai-yang",
+      "category": "kite",
+      "route": "Nai Yang, Phuket",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-nai-yang-kite",
+        "name": "Kiteboarding Asia",
+        "contact_page": "https://kiteboardingasia.com/phuket/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Seasonal kitesurfing at Nai Yang Beach",
+          "description": "The school lists Nai Yang on Phuket’s west coast from April to September. Its winter classes take place on a different coast.",
+          "ask": "Is the Nai Yang base open on our dates and what are the lesson times and fees there?",
+          "country": "Thailand",
+          "area": "Nai Yang, Phuket",
+          "activity_type": "Kitesurfing",
+          "url": "https://adventuresbooking.com/thailand/#th-nai-yang-kite"
+        },
+        "ru": {
+          "name": "Сезонная школа кайта на Най-Янге",
+          "description": "Сезонная база на пляже Най-Янг. Школа указывает кайтсёрфинг здесь отдельно от зимнего предложения на восточном побережье Пхукета. На Най-Янге работают с апреля по сентябрь.",
+          "ask": "Открыта ли база Най-Янг в наши даты, в какие часы и по какой цене проходят уроки?",
+          "country": "Таиланд",
+          "area": "Най-Янг, Пхукет",
+          "activity_type": "Кайтсёрфинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-nai-yang-kite"
+        },
+        "ar": {
+          "name": "دروس موسمية لركوب الأمواج بالطائرة الورقية في ناي يانغ",
+          "description": "تعمل المدرسة في ناي يانغ على الساحل الغربي لبوكيت من أبريل إلى سبتمبر. تقام دروس الشتاء على ساحل آخر.",
+          "ask": "هل فرع ناي يانغ مفتوح في تواريخ رحلتنا وما المواعيد والأسعار هناك؟",
+          "country": "تايلاند",
+          "area": "ناي يانغ، بوكيت",
+          "activity_type": "التزلج الشراعي",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-nai-yang-kite"
+        }
+      },
+      "source": {
+        "url": "https://kiteboardingasia.com/phuket/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "season"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "regional",
+        "url": "https://tourismclimate.com/klimat/mesta/pkhuket-tailand/",
+        "area": "Phuket",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "conditions": {
+        "seasonal": {
+          "checked": "2026-12-26",
+          "years": [
+            2023,
+            2025
+          ],
+          "source": "https://tourismclimate.com/",
+          "weather_reference": [
+            7.8964,
+            98.2954
+          ],
+          "day_hours_local": [
+            8,
+            18
+          ],
+          "wind_height_m": 10,
+          "marine_coverage": "monthly_means_daily_coverage_unknown",
+          "months": [
+            {
+              "month": 1,
+              "day_wind_kmh": 15.8,
+              "water_c": 28.9,
+              "mean_daily_max_wave_m": 0.37
+            },
+            {
+              "month": 2,
+              "day_wind_kmh": 15.7,
+              "water_c": 29.2,
+              "mean_daily_max_wave_m": 0.36
+            },
+            {
+              "month": 3,
+              "day_wind_kmh": 14.6,
+              "water_c": 29.9,
+              "mean_daily_max_wave_m": 0.33
+            },
+            {
+              "month": 4,
+              "day_wind_kmh": 13.2,
+              "water_c": 30.5,
+              "mean_daily_max_wave_m": 0.36
+            },
+            {
+              "month": 5,
+              "day_wind_kmh": 14.7,
+              "water_c": 31,
+              "mean_daily_max_wave_m": 0.65
+            },
+            {
+              "month": 6,
+              "day_wind_kmh": 18.1,
+              "water_c": 30.2,
+              "mean_daily_max_wave_m": 0.89
+            },
+            {
+              "month": 7,
+              "day_wind_kmh": 19.5,
+              "water_c": 29.9,
+              "mean_daily_max_wave_m": 0.96
+            },
+            {
+              "month": 8,
+              "day_wind_kmh": 17.9,
+              "water_c": 30,
+              "mean_daily_max_wave_m": 0.82
+            },
+            {
+              "month": 9,
+              "day_wind_kmh": 20,
+              "water_c": 29.2,
+              "mean_daily_max_wave_m": 0.96
+            },
+            {
+              "month": 10,
+              "day_wind_kmh": 13.4,
+              "water_c": 29.5,
+              "mean_daily_max_wave_m": 0.57
+            },
+            {
+              "month": 11,
+              "day_wind_kmh": 15.5,
+              "water_c": 29.6,
+              "mean_daily_max_wave_m": 0.42
+            },
+            {
+              "month": 12,
+              "day_wind_kmh": 14.8,
+              "water_c": 29.1,
+              "mean_daily_max_wave_m": 0.36
+            }
+          ]
+        },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            8,
+            98
+          ],
+          "area_id": "nai-yang",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=8.0921&lon=98.3005",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "gusts",
+          "launch_area"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "f83644d243ae"
+    },
+    {
+      "id": "th-ko-jum-kayak",
+      "country": "TH",
+      "area_id": "ko-jum",
+      "category": "kayak",
+      "route": "Ko Jum",
+      "time_zone": "Asia/Bangkok",
+      "provider": {
+        "id": "th-ko-jum-kayak",
+        "name": "Koh Jum Beach Villas",
+        "contact_page": "https://www.kohjumbeachvillas.com/experiences/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "access": "hotel_guests",
+      "guided": false,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Self-guided sea kayaking from the beach",
+          "description": "Resort guests can launch a sea kayak from the beach and paddle along the coast. The first three hours are listed as complimentary for guests.",
+          "ask": "Are day visitors allowed and what are the life jacket and tide rules?",
+          "country": "Thailand",
+          "area": "Ko Jum",
+          "activity_type": "Kayaking",
+          "url": "https://adventuresbooking.com/thailand/#th-ko-jum-kayak"
+        },
+        "ru": {
+          "name": "Самостоятельная прогулка на морском каяке",
+          "description": "Самостоятельная прогулка на морском каяке вдоль берега. Для проживающих в отеле первые три часа бесплатны.",
+          "ask": "Пускают ли гостей других отелей, выдают ли жилеты и когда надо вернуться с учётом прилива?",
+          "country": "Таиланд",
+          "area": "Ко-Джум",
+          "activity_type": "Каякинг",
+          "url": "https://adventuresbooking.com/ru/thailand/#th-ko-jum-kayak"
+        },
+        "ar": {
+          "name": "جولة فردية بالكاياك البحري من الشاطئ",
+          "description": "يمكن لنزلاء المنتجع استكشاف الساحل بالكاياك البحري انطلاقا من الشاطئ. الساعات الثلاث الأولى مجانية للنزلاء بحسب الفندق.",
+          "ask": "هل يسمح لغير النزلاء بالمشاركة وهل تتوفر سترات النجاة وما أوقات المد المناسبة؟",
+          "country": "تايلاند",
+          "area": "كو جوم",
+          "activity_type": "الكاياك",
+          "url": "https://adventuresbooking.com/ar/thailand/#th-ko-jum-kayak"
+        }
+      },
+      "source": {
+        "url": "https://www.kohjumbeachvillas.com/experiences/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "guided",
+          "access"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            7.75,
+            98.75
+          ],
+          "area_id": "ko-jum",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=7.8361&lon=98.9618",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "8988d30a6de2"
+    },
+    {
+      "id": "eg-hurghada-windsurf",
+      "country": "EG",
+      "area_id": "hurghada",
+      "category": "windsurf",
+      "route": "Hurghada",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-hurghada-windsurf",
+        "name": "High Surf & Kite",
+        "contact_page": "https://highsurf-kite.com/windsurfing-hurghada/",
+        "channels": [
+          "phone",
+          "whatsapp",
+          "email"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 180
+      },
+      "price": {
+        "amount": 75,
+        "currency": "EUR",
+        "unit": "person",
+        "qualifier": "listed"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Three-hour beginner windsurf lesson",
+          "description": "At Long Beach Resort, up to two students share an instructor. EUR 75 per person covers three hours of instruction, windsurf gear, wetsuit and shoes.",
+          "ask": "Can I use the beach without staying at the resort and reschedule if the wind drops?",
+          "country": "Egypt",
+          "area": "Hurghada",
+          "activity_type": "Windsurfing",
+          "url": "https://adventuresbooking.com/egypt/#eg-hurghada-windsurf"
+        },
+        "ru": {
+          "name": "Три часа виндсёрфинга для начинающих",
+          "description": "Long Beach Resort. Три часа начального виндсёрфинга. До двух учеников на инструктора. Включены комплект, гидрокостюм и обувь.",
+          "ask": "Могу ли я пройти на пляж без проживания и перенести урок при штиле?",
+          "country": "Египет",
+          "area": "Хургада",
+          "activity_type": "Виндсёрфинг",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-hurghada-windsurf"
+        },
+        "de": {
+          "name": "Drei Stunden Windsurfen für Anfänger",
+          "description": "Im Long Beach Resort teilen sich bis zu zwei Schüler einen Lehrer. Die 75 € pro Person umfassen drei Stunden Unterricht, Surfmaterial, Neoprenanzug und Schuhe.",
+          "ask": "Darf ich als Tagesgast an den Strand und kann ich bei Flaute verschieben?",
+          "country": "Ägypten",
+          "area": "Hurghada",
+          "activity_type": "Windsurfen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-hurghada-windsurf"
+        }
+      },
+      "source": {
+        "url": "https://highsurf-kite.com/windsurfing-hurghada/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "equipment_included",
+          "level",
+          "duration"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/khurgada-egipet/",
+        "area": "Hurghada",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "conditions": {
+        "seasonal": {
+          "checked": "2026-12-26",
+          "years": [
+            2023,
+            2025
+          ],
+          "source": "https://tourismclimate.com/",
+          "weather_reference": [
+            27.258,
+            33.812
+          ],
+          "day_hours_local": [
+            8,
+            18
+          ],
+          "wind_height_m": 10,
+          "marine_coverage": "monthly_means_daily_coverage_unknown",
+          "months": [
+            {
+              "month": 1,
+              "day_wind_kmh": 16.9,
+              "water_c": 22.5,
+              "mean_daily_max_wave_m": 0.73,
+              "clarity_grade": 2
+            },
+            {
+              "month": 2,
+              "day_wind_kmh": 20.8,
+              "water_c": 21.2,
+              "mean_daily_max_wave_m": 0.87,
+              "clarity_grade": 2
+            },
+            {
+              "month": 3,
+              "day_wind_kmh": 17.3,
+              "water_c": 22.1,
+              "mean_daily_max_wave_m": 0.7,
+              "clarity_grade": 2
+            },
+            {
+              "month": 4,
+              "day_wind_kmh": 18.8,
+              "water_c": 23.1,
+              "mean_daily_max_wave_m": 0.74,
+              "clarity_grade": 2
+            },
+            {
+              "month": 5,
+              "day_wind_kmh": 19.2,
+              "water_c": 24.6,
+              "mean_daily_max_wave_m": 0.77,
+              "clarity_grade": 2
+            },
+            {
+              "month": 6,
+              "day_wind_kmh": 21.1,
+              "water_c": 26.6,
+              "mean_daily_max_wave_m": 0.78,
+              "clarity_grade": 2
+            },
+            {
+              "month": 7,
+              "day_wind_kmh": 17.5,
+              "water_c": 28.9,
+              "mean_daily_max_wave_m": 0.58,
+              "clarity_grade": 2
+            },
+            {
+              "month": 8,
+              "day_wind_kmh": 22.2,
+              "water_c": 29.5,
+              "mean_daily_max_wave_m": 0.8,
+              "clarity_grade": 2
+            },
+            {
+              "month": 9,
+              "day_wind_kmh": 22,
+              "water_c": 28.2,
+              "mean_daily_max_wave_m": 0.77,
+              "clarity_grade": 2
+            },
+            {
+              "month": 10,
+              "day_wind_kmh": 19.4,
+              "water_c": 26.7,
+              "mean_daily_max_wave_m": 0.74,
+              "clarity_grade": 2
+            },
+            {
+              "month": 11,
+              "day_wind_kmh": 16.8,
+              "water_c": 25.9,
+              "mean_daily_max_wave_m": 0.68,
+              "clarity_grade": 2
+            },
+            {
+              "month": 12,
+              "day_wind_kmh": 15.9,
+              "water_c": 24,
+              "mean_daily_max_wave_m": 0.69,
+              "clarity_grade": 2
+            }
+          ],
+          "clarity_reference": "Family Beach 2",
+          "clarity_years": [
+            2016,
+            2025
+          ],
+          "clarity_scale": [
+            "very_turbid",
+            "turbid",
+            "moderately_clear",
+            "very_clear"
+          ]
+        },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            27.25,
+            34
+          ],
+          "area_id": "hurghada",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=27.2573&lon=33.8129",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "gusts",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "0b922e9ac076"
+    },
+    {
+      "id": "eg-el-gouna-wingfoil",
+      "country": "EG",
+      "area_id": "el-gouna",
+      "category": "wingfoil",
+      "route": "El Gouna",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-el-gouna-wingfoil",
+        "name": "Osmosis Kiteboarding",
+        "contact_page": "https://www.osmosis-kiteboarding.com/foil-center/overview",
+        "channels": [
+          "phone",
+          "email"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "language_scope": "tour",
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "boat_support": true,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Wingfoil coaching at Club Paradisio",
+          "description": "Take a private or small-group wingfoil class in English, French or German. The centre lists boat support.",
+          "ask": "How long is the lesson, what does it cost and how do beginners get to deeper water?",
+          "country": "Egypt",
+          "area": "El Gouna",
+          "activity_type": "Wingfoiling",
+          "url": "https://adventuresbooking.com/egypt/#eg-el-gouna-wingfoil"
+        },
+        "ru": {
+          "name": "Вингфойл в Club Paradisio",
+          "description": "Club Paradisio. Индивидуальные занятия по вингфойлу и занятия в малой группе. Языки обучения — английский, французский и немецкий. Указана лодка поддержки.",
+          "ask": "Сколько стоит и длится урок, как новички выходят на глубокую воду?",
+          "country": "Египет",
+          "area": "Эль-Гуна",
+          "activity_type": "Вингфойл",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-el-gouna-wingfoil"
+        },
+        "de": {
+          "name": "Wingfoil-Training im Club Paradisio",
+          "description": "Der Anbieter nennt Bootsbegleitung und Wingfoil-Unterricht einzeln oder in kleinen Gruppen auf Englisch, Französisch oder Deutsch.",
+          "ask": "Wie lange dauert der Kurs, was kostet er und wie kommen Anfänger ins tiefe Wasser?",
+          "country": "Ägypten",
+          "area": "El Gouna",
+          "activity_type": "Wingfoilen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-el-gouna-wingfoil"
+        }
+      },
+      "source": {
+        "url": "https://www.osmosis-kiteboarding.com/foil-center/overview",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "languages",
+          "language_scope",
+          "boat_support"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/el-guna-egipet/",
+        "area": "El Gouna",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "conditions": {
+        "seasonal": {
+          "checked": "2026-12-26",
+          "years": [
+            2023,
+            2025
+          ],
+          "source": "https://tourismclimate.com/",
+          "weather_reference": [
+            27.394,
+            33.678
+          ],
+          "day_hours_local": [
+            8,
+            18
+          ],
+          "wind_height_m": 10,
+          "marine_coverage": "monthly_means_daily_coverage_unknown",
+          "months": [
+            {
+              "month": 1,
+              "day_wind_kmh": null,
+              "water_c": 19.7,
+              "mean_daily_max_wave_m": 0.54,
+              "clarity_grade": 2
+            },
+            {
+              "month": 2,
+              "day_wind_kmh": null,
+              "water_c": 18.7,
+              "mean_daily_max_wave_m": 0.64,
+              "clarity_grade": 2
+            },
+            {
+              "month": 3,
+              "day_wind_kmh": null,
+              "water_c": 20.6,
+              "mean_daily_max_wave_m": 0.53,
+              "clarity_grade": 2
+            },
+            {
+              "month": 4,
+              "day_wind_kmh": null,
+              "water_c": 22.4,
+              "mean_daily_max_wave_m": 0.59,
+              "clarity_grade": 2
+            },
+            {
+              "month": 5,
+              "day_wind_kmh": null,
+              "water_c": 24,
+              "mean_daily_max_wave_m": 0.62,
+              "clarity_grade": 2
+            },
+            {
+              "month": 6,
+              "day_wind_kmh": null,
+              "water_c": 26.1,
+              "mean_daily_max_wave_m": 0.62,
+              "clarity_grade": 1
+            },
+            {
+              "month": 7,
+              "day_wind_kmh": null,
+              "water_c": 28.5,
+              "mean_daily_max_wave_m": 0.5,
+              "clarity_grade": 1
+            },
+            {
+              "month": 8,
+              "day_wind_kmh": null,
+              "water_c": 28.6,
+              "mean_daily_max_wave_m": 0.64,
+              "clarity_grade": 1
+            },
+            {
+              "month": 9,
+              "day_wind_kmh": null,
+              "water_c": 27.2,
+              "mean_daily_max_wave_m": 0.63,
+              "clarity_grade": 1
+            },
+            {
+              "month": 10,
+              "day_wind_kmh": null,
+              "water_c": 25.2,
+              "mean_daily_max_wave_m": 0.58,
+              "clarity_grade": 2
+            },
+            {
+              "month": 11,
+              "day_wind_kmh": null,
+              "water_c": 23.9,
+              "mean_daily_max_wave_m": 0.51,
+              "clarity_grade": 2
+            },
+            {
+              "month": 12,
+              "day_wind_kmh": null,
+              "water_c": 21.1,
+              "mean_daily_max_wave_m": 0.5,
+              "clarity_grade": 2
+            }
+          ],
+          "clarity_reference": "Zeytouna",
+          "clarity_years": [
+            2016,
+            2025
+          ],
+          "clarity_scale": [
+            "very_turbid",
+            "turbid",
+            "moderately_clear",
+            "very_clear"
+          ]
+        },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            27.5,
+            33.75
+          ],
+          "area_id": "el-gouna",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=27.3941&lon=33.6782",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "water_depth"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "5fd385c10776"
+    },
+    {
+      "id": "eg-dahab-wingfoil",
+      "country": "EG",
+      "area_id": "dahab",
+      "category": "wingfoil",
+      "route": "Dahab",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-dahab-wingfoil",
+        "name": "Vetratoria",
+        "contact_page": "https://wingfoildahab.com/",
+        "channels": [
+          "phone",
+          "whatsapp"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 60
+      },
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "max_group_size": 2,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Private or paired wingfoil lesson",
+          "description": "The school lists $70 for a private hour or $55 each for two. Gear, helmet, vest and insurance are included. Check the currency and insurance exclusions.",
+          "ask": "Which currency do you charge in, what does insurance exclude and can first-timers join?",
+          "country": "Egypt",
+          "area": "Dahab",
+          "activity_type": "Wingfoiling",
+          "url": "https://adventuresbooking.com/egypt/#eg-dahab-wingfoil"
+        },
+        "ru": {
+          "name": "Вингфойл одному или вдвоём",
+          "description": "Школа вингфойла. Индивидуальный час или занятие на двоих. Включены снаряжение, страховка, шлем и жилет. Час стоит 70 $ индивидуально или 55 $ с каждого в паре. Валюту уточните у школы.",
+          "ask": "В какой валюте оплата, что исключено из страховки и можно ли прийти без опыта?",
+          "country": "Египет",
+          "area": "Дахаб",
+          "activity_type": "Вингфойл",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-dahab-wingfoil"
+        },
+        "de": {
+          "name": "Wingfoil-Unterricht allein oder zu zweit",
+          "description": "Eine Stunde kostet laut Schule 70 $ allein oder 55 $ pro Person zu zweit. Material, Helm, Weste und Versicherung sind inklusive. Frage nach Währung und Versicherungsausschlüssen.",
+          "ask": "In welcher Währung zahle ich, was schließt die Versicherung aus und können Anfänger teilnehmen?",
+          "country": "Ägypten",
+          "area": "Dahab",
+          "activity_type": "Wingfoilen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-dahab-wingfoil"
+        }
+      },
+      "source": {
+        "url": "https://wingfoildahab.com/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "max_group_size",
+          "equipment_included",
+          "duration"
+        ]
+      },
+      "climate": {
+        "source": "TourismClimate",
+        "scope": "city",
+        "url": "https://tourismclimate.com/klimat/mesta/dakhab-egipet/",
+        "area": "Dahab",
+        "checked": "2026-12-25",
+        "period": "monthly",
+        "forecast": false
+      },
+      "conditions": {
+        "seasonal": {
+          "checked": "2026-12-26",
+          "years": [
+            2023,
+            2025
+          ],
+          "source": "https://tourismclimate.com/",
+          "weather_reference": [
+            28.51,
+            34.517
+          ],
+          "day_hours_local": [
+            8,
+            18
+          ],
+          "wind_height_m": 10,
+          "marine_coverage": "monthly_means_daily_coverage_unknown",
+          "months": [
+            {
+              "month": 1,
+              "day_wind_kmh": null,
+              "water_c": 22.5,
+              "mean_daily_max_wave_m": 0.61,
+              "clarity_grade": 2
+            },
+            {
+              "month": 2,
+              "day_wind_kmh": null,
+              "water_c": 21.4,
+              "mean_daily_max_wave_m": 0.75,
+              "clarity_grade": 2
+            },
+            {
+              "month": 3,
+              "day_wind_kmh": null,
+              "water_c": 21.8,
+              "mean_daily_max_wave_m": 0.57,
+              "clarity_grade": 2
+            },
+            {
+              "month": 4,
+              "day_wind_kmh": null,
+              "water_c": 22.9,
+              "mean_daily_max_wave_m": 0.65,
+              "clarity_grade": 2
+            },
+            {
+              "month": 5,
+              "day_wind_kmh": null,
+              "water_c": 24.1,
+              "mean_daily_max_wave_m": 0.71,
+              "clarity_grade": 3
+            },
+            {
+              "month": 6,
+              "day_wind_kmh": null,
+              "water_c": 26,
+              "mean_daily_max_wave_m": 0.7,
+              "clarity_grade": 3
+            },
+            {
+              "month": 7,
+              "day_wind_kmh": null,
+              "water_c": 28.4,
+              "mean_daily_max_wave_m": 0.46,
+              "clarity_grade": 3
+            },
+            {
+              "month": 8,
+              "day_wind_kmh": null,
+              "water_c": 29.2,
+              "mean_daily_max_wave_m": 0.67,
+              "clarity_grade": 3
+            },
+            {
+              "month": 9,
+              "day_wind_kmh": null,
+              "water_c": 27.6,
+              "mean_daily_max_wave_m": 0.72,
+              "clarity_grade": 3
+            },
+            {
+              "month": 10,
+              "day_wind_kmh": null,
+              "water_c": 26.2,
+              "mean_daily_max_wave_m": 0.68,
+              "clarity_grade": 3
+            },
+            {
+              "month": 11,
+              "day_wind_kmh": null,
+              "water_c": 25.7,
+              "mean_daily_max_wave_m": 0.5,
+              "clarity_grade": 3
+            },
+            {
+              "month": 12,
+              "day_wind_kmh": null,
+              "water_c": 23.9,
+              "mean_daily_max_wave_m": 0.55,
+              "clarity_grade": 2
+            }
+          ],
+          "clarity_reference": "Dahab",
+          "clarity_years": [
+            2016,
+            2025
+          ],
+          "clarity_scale": [
+            "very_turbid",
+            "turbid",
+            "moderately_clear",
+            "very_clear"
+          ]
+        },
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            28.25,
+            34.5
+          ],
+          "area_id": "dahab",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=28.482&lon=34.495",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "water_depth"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "8aaa65a14ae6"
+    },
+    {
+      "id": "eg-wadi-lahami-kite",
+      "country": "EG",
+      "area_id": "wadi-lahami",
+      "category": "kite",
+      "route": "Wadi Lahami",
+      "time_zone": "Africa/Cairo",
+      "provider": {
+        "id": "eg-wadi-lahami-kite",
+        "name": "Wadi Lahami Kitesurfing Center",
+        "contact_page": "https://wadilahamikitesurfing.com/contact/",
+        "channels": [
+          "phone",
+          "email"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 120
+      },
+      "price": null,
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Discovery kite course at Wadi Lahami",
+          "description": "The two-hour Discovery session covers theory, equipment and kite control at Wadi Lahami. Ask for the current tariff before making plans.",
+          "ask": "What is the current course price and where do we meet at Wadi Lahami?",
+          "country": "Egypt",
+          "area": "Wadi Lahami",
+          "activity_type": "Kitesurfing",
+          "url": "https://adventuresbooking.com/egypt/#eg-wadi-lahami-kite"
+        },
+        "ru": {
+          "name": "Вводный курс кайтинга в Вади-Лахами",
+          "description": "Вводный курс Discovery на 2 часа. Теория, снаряжение и управление кайтом.",
+          "ask": "Сколько сейчас стоит курс и где встречаемся в Вади-Лахами?",
+          "country": "Египет",
+          "area": "Вади-Лахами",
+          "activity_type": "Кайтсёрфинг",
+          "url": "https://adventuresbooking.com/ru/egypt/#eg-wadi-lahami-kite"
+        },
+        "de": {
+          "name": "Kite-Schnupperkurs in Wadi Lahami",
+          "description": "Der zweistündige Discovery-Kurs in Wadi Lahami behandelt Theorie, Material und Kitesteuerung. Frage vorab nach der aktuellen Preisliste.",
+          "ask": "Was kostet der Kurs aktuell und wo treffen wir uns in Wadi Lahami?",
+          "country": "Ägypten",
+          "area": "Wadi Lahami",
+          "activity_type": "Kitesurfen",
+          "url": "https://adventuresbooking.com/de/egypt/#eg-wadi-lahami-kite"
+        }
+      },
+      "source": {
+        "url": "https://wadilahamikitesurfing.com/lessons/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "level",
+          "duration"
+        ],
+        "field_urls": {
+          "channels": "https://wadilahamikitesurfing.com/contact/",
+          "contact_page": "https://wadilahamikitesurfing.com/contact/"
+        }
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            24.25,
+            35.5
+          ],
+          "area_id": "wadi-lahami",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=24.2127&lon=35.412",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind_speed",
+          "wind_direction",
+          "gusts",
+          "launch_area"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "085f53e0f4ce"
     }
   ]
 }

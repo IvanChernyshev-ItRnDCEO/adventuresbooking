@@ -22,12 +22,21 @@
  const surf=activity==='surf',windSport=['kite','windsurf','wingfoil'].includes(activity)
  const diving=activity==='dive',mask=activity==='snorkel',paddle=['kayak','sup'].includes(activity)
  if(profile.river)return missing('river')
+ if(profile.openMonths&&Number.isInteger(month)&&!profile.openMonths.includes(month))return missing('closedSeason')
+ if(live&&profile.evening&&v)return missing('eveningTrip')
+ if(!live&&!v&&peak&&profile.source){
+  warn('seasonOnly',85)
+  checks.push('local_conditions','forecast',...(surf?['tide','breaking_surf']:['wind_direction']))
+  return finish()
+ }
  if(!v)return missing('missing')
  const {wave,wind,period,waveDir,windDir,water,clear,windChange,windTurn}=v
  if(!finite(wave)||windSport&&!finite(wind)||live&&!finite(wind))return missing('missing')
  if(peak===false&&!live)warn('offPeak',24)
  if(peak===false&&live)reasons.push('offPeak')
  if(surf){
+  if(profile.regionalReef)warn('regionalReef',22)
+  if(profile.summerLull&&[6,7,8].includes(month)&&!live)warn('summerLull',15)
   const [min,max,target,minPeriod]=({
    any:[0.5,2.4,1.2,6],try:[0.4,1.1,0.65,5],beginner:[0.5,1.4,0.85,5],
    confident:[0.7,2.2,1.35,6],advanced:[1,3,1.8,7]
@@ -113,7 +122,7 @@
  const now=()=>String(new Date().getMonth()+1)
  const endpoint='https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json'
  const cacheKey='ab.forecast.v1'
- let model,feed,busy=false,lastCheck=0,failed=false,retryTimer
+ let targetArea,model,feed,busy=false,lastCheck=0,failed=false,retryTimer
  try{feed=JSON.parse(localStorage.getItem(cacheKey))}catch{}
  function view(){
    let live
@@ -142,7 +151,7 @@
  function repaint(){
    if(!model?.marine)return
    const live=view()
-   const fresh=compare({...data,live},{...model.filters,area:model.current?.id===model.rows[0]?.id?null:model.current?.id})
+   const fresh=compare({...data,live},{...model.filters,area:targetArea})
    const changed=model.summary!==fresh.summary||model.hero!==fresh.hero||model.list!==fresh.list||model.out!==fresh.out
    data.live=live
    model=fresh
@@ -192,6 +201,7 @@
  $('#refresh').onclick=refresh
  function update(params,message=''){
   data.live=view()
+  targetArea=data.areas.find(a=>a.id===params.area&&a.activity===params.activity&&(!params.country||params.country==='all'||a.cc===params.country))?.id
   model=compare(data,params)
   for(const [key,options] of Object.entries(model.lists))$('#'+key).innerHTML=options
   paint()
@@ -199,7 +209,7 @@
   $('#message').textContent=message
   if(!message)$('#query').value=''
   const state=new URLSearchParams(model.filters)
-  if(model.current&&model.rows[0]!==model.current)state.set('area',model.current.id)
+  if(targetArea)state.set('area',targetArea)
   if(location.protocol!=='file:'){
    const hadFilters=['activity','month','country','level','priority','area'].some(k=>url.searchParams.has(k))
    if(hadFilters||params!==initial){
@@ -213,6 +223,7 @@
  $('#filters').onchange=e=>{
   const key=e.target.id
   const p={...model.filters,[key]:e.target.value}
+  if(key==='month'&&targetArea)p.area=targetArea
   if(key==='activity'){delete p.priority;delete p.level}
   if(key==='month'&&Number.isNaN(+p.month)!==Number.isNaN(+model.filters.month))delete p.priority
   update(p)
@@ -228,6 +239,7 @@
   }
   else if(example)update({diveExample:{month:'12'},surfExample:{activity:'surf',month:now(),level:'try'},windExample:{activity:'windsurf',country:'MU',month:now()},surfNow:{activity:'surf',month:'now'},next:{activity:'surf',month:'next'}}[example])
   else if(key==='season')update({...model.filters,month:now(),priority:null})
+  else if(key==='month')update({...model.filters,month:val,area:targetArea})
   else update(key==='reset'?{activity:model.filters.activity,month:now()}:{...model.filters,[key]:val})
  })
  $('#search').onsubmit=e=>{
@@ -236,13 +248,13 @@
   const raw=textEntered.trim().toLowerCase().replaceAll('ё','е')
   const horizon=/завтра|tomorrow|\bmorgen\b|غد/.test(raw)?'tomorrow':/ближайшее утро|next morning|nächster morgen|أقرب صباح/.test(raw)?'next':/сегодня|сейчас|today|\bnow\b|heute|jetzt|اليوم|الآن/.test(raw)?'now':null
   const activity=/вин[гд].?фойл|wing.?foil|وينغ|الجناح/.test(raw)?'wingfoil':/кайт|kite|كايت|الطائرة الورقية/.test(raw)?'kite':/винд|wind.?surf|بالشراع|الشراعي/.test(raw)?'windsurf':/снорк|snor[kc]|schnorchel|الغطس|الغوص السطحي/.test(raw)?'snorkel':/каяк|каяч|байдар|kayak|kajak|كاياك/.test(raw)?'kayak':/с[ау]п(?:[аеы]|борд|серф|\s|$)|\bsup\b|stand.?up|paddleboard|وقوف/.test(raw)?'sup':/серф|surf|wellenreit|الأمواج/.test(raw)?'surf':/дайв|ныр|погруж|diving|dive|tauch|غوص/.test(raw)?'dive':null
-  if(!activity||/سفاري|рыбал|яхт|мал[ь]?див|бали|maldiv|\bbali\b/.test(raw)){
+  if(!activity||/سفاري|рыбал|яхт|мал[ь]?див|maldiv/.test(raw)){
     $('#message').textContent=t.unknown
     return
   }
   const ru='январ феврал март апрел ма[йеяю] июн июл август сентябр октябр ноябр декабр'.split(' ')
   const i=months.findIndex((name,n)=>raw.includes(name.toLowerCase())||new RegExp('(^|[^а-я])'+ru[n]).test(raw))
-  const country=Object.entries({SC:/сейшел|seychell|beau.?vallon|бо.?валлон|سيشل/,EG:/егип|egypt|ägypt|хургад|hurghada|مصر/,TH:/таиланд|тайланд|пхукет|phuket|thailand|تايلاند/,TR:/турци|turkey|türkei|антал|antalya|تركيا/,MU:/маврик|mauritius|le.?morne|ле.?морн|موريشيوس/,CR:/коста.рик|costa.rica|كوستاريكا/,VN:/вьетнам|vietnam|дананг|da.?nang|فيتنام/}).find(([,re])=>re.test(raw))?.[0]
+  const country=Object.entries({LK:/шри.?ланк|sri.?lanka|weligama|велигам|мирисс|mirissa|хирикет|hiriket|кабалан|kabalana|سريلانكا/,PT:/португал|portugal|каркавел|carcavel|البرتغال/,MA:/марокк|морокк|m[ao]ro[ck]|тамраг|tamrag|сувейр|essaouira|المغرب/,ES:/испани|канар|тенериф|фуэртевентур|эль.?котильо|spain|spanien|españa|canar|kanar|tenerif|fuerteventura|el.?cotillo|إسبانيا/,ID:/индонези|бали|санур|indones|\bbali\b|sanur|إندونيسيا|بالي/,SC:/сейшел|seychell|beau.?vallon|бо.?валлон|سيشل/,EG:/егип|egypt|ägypt|хургад|hurghada|рас.?судр|ras.?sudr|el.?quseir|лахами|lahami|эль.?кун?сейр|эль.?гуна|el.?gouna|дахаб|dahab|مصر/,TH:/таиланд|тайланд|пхукет|phuket|nai.?yang|най.?янг|bang.?tao|банг.?тао|ko.?jum|ко.?джум|thailand|تايلاند/,TR:/турци|turkey|türkei|антал|antalya|تركيا/,MU:/маврик|mauritius|le.?morne|ле.?морн|موريشيوس/,CR:/коста.рик|costa.rica|санта.?терес|santa.?teresa|tamarindo|тамариндо|كوستاريكا/,VN:/вьетнам|vietnam|дананг|da.?nang|my.?hoa|mỹ.?hòa|ми.?хоа|phan.?rang|фанранг|فيتنام/}).find(([,re])=>re.test(raw))?.[0]
   const level=/продвинут|эксперт|опытн|advanced|expert|fortgeschritten|متقدم/.test(raw)?'advanced':/уверенн|confident|intermediate|geübt|متوسط/.test(raw)?'confident':/перв|учить|учиться|first|erste|أول/.test(raw)?'try':/нович|начина|beginner|anfänger|مبتد/.test(raw)?activity==='surf'?'beginner':'try':/курс|course|kurs|دورة/.test(raw)?'course':/с сертификат|certified|brevet|شهادة/.test(raw)?'cert':'any'
   const priority=/тепл|warm|داف|أدفأ/.test(raw)?'warm':/прозрач|видим|clear|klar|صفاء/.test(raw)?'clear':/небольш|спокойн|calm|klein|هادئ/.test(raw)?'low':null
   update({activity,month:horizon||(i<0?now():String(i+1)),level,priority,country},horizon&&!/\d/.test(raw)?'':t.note)
@@ -280,8 +292,9 @@
  }
  for(const a of areas){
   if(a.activity!==activity||country!=='all'&&country!==a.cc)continue
-  const unverified=surf&&['confident','advanced'].includes(level)
-  const programs=a.programs.filter(p=>level==='any'||unverified||level===p.kind||level==='beginner'&&p.kind==='try')
+  const skilled=surf&&['confident','advanced'].includes(level)
+  const unverified=skilled&&!a.programs.some(p=>level===p.kind)
+  const programs=a.programs.filter(p=>level==='any'||level===p.kind||level==='beginner'&&p.kind==='try'||unverified&&p.kind!=='try'&&!a.profile.family)
   const slot=ready?live.points[a.id]:null
   const forecast=slot?.[month]
   const number=marine?Number(forecast?.valid.slice(5,7)):Number(month)
@@ -292,10 +305,10 @@
   const reason=!programs.length?'format':month==='now'&&slot&&!slot.daytime?'night':null
   if(reason||['unknown','poor'].includes(assessment.grade)){
    excluded.push({id:a.id,area:a.area,url:a.programs[0].url,profile,source:marine?v?.source:a.climate,conditions:profile.river?null:v||null,
-    ...assessment,...reason?{grade:'unknown',reasons:[reason]}:{},reason:reason||assessment.reasons[0]})
+    ...assessment,...reason?reason==='format'&&assessment.grade==='poor'?{reasons:[reason,...assessment.reasons]}:{grade:'unknown',reasons:[reason]}:{},reason:reason||assessment.reasons[0]})
    continue
   }
-  placings.push({...a,...assessment,programs,unverified,v,seasonal,localTime:slot?.clock})
+  placings.push({...a,...assessment,programs,unverified,v:v||{},seasonal,localTime:slot?.clock})
  }
  placings.sort((a,b)=>{
   for(const k of keys){
@@ -304,7 +317,8 @@
   }
   return a.id.localeCompare(b.id,'en')
  })
- const current=placings.find(x=>x.id===params.area)||placings[0]
+ const requested=excluded.find(x=>x.id===params.area)
+ const current=requested?null:placings.find(x=>x.id===params.area)||placings[0]
  const filters={activity,month,country,level,priority}
  const stamp=marine?t[month]:months[Number(month)-1]
  const fmt=n=>new Intl.NumberFormat(lang,{maximumFractionDigits:2}).format(n)
@@ -330,16 +344,18 @@
  const urlFor=url=>root+new URL(url).pathname.slice(1)+new URL(url).hash
  function show(x){
    const {v}=x
-   const date=marine?t.slot+' '+label(v.valid)+' · '+t.local+' · '+t.localNow+' '+label(x.localTime):stamp+' · '+t.season
+   const date=marine?t.slot+' '+label(v.valid)+' · '+t.local+' · '+t.localNow+' '+label(x.localTime):stamp+' · '+(x.reasons.includes('seasonOnly')?t.seasonWindow:t.season)
    const scope=x.climate?.scope==='regional'?t.regional+' · ':''
    const trend=marine&&windSport&&Number.isFinite(v.windChange)?' · '+t.change3h+' '+unit(v.windChange,t.kmh)+' / '+fmt(v.windTurn)+'°':''
    const detail=marine?t.point+' '+unit(v.km,t.km)+trend+(x.seasonal?.water_c!=null?' · '+scope+t.season+' · '+months[x.seasonal.month-1]+' · '+t.water+' '+unit(x.seasonal.water_c,'°C'):''):
-     scope+t.waveNote+((dive||activity==='snorkel')&&v.clear!=null?' '+x.history.clarity_reference+' · '+t.clarityNote:'')
+     x.reasons.includes('seasonOnly')?x.profile.peak.map(i=>months[i-1]).join(' · '):scope+t.waveNote+((dive||activity==='snorkel')&&v.clear!=null?' '+x.history.clarity_reference+' · '+t.clarityNote:'')
    const source=x.climate?link(x.climate.url,t.source+' · Tourism Climate'+(x.climate.suffix||''),false,x.climate.language):''
    const map=link(root+'?lang='+lang+'&maplang='+lang+'&country='+x.cc+'&activity='+activity+'#explore',t.map)
    const context=[x.profile.source&&link(x.profile.source,t.seasonInfo),x.profile.directionSource&&link(x.profile.directionSource,t.orientationInfo)].filter(Boolean).join('')
-   const image=root+'assets/photos/'+data.photos[activity]+'-card.webp'
-   return '<article class="result-card" data-grade="'+x.grade+'" data-area-id="'+x.id+'"><div class="photo"><img alt="" src="'+image+'"><span>'+t.photo+' · '+t[activity]+'</span></div><div class="result"><div class="top"><span class="kicker">'+t[x.grade]+'</span><small>'+esc(x.country)+'</small></div><h2>'+esc(x.area)+'</h2><p class="meta">'+date+'</p><p class="reason">'+esc(why(x))+'</p><div class="facts">'+facts(x).map(([label,n])=>'<div class="metric"><small>'+label+'</small><b>'+n+'</b></div>').join('')+'</div><p class="note">'+esc(detail)+'</p><div class="links">'+source+context+map+'</div>'+
+   const image=root+(x.photo?.src||'assets/photos/'+data.photos[activity]+'-card.webp')
+   const caption=x.photo?esc(x.area):t.photo+' · '+t[activity]
+   const credit=x.photo?link(x.photo.page,'© '+x.photo.author)+link(x.photo.terms,x.photo.license):''
+   return '<article class="result-card" data-grade="'+x.grade+'" data-area-id="'+x.id+'"><div class="photo"><img alt="" src="'+image+'"><span>'+caption+'</span></div><div class="result"><div class="top"><span class="kicker">'+t[x.grade]+'</span><small>'+esc(x.country)+'</small></div><h2>'+esc(x.area)+'</h2><p class="meta">'+date+'</p><p class="reason">'+esc(why(x))+'</p><div class="facts">'+facts(x).map(([label,n])=>'<div class="metric"><small>'+label+'</small><b>'+n+'</b></div>').join('')+'</div><p class="note">'+esc(detail)+'</p><div class="links">'+source+context+map+credit+'</div>'+
     (x.unverified?'':x.programs.map(p=>'<div class="school"><bdi>'+esc(p.provider)+'</bdi><p>'+esc(p.name)+'</p>'+(p.description?'<p class="note">'+esc(p.description)+'</p>':'')+(p.question?'<p class="note">'+esc(p.question)+'</p>':'')+'<div class="links">'+link(urlFor(p.url),t.link+(lang===p.lang?'':' (EN)'),true)+link(p.source,t.source)+'<small>'+t.checked+' · '+p.checked+'</small></div></div>').join(''))+
     '<p class="note end">'+(marine?t.checkSea+' ':'')+(x.profile.lagoon&&!x.reasons.includes('lagoon')?t.lagoon+' ':'')+t['check'+activity]+' '+t.available+'</p></div></article>'
  }
@@ -352,20 +368,22 @@
   level:options('level',levels,{try:dive?t.tryDive:t.trySurf}),priority:options('priority',priorities)
  }
  const count='<bdi dir="ltr">'+fmt(placings.length)+' / '+fmt(placings.length+excluded.length)+'</bdi>'
- const shortcuts=[dive&&level==='any'&&placings.some(x=>x.programs.some(p=>p.kind==='try'))&&toggle('level','try',t.tryDive),!marine&&dive&&priority!=='warm'&&toggle('priority','warm',t.warm),priority==='warm'&&dive&&placings.some(x=>x.v.clear!=null)&&toggle('priority','clear',t.clear),month==='now'&&toggle('month','next',t.next),marine&&month!=='now'&&toggle('month','now',t.now),marine&&toggle('season','',t.seasonLink),country!=='all'&&toggle('country','all',t.all)].filter(Boolean)
+ const shortcuts=[!marine&&toggle('month','next',t.next),dive&&level==='any'&&placings.some(x=>x.programs.some(p=>p.kind==='try'))&&toggle('level','try',t.tryDive),!marine&&dive&&priority!=='warm'&&toggle('priority','warm',t.warm),priority==='warm'&&dive&&placings.some(x=>x.v.clear!=null)&&toggle('priority','clear',t.clear),month==='now'&&toggle('month','next',t.next),marine&&month!=='now'&&toggle('month','now',t.now),marine&&toggle('season','',t.seasonLink),country!=='all'&&toggle('country','all',t.all)].filter(Boolean)
  const cycle=ready?t.model+' '+label(live.run)+' UTC':''
- const summary=(marine&&!ready?'':'<p class="scope">'+(marine?cycle:t.season+' · '+(['dive','snorkel'].includes(activity)?'2023–2025 · '+t.clarity+' 2016–2025':'2023–2025'))+' · '+t.count+' '+count+'</p>')+'<div class="quick">'+shortcuts.join('')+'</div>'
+ const summary=(marine&&!ready?'':'<p class="scope">'+(marine?cycle:placings.length&&placings.every(x=>x.reasons.includes('seasonOnly'))?t.seasonWindow:t.season+' · '+(['dive','snorkel'].includes(activity)?'2023–2025 · '+t.clarity+' 2016–2025':'2023–2025'))+' · '+t.count+' '+count+'</p>')+'<div class="quick">'+shortcuts.join('')+'</div>'
  const morningAvailable=excluded.some(x=>x.reason==='night'&&live.points[x.id]?.next)
  const dark=excluded.some(x=>x.reason==='night')&&excluded.every(x=>['night','format'].includes(x.reason))
- const hero=marine&&!ready?'':current?show(current):'<div class="result empty"><h2>'+(dark?t.allNight:excluded.some(x=>x.grade==='poor')?t.none:t.empty)+'</h2>'+(morningAvailable?toggle('month','next',t.next):toggle('reset','',t.reset))+'</div>'
- const list=placings.length<2?'':'<section class="alternatives"><h3>'+t.more+'</h3><div class="rows">'+placings.map(x=>
+ const emptyMessage=dark?t.allNight:excluded.some(x=>x.grade==='poor')?t.none:t.empty
+ const focus=requested?'<h2>'+esc(requested.area)+' · '+esc(t[requested.grade==='unknown'?'insufficient':requested.grade])+'</h2><p>'+esc(explain(requested))+'</p>'+link(urlFor(requested.url),t.link,true):'<h2>'+emptyMessage+'</h2>'
+ const hero=marine&&!ready?'':current?show(current):'<div class="result empty">'+focus+(morningAvailable?toggle('month','next',t.next):toggle('reset','',t.reset))+'</div>'
+ const list=placings.length<(requested?1:2)?'':'<section class="alternatives"><h3>'+t.more+'</h3><div class="rows">'+placings.map(x=>
   '<button class="place" type="button" data-area="'+x.id+'" aria-pressed="'+(x===current)+'"><span><b>'+esc(x.area)+'</b><small>'+esc(x.country)+' · '+t[x.grade]+'</small></span><span class="numbers">'+facts(x).map(pair=>pair.join(' ')).join(' · ')+'<small>'+(marine?label(x.v.valid)+' · ':'')+esc(x.unverified?t.levelCheck:x.programs.map(p=>p.provider).join(' / '))+'</small></span><span aria-hidden="true">↗</span></button>').join('')+'</div></section>'
  const out=excluded.length&&(!marine||ready)?'<details class="excluded"'+(!current?' open':'')+'><summary>'+t.out+' · '+fmt(excluded.length)+'</summary>'+excluded.map(x=>{
     const v=x.conditions
     const details=v&&x.reason!=='night'?facts({v}).map(([k,n])=>k+' '+n).join(' · '):''
     return '<p data-area-id="'+x.id+'"><b>'+t[x.grade==='unknown'?'insufficient':x.grade]+'</b> · '+link(urlFor(x.url),x.area)+'<br>'+esc(explain(x))+(details?'<br><small>'+esc(details)+'</small>':'')+(x.profile.source?' · '+link(x.profile.source,t.seasonInfo):'')+'</p>'
  }).join('')+'</details>':''
- const report=()=>({schema:'adventuresbooking.compare.v1',locale:lang,scope:'planning_only',filters,mode:marine?'marine_forecast':'monthly_history',forecast_run:ready?live.run:null,forecast:marine?{source:'NOAA GFS Wave 0.25',status:live.status,retrieved:live.retrieved,as_of:live.asOf,expires:live.expires,cache:!!live.cached,alerts_checked:false,beach_conditions_verified:false,daytime_filter:month==='now'?'08:00–17:00 local':null}:null,selected:current?.id||null,recommended:placings.filter(x=>x.grade==='good').map(x=>x.id),conditional:placings.filter(x=>x.grade==='conditional').map(x=>x.id),order:keys,rules_version:2,availability:'unknown',bookings:false,units:{wave:'m',wind:'km/h',windChange:'km/h over adjacent 3h steps',windTurn:'degrees over adjacent 3h steps',water:'degC',period:'s',waveDir:'degrees_from_true_north',windDir:'degrees_from_true_north',point:['latitude','longitude'],clear:grades},results:placings.map(x=>({area_id:x.id,area:x.area,country:x.country,time_zone:x.zone,conditions:x.v,local_time:x.localTime,source:marine?x.v.source:x.climate,seasonal_source:x.climate,seasonal:x.seasonal,history_checked:x.history?.checked,years:x.history?.years,clarity_reference:x.history?.clarity_reference,clarity_years:x.history?.clarity_years,grade:x.grade,reasons:x.reasons,profile:x.profile,planning_limits:x.limits,unverified:x.checks,programs:x.unverified?[]:x.programs,reason:why(x),local_check_required:true})),excluded})
+ const report=()=>({schema:'adventuresbooking.compare.v1',locale:lang,scope:'planning_only',filters,mode:marine?'marine_forecast':'monthly_history',forecast_run:ready?live.run:null,forecast:marine?{source:'NOAA GFS Wave 0.25',status:live.status,retrieved:live.retrieved,as_of:live.asOf,expires:live.expires,cache:!!live.cached,alerts_checked:false,beach_conditions_verified:false,daytime_filter:month==='now'?'08:00–17:00 local':null}:null,selected:current?.id||null,recommended:placings.filter(x=>x.grade==='good').map(x=>x.id),conditional:placings.filter(x=>x.grade==='conditional').map(x=>x.id),order:keys,rules_version:2,availability:'unknown',bookings:false,units:{wave:'m',wind:'km/h',windChange:'km/h over adjacent 3h steps',windTurn:'degrees over adjacent 3h steps',water:'degC',period:'s',waveDir:'degrees_from_true_north',windDir:'degrees_from_true_north',point:['latitude','longitude'],clear:grades},results:placings.map(x=>({area_id:x.id,area:x.area,country:x.country,time_zone:x.zone,conditions:x.reasons.includes('seasonOnly')?null:x.v,local_time:x.localTime,source:marine?x.v.source:x.reasons.includes('seasonOnly')?{url:x.profile.source,scope:'local_season'}:x.climate,seasonal_source:x.climate,seasonal:x.seasonal,history_checked:x.history?.checked,years:x.history?.years,clarity_reference:x.history?.clarity_reference,clarity_years:x.history?.clarity_years,grade:x.grade,reasons:x.reasons,profile:x.profile,planning_limits:x.limits,unverified:x.checks,programs:x.unverified?[]:x.programs,reason:why(x),local_check_required:true})),excluded})
  return {lists,filters,summary,hero,list,out,report,rows:placings,current,marine,ready}
 },function marineView(feed,areas,now=Date.now()){
  const H=3600000

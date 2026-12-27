@@ -50,6 +50,11 @@
 - [Greece (en)](https://adventuresbooking.com/greece/)
 - [Greece (ru)](https://adventuresbooking.com/ru/greece/)
 - [Greece (de)](https://adventuresbooking.com/de/greece/)
+- [China (en)](https://adventuresbooking.com/china/)
+- [China (ru)](https://adventuresbooking.com/ru/china/)
+- [United Arab Emirates (en)](https://adventuresbooking.com/uae/)
+- [United Arab Emirates (ru)](https://adventuresbooking.com/ru/uae/)
+- [United Arab Emirates (ar)](https://adventuresbooking.com/ar/uae/)
 
 ## Planning data
 - [Activity ideas and questions](https://adventuresbooking.com/activities.json): Read-only editorial content.

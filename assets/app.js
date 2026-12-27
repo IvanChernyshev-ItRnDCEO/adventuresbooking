@@ -115,7 +115,8 @@ if(languagePicker && $('#home-language')){
     })
     for(const [i,link] of all('[data-compare]').entries()){
       const spots=comparisons?.[month.selectedIndex]?.[i]||[]
-      $('span',link).textContent=spots.map(key=>areas[key].name[languageIndex]).join(' · ')
+      const names=(spots.ids||spots).map(key=>areas[key].name[languageIndex]).join(' · ')
+      $('span',link).textContent=names?(spots.grade==='conditional'?translate('Check locally')+' · ':'')+names:translate('No clear match')
       link.href=(lang==='en'?'':lang+'/')+'compare/?activity='+link.dataset.compare+'&month='+(month.selectedIndex+1)
     }
     $('#season-list').replaceChildren(...items)
@@ -226,15 +227,18 @@ if ($('.dirfilter')) {
     box.onsubmit=e=>{
       e.preventDefault()
       const q=lookup.value.toLowerCase().replaceAll('ё','е')
-      const when=/завтра|tomorrow|\bmorgen\b|غد/.test(q)?'tomorrow':/сейчас|сегодня|\bnow\b|today|jetzt|heute|الآن|اليوم/.test(q)?'now':null
-      const sport=/винд|windsurf|بالشراع|الشراعي/.test(q)?'windsurf':/серф|surf|wellenreit|الأمواج/.test(q)?'surf':/дайв|ныр|погруж|diving|dive|tauch|غوص/.test(q)?'dive':null
-      if(when&&sport&&$('#surf-now')&&!/кайт|kitesurf|снорк|snork/.test(q)){
+      const stems='январ феврал март апрел ма[йеяю] июн июл август сентябр октябр ноябр декабр'.split(' ')
+      const monthIndex=Array.from($('#season-month')?.options||[]).findIndex((option,n)=>q.includes(option.text.toLowerCase())||new RegExp('(^|[^а-я])'+stems[n]).test(q))
+      const when=/завтра|tomorrow|\bmorgen\b|غد/.test(q)?'tomorrow':/сейчас|сегодня|\bnow\b|today|jetzt|heute|الآن|اليوم/.test(q)?'now':monthIndex<0?null:String(monthIndex+1)
+      const sport=/вин[гд].?фойл|wing.?foil|وينغ|الجناح/.test(q)?'wingfoil':/кайт|kite|كايت|الطائرة الورقية/.test(q)?'kite':/винд|wind.?surf|بالشراع|الشراعي/.test(q)?'windsurf':/снорк|snor[kc]|schnorchel|الغطس|الغوص السطحي/.test(q)?'snorkel':/каяк|каяч|байдар|kayak|kajak|كاياك/.test(q)?'kayak':/с[ау]п(?:[аеы]|борд|серф|\s|$)|\bsup\b|stand.?up|paddleboard|وقوف/.test(q)?'sup':/серф|surf|wellenreit|الأمواج/.test(q)?'surf':/дайв|ныр|погруж|diving|dive|tauch|غوص/.test(q)?'dive':null
+      if(when&&sport&&$('#surf-now')&&!/бали|мал[ь]?див|maldiv|\bbali\b/.test(q)){
         const destination=new URL($('#surf-now').href)
         destination.searchParams.set('activity',sport)
         destination.searchParams.set('month',when)
-        const country=Object.entries({EG:/егип|egypt|ägypt|مصر/,TH:/таиланд|тайланд|thailand|تايلاند/,TR:/турци|turkey|türkei|تركيا/,MU:/маврик|mauritius|موريشيوس/,CR:/коста.рик|costa.rica|كوستاريكا/,VN:/вьетнам|vietnam|فيتنام/}).find(([,pattern])=>pattern.test(q))?.[0]||filters[0].value
+        const country=Object.entries({SC:/сейшел|seychell|beau.?vallon|бо.?валлон|سيشل/,EG:/егип|egypt|ägypt|хургад|hurghada|مصر/,TH:/таиланд|тайланд|пхукет|phuket|thailand|تايلاند/,TR:/турци|turkey|türkei|антал|antalya|تركيا/,MU:/маврик|mauritius|le.?morne|ле.?морн|موريشيوس/,CR:/коста.рик|costa.rica|كوستاريكا/,VN:/вьетнам|vietnam|дананг|da.?nang|فيتنام/}).find(([,pattern])=>pattern.test(q))?.[0]||filters[0].value
         if(country)destination.searchParams.set('country',country)
-        if(/нович|перв|учить|учиться|начина|first|beginner|erste|anfänger|مبتد|أول/.test(q))destination.searchParams.set('level','try')
+        const level=/продвинут|эксперт|опытн|advanced|expert|fortgeschritten|متقدم/.test(q)?'advanced':/уверенн|confident|intermediate|geübt|متوسط/.test(q)?'confident':/перв|учить|учиться|first|erste|أول/.test(q)?'try':/нович|начина|beginner|anfänger|مبتد/.test(q)?sport==='surf'?'beginner':'try':/курс|course|kurs|دورة/.test(q)?'course':/с сертификат|certified|brevet|شهادة/.test(q)?'cert':'any'
+        if(level!=='any')destination.searchParams.set('level',level)
         location.assign(destination)
         return
       }

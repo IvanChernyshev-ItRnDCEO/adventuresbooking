@@ -89,3 +89,7 @@
 #refresh{font-weight:650;color:#005b52;text-decoration:underline;text-underline-offset:4px;padding-block:4px}
 #refresh:disabled,#export:disabled{opacity:.55;cursor:default}
 .picker [data-example="surfNow"],.picker [data-key="month"][data-val="next"]{background:#ffdf7b;border-radius:16px;text-decoration:none;padding:6px 12px;color:#183636}
+.picker [data-grade="good"] .kicker{background:#d2f3df;color:#075338}
+.picker .excluded p{padding:12px 0;border-top:1px solid var(--line);line-height:1.48}
+.picker .excluded p b{color:#78441d}
+.picker .links{flex-wrap:wrap}

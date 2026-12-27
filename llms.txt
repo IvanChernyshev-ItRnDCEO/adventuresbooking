@@ -55,6 +55,16 @@
 - [United Arab Emirates (en)](https://adventuresbooking.com/uae/)
 - [United Arab Emirates (ru)](https://adventuresbooking.com/ru/uae/)
 - [United Arab Emirates (ar)](https://adventuresbooking.com/ar/uae/)
+- [Italy (en)](https://adventuresbooking.com/italy/)
+- [Italy (ru)](https://adventuresbooking.com/ru/italy/)
+- [Italy (de)](https://adventuresbooking.com/de/italy/)
+- [Maldives (en)](https://adventuresbooking.com/maldives/)
+- [Maldives (ru)](https://adventuresbooking.com/ru/maldives/)
+- [Maldives (de)](https://adventuresbooking.com/de/maldives/)
+- [Maldives (ar)](https://adventuresbooking.com/ar/maldives/)
+- [Oman (en)](https://adventuresbooking.com/oman/)
+- [Oman (ru)](https://adventuresbooking.com/ru/oman/)
+- [Oman (ar)](https://adventuresbooking.com/ar/oman/)
 
 ## Planning data
 - [Activity ideas and questions](https://adventuresbooking.com/activities.json): Read-only editorial content.

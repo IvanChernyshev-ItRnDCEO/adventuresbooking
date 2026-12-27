@@ -102,8 +102,9 @@ if(languagePicker && $('#home-language')){
     const items=monthlyPicks[month.selectedIndex].map(({area,water,wind})=>{
       const place=climateAreas[area]
       const card=$('#season-item').content.firstElementChild.cloneNode(true)
-      card.hreflang=lang==='ru'||!place.en?'ru':'en'
-      card.href=place[card.hreflang]
+      const target=place.targets?.[lang]
+      card.hreflang=target?.language||(lang==='ru'||!place.en?'ru':'en')
+      card.href=target?.url||place[card.hreflang]
       $('h3',card).textContent=place.label[languageIndex]||place.label[0]
       $('small',card).textContent=countries[place.country][languageIndex]+(card.hreflang===lang?'':' · '+card.hreflang.toUpperCase())
       const [sea,breeze]=all('b',card)

@@ -224,7 +224,7 @@
    }
    return answer
  }
- const link=(url,title,primary=false)=>'<a class="'+(primary?'go':'sub-link')+'" href="'+esc(url)+'"'+(primary?'':' target="_blank" rel="noopener noreferrer"')+'>'+esc(title)+' ↗</a>'
+ const link=(url,title,primary=false,locale='')=>'<a '+(locale?'hreflang="'+esc(locale)+'" ':'')+'class="'+(primary?'go':'sub-link')+'" href="'+esc(url)+'"'+(primary?'':' target="_blank" rel="noopener noreferrer"')+'>'+esc(title)+' ↗</a>'
  const urlFor=url=>root+new URL(url).pathname.slice(1)+new URL(url).hash
  function show(x){
    const {v}=x
@@ -232,7 +232,7 @@
    const scope=x.climate?.scope==='regional'?t.regional+' · ':''
    const detail=marine?t.point+' '+unit(v.km,t.km)+(x.seasonal?.water_c!=null?' · '+scope+t.season+' · '+months[x.seasonal.month-1]+' · '+t.water+' '+unit(x.seasonal.water_c,'°C'):''):
      scope+t.waveNote+(dive&&v.clear!=null?' '+x.history.clarity_reference+' · '+t.clarityNote:'')
-   const source=x.climate?link(x.climate.url,t.source+' · Tourism Climate'):''
+   const source=x.climate?link(x.climate.url,t.source+' · Tourism Climate'+(x.climate.suffix||''),false,x.climate.language):''
    const map=link(root+'?lang='+lang+'&maplang='+lang+'&country='+x.cc+'&activity='+activity+'#explore',t.map)
    const image=root+'assets/photos/'+data.photos[activity]+'-card.webp'
    return '<article class="result-card"><div class="photo"><img alt="" src="'+image+'"><span>'+t.photo+' · '+t[activity]+'</span></div><div class="result"><div class="top"><span class="kicker">'+(x===placings[0]?t.first:t.others)+'</span><small>'+esc(x.country)+'</small></div><h2>'+esc(x.area)+'</h2><p class="meta">'+date+'</p><p class="reason">'+esc(why(x))+'</p><div class="facts">'+facts(x).map(([label,n])=>'<div class="metric"><small>'+label+'</small><b>'+n+'</b></div>').join('')+'</div><p class="note">'+esc(detail)+'</p><div class="links">'+source+map+'</div>'+

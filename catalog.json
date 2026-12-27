@@ -1572,6 +1572,60 @@
       "lon": 57.515497,
       "precision": "locality",
       "country": "MU"
+    },
+    "chania": {
+      "lat": 35.520278,
+      "lon": 24.017222,
+      "precision": "locality",
+      "country": "GR"
+    },
+    "kissamos": {
+      "lat": 35.500647,
+      "lon": 23.650303,
+      "precision": "locality",
+      "country": "GR"
+    },
+    "plakias": {
+      "lat": 35.1892,
+      "lon": 24.3968,
+      "precision": "locality",
+      "country": "GR"
+    },
+    "rethymno": {
+      "lat": 35.368373,
+      "lon": 24.48124,
+      "precision": "locality",
+      "country": "GR"
+    },
+    "agia-pelagia": {
+      "lat": 35.406479,
+      "lon": 25.018229,
+      "precision": "locality",
+      "country": "GR"
+    },
+    "ammoudara": {
+      "lat": 35.338041,
+      "lon": 25.073054,
+      "precision": "locality",
+      "country": "GR"
+    },
+    "hersonissos": {
+      "lat": 35.306002,
+      "lon": 25.420046,
+      "precision": "locality",
+      "country": "GR"
+    },
+    "elounda": {
+      "lat": 35.262511,
+      "lon": 25.721569,
+      "precision": "locality",
+      "country": "GR"
+    },
+    "elafonisi": {
+      "lat": 35.270693,
+      "lon": 23.542939,
+      "precision": "locality",
+      "country": "GR"
     }
   },
   "purpose": "planning_only",
@@ -39008,6 +39062,1137 @@
       },
       "added": "2026-12-27",
       "revision": "2d8f77d7cf6f"
+    },
+    {
+      "id": "gr-chania-snorkel",
+      "country": "GR",
+      "area_id": "chania",
+      "category": "snorkel",
+      "route": "Chania",
+      "time_zone": "Europe/Athens",
+      "provider": {
+        "id": "gr-chania-snorkel",
+        "name": "Blue Adventures Diving",
+        "contact_page": "https://blueadventures.gr/price-list/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "range_minutes": [
+          180,
+          240
+        ]
+      },
+      "price": {
+        "amount": 80,
+        "currency": "EUR",
+        "unit": "person",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "guided": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Boat trip to two snorkelling spots",
+          "description": "Blue Adventures allows three to four hours for the boat trip and both snorkelling stops. The price includes a guide and equipment. The centre has bases at the old harbour in Chania and in Marathi.",
+          "ask": "Which harbour do we meet at, and how much time will we have in the water at each stop?",
+          "country": "Greece",
+          "area": "Chania",
+          "activity_type": "Guided snorkeling",
+          "url": "https://adventuresbooking.com/greece/#gr-chania-snorkel"
+        },
+        "ru": {
+          "name": "Снорклинг с лодки в двух местах",
+          "description": "На поездку и две остановки для снорклинга Blue Adventures отводит 3–4 часа. В цену входят снаряжение и сопровождение гида. У центра есть базы в старой гавани Ханьи и в Марати.",
+          "ask": "В какой гавани встречаемся и сколько времени будет на плавание на каждой остановке?",
+          "country": "Греция",
+          "area": "Ханья",
+          "activity_type": "Снорклинг с гидом",
+          "url": "https://adventuresbooking.com/ru/greece/#gr-chania-snorkel"
+        },
+        "de": {
+          "name": "Bootstour mit zwei Schnorchelstopps",
+          "description": "Blue Adventures plant für die Bootsfahrt und beide Schnorchelstopps drei bis vier Stunden ein. Ausrüstung und Begleitung sind im Preis enthalten. Die Basen liegen am alten Hafen von Chania und in Marathi.",
+          "ask": "In welchem Hafen treffen wir uns und wie viel Zeit bleibt pro Stopp im Wasser?",
+          "country": "Griechenland",
+          "area": "Chania",
+          "activity_type": "Geführtes Schnorcheln",
+          "url": "https://adventuresbooking.com/de/greece/#gr-chania-snorkel"
+        }
+      },
+      "source": {
+        "url": "https://blueadventures.gr/price-list/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "equipment_included",
+          "guided",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            35.75,
+            24
+          ],
+          "area_id": "chania",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=35.5202&lon=24.0172",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "guide",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "f3565a302222"
+    },
+    {
+      "id": "gr-kissamos-kayak",
+      "country": "GR",
+      "area_id": "kissamos",
+      "category": "kayak",
+      "route": "Kissamos",
+      "time_zone": "Europe/Athens",
+      "provider": {
+        "id": "gr-kissamos-kayak",
+        "name": "Sea Kayak Kissamos",
+        "contact_page": "https://seakayakissamos.com/pricelist/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 80,
+        "currency": "EUR",
+        "unit": "person",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": {
+        "notice_hours": 24
+      },
+      "return_transfer": null,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Morning sea kayak tour",
+          "description": "Sea Kayak Kissamos supplies water, juice and a snack and takes photos on the morning tour. Make your own way to the meeting point. The morning tour uses paddles only.",
+          "ask": "Where do we launch if the wind changes, and should I add the introductory lesson?",
+          "country": "Greece",
+          "area": "Kissamos",
+          "activity_type": "Kayaking",
+          "url": "https://adventuresbooking.com/greece/#gr-kissamos-kayak"
+        },
+        "ru": {
+          "name": "Утренний маршрут на морских каяках",
+          "description": "На утреннем маршруте Sea Kayak Kissamos в цену входят вода, сок, батончик и фотографии. До места встречи нужно добраться самостоятельно. На этом маршруте идут без паруса.",
+          "ask": "Где будет старт при смене ветра и стоит ли мне взять вводное занятие?",
+          "country": "Греция",
+          "area": "Кисамос",
+          "activity_type": "Каякинг",
+          "url": "https://adventuresbooking.com/ru/greece/#gr-kissamos-kayak"
+        },
+        "de": {
+          "name": "Morgentour im Seekajak",
+          "description": "Bei der Morgentour von Sea Kayak Kissamos sind Wasser, Saft, ein Riegel und Fotos inbegriffen. Die Anfahrt organisiert man selbst. Auf dieser Tour paddelt man ohne Segel.",
+          "ask": "Wo starten wir bei einem Windwechsel und ist die Einführung für mich sinnvoll?",
+          "country": "Griechenland",
+          "area": "Kissamos",
+          "activity_type": "Kajaktouren",
+          "url": "https://adventuresbooking.com/de/greece/#gr-kissamos-kayak"
+        }
+      },
+      "source": {
+        "url": "https://seakayakissamos.com/pricelist/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "cancellation"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            35.75,
+            23.75
+          ],
+          "area_id": "kissamos",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=35.5006&lon=23.6503",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "4b7078075c35"
+    },
+    {
+      "id": "gr-plakias-dive",
+      "country": "GR",
+      "area_id": "plakias",
+      "category": "dive",
+      "route": "Plakias",
+      "time_zone": "Europe/Athens",
+      "provider": {
+        "id": "gr-plakias-dive",
+        "name": "Scuba Diving Crete",
+        "contact_page": "https://scubadivingcrete.com/en/diving/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 75,
+        "currency": "EUR",
+        "unit": "shore",
+        "qualifier": "listed"
+      },
+      "level": "certified",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "guided": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Guided shore dive for certified divers",
+          "description": "Bring your certification card and logbook. The guide picks the entry point in the morning based on your experience and the wind. The shore dive includes a full set of equipment.",
+          "ask": "How far will we carry our gear, and what is the entry like at the proposed site?",
+          "country": "Greece",
+          "area": "Plakias",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/greece/#gr-plakias-dive"
+        },
+        "ru": {
+          "name": "Погружение с берега для дайверов с сертификатом",
+          "description": "Возьмите сертификат и журнал погружений. Утром гид выберет место входа в воду с учётом вашего опыта и ветра. Полный комплект снаряжения входит в стоимость погружения с берега.",
+          "ask": "Как далеко придётся нести снаряжение и какой заход в воду на выбранном участке?",
+          "country": "Греция",
+          "area": "Плакиас",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/greece/#gr-plakias-dive"
+        },
+        "de": {
+          "name": "Geführter Landtauchgang für zertifizierte Taucher",
+          "description": "Brevet und Logbuch mitbringen. Der Guide wählt den Einstieg morgens je nach Wind und Taucherfahrung. Beim Landtauchgang ist die komplette Ausrüstung inbegriffen.",
+          "ask": "Wie weit tragen wir die Ausrüstung und wie ist der Einstieg am geplanten Tauchplatz?",
+          "country": "Griechenland",
+          "area": "Plakias",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/greece/#gr-plakias-dive"
+        }
+      },
+      "source": {
+        "url": "https://scubadivingcrete.com/en/diving/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "level",
+          "guided",
+          "equipment_included"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            35,
+            24.5
+          ],
+          "area_id": "plakias",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=35.1892&lon=24.3968",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "772a6d5967b7"
+    },
+    {
+      "id": "gr-rethymno-dive",
+      "country": "GR",
+      "area_id": "rethymno",
+      "category": "dive",
+      "route": "Rethymno",
+      "time_zone": "Europe/Athens",
+      "provider": {
+        "id": "gr-rethymno-dive",
+        "name": "Royal Blue Dive Center",
+        "contact_page": "https://www.royalbluedivecenter.com/price-royal-blue-padi-dive-center-rethymno-crete",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 90,
+        "currency": "EUR",
+        "unit": "dive",
+        "qualifier": "listed"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "First dive with Royal Blue",
+          "description": "The introductory dive includes equipment. A second dive on the same day costs €45 extra. The team gives its briefing in English or French and can arrange a pick-up in Rethymno.",
+          "ask": "Which coast will we dive on that day, and what would a pick-up from my hotel cost?",
+          "country": "Greece",
+          "area": "Rethymno",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/greece/#gr-rethymno-dive"
+        },
+        "ru": {
+          "name": "Первое погружение с Royal Blue",
+          "description": "В стоимость первого погружения входит снаряжение. Второе погружение в тот же день стоит ещё 45 €. Инструктаж проводят на английском или французском. В Ретимно можно договориться о трансфере.",
+          "ask": "На каком побережье пройдёт занятие в этот день и сколько стоит трансфер из моего отеля?",
+          "country": "Греция",
+          "area": "Ретимно",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/greece/#gr-rethymno-dive"
+        },
+        "de": {
+          "name": "Schnuppertauchen mit Royal Blue",
+          "description": "Die Ausrüstung ist beim Schnuppertauchen dabei. Ein zweiter Tauchgang am selben Tag kostet 45 € zusätzlich. Das Briefing findet auf Englisch oder Französisch statt. In Rethymno ist eine Abholung nach Absprache möglich.",
+          "ask": "An welcher Küste tauchen wir an diesem Tag und was kostet die Abholung am Hotel?",
+          "country": "Griechenland",
+          "area": "Rethymno",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/greece/#gr-rethymno-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.royalbluedivecenter.com/price-royal-blue-padi-dive-center-rethymno-crete",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "level",
+          "equipment_included"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            35.5,
+            24.5
+          ],
+          "area_id": "rethymno",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=35.3683&lon=24.4812",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "dd08c290636b"
+    },
+    {
+      "id": "gr-agia-pelagia-sup",
+      "country": "GR",
+      "area_id": "agia-pelagia",
+      "category": "sup",
+      "route": "Agia Pelagia",
+      "time_zone": "Europe/Athens",
+      "provider": {
+        "id": "gr-agia-pelagia-sup",
+        "name": "Bluewater Club",
+        "contact_page": "https://bluewaterclub.gr/boat/sup/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 60
+      },
+      "price": {
+        "amount": 20,
+        "currency": "EUR",
+        "unit": "rental_hour",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "other_rates": [
+        {
+          "minutes": 120,
+          "eur": 30,
+          "unit": "rental"
+        }
+      ],
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Paddleboard hire at Agia Pelagia Beach",
+          "description": "Bluewater Club lists two rental periods at the beach. One hour costs €20 and two hours cost €30 in total. Check the return point before paddling along the bay.",
+          "ask": "How far along the bay may I paddle, and do I need to choose the rental period before I start?",
+          "country": "Greece",
+          "area": "Agia Pelagia",
+          "activity_type": "Paddleboarding",
+          "url": "https://adventuresbooking.com/greece/#gr-agia-pelagia-sup"
+        },
+        "ru": {
+          "name": "Прокат SUP на пляже Агия-Пелагия",
+          "description": "На пляже у Bluewater Club можно взять доску на час за 20 € или на два часа за 30 €. Перед прогулкой вдоль бухты уточните, где вернуть доску.",
+          "ask": "До какой точки бухты можно доплыть и нужно ли сразу выбрать время проката?",
+          "country": "Греция",
+          "area": "Агия-Пелагия",
+          "activity_type": "SUP-прогулки",
+          "url": "https://adventuresbooking.com/ru/greece/#gr-agia-pelagia-sup"
+        },
+        "de": {
+          "name": "SUP-Verleih am Strand von Agia Pelagia",
+          "description": "Bluewater Club vermietet die Boards am Strand für 20 € pro Stunde oder für insgesamt 30 € für zwei Stunden. Vor der Tour durch die Bucht den Rückgabeort klären.",
+          "ask": "Wie weit darf ich in der Bucht paddeln und muss ich die Mietdauer vorab festlegen?",
+          "country": "Griechenland",
+          "area": "Agia Pelagia",
+          "activity_type": "Stand-up-Paddling",
+          "url": "https://adventuresbooking.com/de/greece/#gr-agia-pelagia-sup"
+        }
+      },
+      "source": {
+        "url": "https://bluewaterclub.gr/boat/sup/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration",
+          "other_rates"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            35.5,
+            25
+          ],
+          "area_id": "agia-pelagia",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=35.4064&lon=25.0182",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "5b1b2670cdce"
+    },
+    {
+      "id": "gr-ammoudara-sup",
+      "country": "GR",
+      "area_id": "ammoudara",
+      "category": "sup",
+      "route": "Ammoudara, Heraklion",
+      "time_zone": "Europe/Athens",
+      "provider": {
+        "id": "gr-ammoudara-sup",
+        "name": "H₂O Water Sports",
+        "contact_page": "https://www.h2owatersports.gr/sup",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 60
+      },
+      "price": {
+        "amount": 20,
+        "currency": "EUR",
+        "unit": "rental_hour",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "age_policy": {
+        "minimum_years": 15
+      },
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Solo paddleboard hire near Heraklion",
+          "description": "H₂O offers a one-hour rental for one rider over 14. The rate covers a life jacket, safety briefing, insurance and taxes. The station lists April to October as its opening season.",
+          "ask": "When is the water usually calmer here, and can two riders rent separate boards at the same time?",
+          "country": "Greece",
+          "area": "Ammoudara, Heraklion",
+          "activity_type": "Paddleboarding",
+          "url": "https://adventuresbooking.com/greece/#gr-ammoudara-sup"
+        },
+        "ru": {
+          "name": "Прокат одноместного SUP у Ираклиона",
+          "description": "Доску выдают на час одному участнику старше 14 лет. В тариф входят спасательный жилет, инструктаж, страховка и налоги. Станция H₂O указывает сезон с апреля по октябрь.",
+          "ask": "Когда здесь обычно спокойнее вода и можно ли взять две отдельные доски на один час?",
+          "country": "Греция",
+          "area": "Амудара, Ираклион",
+          "activity_type": "SUP-прогулки",
+          "url": "https://adventuresbooking.com/ru/greece/#gr-ammoudara-sup"
+        },
+        "de": {
+          "name": "SUP für eine Person bei Heraklion",
+          "description": "H₂O vermietet das Board für eine Stunde an eine Person über 14 Jahre. Schwimmweste, Einweisung, Versicherung und Steuern sind inbegriffen. Die Station gibt April bis Oktober als Saison an.",
+          "ask": "Wann ist das Wasser hier meist ruhiger und sind zwei Boards zur gleichen Zeit verfügbar?",
+          "country": "Griechenland",
+          "area": "Ammoudara, Heraklion",
+          "activity_type": "Stand-up-Paddling",
+          "url": "https://adventuresbooking.com/de/greece/#gr-ammoudara-sup"
+        }
+      },
+      "source": {
+        "url": "https://www.h2owatersports.gr/sup",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration",
+          "age_policy",
+          "season"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            35.5,
+            25
+          ],
+          "area_id": "ammoudara",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=35.338&lon=25.073",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "9e011e4bbe43"
+    },
+    {
+      "id": "gr-hersonissos-dive",
+      "country": "GR",
+      "area_id": "hersonissos",
+      "category": "dive",
+      "route": "Hersonissos",
+      "time_zone": "Europe/Athens",
+      "provider": {
+        "id": "gr-hersonissos-dive",
+        "name": "Scubakreta",
+        "contact_page": "https://www.scubakreta.com/service-page/one-morning-dive-incl-equipment-1",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 120
+      },
+      "price": {
+        "amount": 75,
+        "currency": "EUR",
+        "unit": "dive",
+        "qualifier": "listed"
+      },
+      "level": "certified",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": {
+        "notice_hours": 24,
+        "no_show_full_charge": true
+      },
+      "return_transfer": null,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Morning boat dive from Nana Golden Beach",
+          "description": "Allow two hours. For a boat dive you need at least one dive within the past 12 months. Gear is included except for the dive computer. If the team chooses Octopus Garden from shore, the rate is €65.",
+          "ask": "Will the boat go out on my date, and can I rent a computer separately?",
+          "country": "Greece",
+          "area": "Hersonissos",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/greece/#gr-hersonissos-dive"
+        },
+        "ru": {
+          "name": "Утреннее погружение с лодки у Нана-Голден-Бич",
+          "description": "Запланируйте два часа. Для выхода на лодке нужен опыт хотя бы одного погружения за последние 12 месяцев. Снаряжение включено, кроме дайв-компьютера. Если выберут вход с берега у Octopus Garden, цена составит 65 €.",
+          "ask": "Состоится ли выход на лодке в выбранный день и можно ли отдельно арендовать компьютер?",
+          "country": "Греция",
+          "area": "Херсониссос",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/greece/#gr-hersonissos-dive"
+        },
+        "de": {
+          "name": "Bootstauchgang am Morgen ab Nana Golden Beach",
+          "description": "Zwei Stunden einplanen. Für die Bootstour muss der letzte Tauchgang höchstens zwölf Monate zurückliegen. Die Ausrüstung ist bis auf den Tauchcomputer inklusive. Beim Landtauchgang im Octopus Garden gilt ein Preis von 65 €.",
+          "ask": "Fährt das Boot an meinem Termin und kann ich einen Tauchcomputer dazumieten?",
+          "country": "Griechenland",
+          "area": "Hersonissos",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/greece/#gr-hersonissos-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.scubakreta.com/service-page/one-morning-dive-incl-equipment-1",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration",
+          "level",
+          "cancellation"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            35.5,
+            25.5
+          ],
+          "area_id": "hersonissos",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=35.306&lon=25.42",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "47c45569fdc8"
+    },
+    {
+      "id": "gr-elounda-dive",
+      "country": "GR",
+      "area_id": "elounda",
+      "category": "dive",
+      "route": "Elounda",
+      "time_zone": "Europe/Athens",
+      "provider": {
+        "id": "gr-elounda-dive",
+        "name": "Blue Dolphin Diving Center",
+        "contact_page": "https://dive-bluedolphin.com/contact/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 89,
+        "currency": "EUR",
+        "unit": "dive",
+        "qualifier": "listed"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "First sea dive at Elounda Village",
+          "description": "Blue Dolphin is based at Aquila Elounda Village. The centre lists €89 for the first sea dive and €69 for a further dive. Ask about access to the resort if you are staying elsewhere.",
+          "ask": "Where does the practice session take place, and which equipment is covered by the introductory price?",
+          "country": "Greece",
+          "area": "Elounda",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/greece/#gr-elounda-dive"
+        },
+        "ru": {
+          "name": "Первое погружение в море у Элунда-Виллидж",
+          "description": "Центр Blue Dolphin находится в отеле Aquila Elounda Village. Первое погружение в море стоит 89 €, дополнительное — 69 €. Если вы живёте в другом отеле, заранее уточните, как пройти к центру.",
+          "ask": "Где проходит тренировка и какое снаряжение входит в стоимость первого погружения?",
+          "country": "Греция",
+          "area": "Элунда",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/greece/#gr-elounda-dive"
+        },
+        "de": {
+          "name": "Erster Tauchgang im Meer bei Elounda Village",
+          "description": "Blue Dolphin hat seine Basis im Aquila Elounda Village. Der erste Tauchgang im Meer kostet 89 €, ein weiterer 69 €. Externe Gäste sollten den Zugang zur Anlage vorab klären.",
+          "ask": "Wo üben wir vor dem Tauchgang und welche Ausrüstung ist im Einstiegspreis enthalten?",
+          "country": "Griechenland",
+          "area": "Elounda",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/greece/#gr-elounda-dive"
+        }
+      },
+      "source": {
+        "url": "https://dive-bluedolphin.com/fr/meilleurs-prix-pour-la-plongee-en-crete/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "level"
+        ],
+        "field_urls": {
+          "channels": "https://dive-bluedolphin.com/contact/",
+          "contact_page": "https://dive-bluedolphin.com/contact/"
+        }
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            35.25,
+            25.75
+          ],
+          "area_id": "elounda",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=35.2625&lon=25.7215",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "558641f35476"
+    },
+    {
+      "id": "gr-elafonisi-sup",
+      "country": "GR",
+      "area_id": "elafonisi",
+      "category": "sup",
+      "route": "Elafonisi",
+      "time_zone": "Europe/Athens",
+      "provider": {
+        "id": "gr-elafonisi-sup",
+        "name": "The Wind Tribe",
+        "contact_page": "https://thewind-tribe.com/sup-and-canoe/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-27",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 60
+      },
+      "price": {
+        "amount": 20,
+        "currency": "EUR",
+        "unit": "rental_hour",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "other_rates": [
+        {
+          "minutes": 120,
+          "eur": 35,
+          "unit": "rental"
+        },
+        {
+          "minutes": 180,
+          "eur": 50,
+          "unit": "rental"
+        }
+      ],
+      "price_checked": "2026-12-27",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Paddleboard hire by the lagoon",
+          "description": "The Wind Tribe offers boards for independent paddling, including for first-time riders. A board costs €20 for one hour, €35 for two or €50 for three. Ask the team to mark the permitted area on a map.",
+          "ask": "Which side of the lagoon can we start from today, and is a short introduction included?",
+          "country": "Greece",
+          "area": "Elafonisi",
+          "activity_type": "Paddleboarding",
+          "url": "https://adventuresbooking.com/greece/#gr-elafonisi-sup"
+        },
+        "ru": {
+          "name": "Прокат SUP у лагуны Элафониси",
+          "description": "The Wind Tribe выдаёт доски для самостоятельной прогулки, в том числе новичкам. Час проката стоит 20 €, два часа — 35 €, три — 50 €. Попросите показать на карте, где разрешено кататься.",
+          "ask": "С какой стороны лагуны сегодня можно стартовать и входит ли в цену короткий инструктаж?",
+          "country": "Греция",
+          "area": "Элафониси",
+          "activity_type": "SUP-прогулки",
+          "url": "https://adventuresbooking.com/ru/greece/#gr-elafonisi-sup"
+        },
+        "de": {
+          "name": "SUP-Verleih an der Lagune",
+          "description": "Bei The Wind Tribe können auch Anfänger ein Board für eine eigene Tour mieten. Eine Stunde kostet 20 €, zwei kosten 35 € und drei 50 €. Lass dir das erlaubte Gebiet auf der Karte zeigen.",
+          "ask": "Auf welcher Seite der Lagune können wir heute starten und ist eine kurze Einweisung dabei?",
+          "country": "Griechenland",
+          "area": "Elafonisi",
+          "activity_type": "Stand-up-Paddling",
+          "url": "https://adventuresbooking.com/de/greece/#gr-elafonisi-sup"
+        }
+      },
+      "source": {
+        "url": "https://thewind-tribe.com/sup-and-canoe/",
+        "checked": "2026-12-27",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration",
+          "other_rates"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            35.25,
+            23.5
+          ],
+          "area_id": "elafonisi",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=35.2706&lon=23.5429",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2026-12-27",
+      "revision": "22a04f4751d2"
     }
   ]
 }

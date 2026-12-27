@@ -47,6 +47,9 @@
 - [Morocco (de)](https://adventuresbooking.com/de/morocco/)
 - [Indonesia (en)](https://adventuresbooking.com/indonesia/)
 - [Indonesia (ru)](https://adventuresbooking.com/ru/indonesia/)
+- [Greece (en)](https://adventuresbooking.com/greece/)
+- [Greece (ru)](https://adventuresbooking.com/ru/greece/)
+- [Greece (de)](https://adventuresbooking.com/de/greece/)
 
 ## Planning data
 - [Activity ideas and questions](https://adventuresbooking.com/activities.json): Read-only editorial content.

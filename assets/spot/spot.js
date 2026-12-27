@@ -32,10 +32,12 @@ const duration=r=>{
 }
 function price(r){
  const p=r.price
+ if(r.price_review?.status==='conflict')return t('Цена уточняется','Price under review')
  if(!p)return t('Цена по запросу','Ask for a price')
- return (p.qualifier==='from'||r.id==='cr-tamarindo-family'?t('от ','from '):'')+money(p.amount,p.currency)+(r.priceUnit?' '+r.priceUnit:'')+(p.tariff_year?' · '+p.tariff_year:'')
+ return (p.qualifier==='from'||r.id==='cr-tamarindo-family'?t('от ','from '):'≈ ')+money(p.amount,p.currency)+(r.priceUnit?' '+r.priceUnit:'')+(p.tariff_year?' · '+p.tariff_year:'')
 }
 function estimate(r,n,ages,minutes){
+ if(!r.price)return null
  if(r.id==='cr-samara-cr-surf')return money(n*(n===1?40000:n===2?35000:30000),'CRC')
  if(r.id==='pt-albufeira-sup')return money(n*35,'EUR')
  if(r.id==='id-gili-trawangan-dive')return money(n*1350000,'IDR')
@@ -114,8 +116,8 @@ function content(r){
  factual(t('Где встречаемся','Meeting point'),r.location)+
  factual(t('Сбор и выход','Meet and depart'),r.meet&&r.starts.map(v=>r.meet[v]+' → '+v).join('  ·  '))+
  factual(t('Включено','Included'),r.includes||(r.equipment_included?t('Снаряжение','Equipment'):null))+
- factual(t('Стоимость','Pricing'),r.tariff||(r.price?price(r):''))+
- (r.priceSource?'<div class="sp-fact"><dt>'+t('Цена проверена','Price checked')+'</dt><dd>'+ext(r.priceSource,dateLabel(r.priceChecked))+'</dd></div>':'')+
+ factual(t('Стоимость','Pricing'),r.tariff||(r.price||r.price_review?price(r):''))+
+ (r.priceSource?'<div class="sp-fact"><dt>'+t('Цена записана','Price recorded')+'</dt><dd>'+ext(r.priceSource,dateLabel(r.priceChecked))+'</dd></div>':'')+
  factual(t('Участники','Participants'),age)+
  factual(t('Обратите внимание','Good to know'),r.prep)+
  factual(t('Языки','Languages'),langs&&langs+(r.language_scope==='staff_only'?t(' (сотрудники)',' (staff)'):''))+
@@ -123,7 +125,7 @@ function content(r){
  factual(t('Уточнить','Check with the operator'),unknown.join(', '))+'</dl><div class="sp-sea"></div>')+
  (r.review?block(t('Что отмечают гости','Guest impressions'),'<div class="sp-voice"><p>'+h(r.review)+'</p><small>'+t('По отзывам на сайте оператора. Даты не указаны. Мы не проверяли факт посещения. ','Based on undated testimonials selected by the operator. Visits have not been verified. ')+ext(r.urls[0],t('Отзывы','Read reviews'))+'</small></div>'):'')+
  (r.marine?'<div class="sp-provider">'+ext('/'+(ru?'ru/':'')+'compare/?activity='+r.category+'&month=next&country='+r.country+'&area='+r.area_id,t('Прогноз волн и ветра','Wave and wind forecast'))+'</div>':'')+
- block(t('Что стоит спросить','A question to consider'),'<p>'+h(p.ask)+'</p><div class="sp-provider"><strong>'+h(r.provider.name)+'</strong>'+ext(r.provider.contact_page,t('Сайт оператора','Operator website'))+'</div><p class="sp-note">'+t('Сверено с сайтом ','Checked on ')+dateLabel(r.checked)+' · '+r.urls.map((u,i)=>ext(u,t('Источник','Source')+(r.urls.length>1?' '+(i+1):''))).join(' · ')+'</p>')+
+ block(t('Что стоит спросить','A question to consider'),'<p>'+h(p.ask)+'</p><div class="sp-provider"><strong>'+h(r.provider.name)+'</strong>'+ext(r.provider.contact_page,t('Сайт оператора','Operator website'))+'</div><p class="sp-note">'+t('Данные карточки на ','Card details as of ')+dateLabel(r.checked)+' · '+r.urls.map((u,i)=>ext(u,t('Источник','Source')+(r.urls.length>1?' '+(i+1):''))).join(' · ')+'</p>')+
  '</div>'
 }
 function show(r){

@@ -11,7 +11,18 @@ const el=(tag,cls,label)=>{
  if(label!=null)node.textContent=label
  return node
 }
+const groupsBySport=[
+ {color:'#2454c6',types:['boat','yacht'],names:['Boats & yachts','Катера и яхты','Boote & Yachten','قوارب ويخوت']},
+ {color:'#008c92',types:['dive','snorkel'],names:['Diving & snorkeling','Дайвинг и снорклинг','Tauchen & Schnorcheln','غوص وغطس']},
+ {color:'#f5ab12',types:['surf','kite','windsurf','wingfoil','sup'],names:['Board sports','На доске','Boardsport','رياضات الألواح']},
+ {color:'#388935',types:['canoe','kayak'],names:['Kayaks & canoes','Каяки и каноэ','Kajaks & Kanus','كاياك وكانو']},
+ {color:'#43bcff',types:['paraglide'],names:['Paragliding','Парапланы','Gleitschirmfliegen','طيران شراعي']}
+]
+const colorGroup=new Map(groupsBySport.flatMap(group=>group.types.map(type=>[type,group])))
+const key=el('div','atlas-key')
+get('controls').after(key)
 const strings={
+ countryCount:['Countries','Стран','Länder','البلدان'],
  subtitle:['Outdoor activity map','Карта занятий','Karte der Aktivitäten','خريطة الأنشطة'],
  country:['Country','Страна','Land','البلد'],all:['All countries','Все страны','Alle Länder','كل البلدان'],
  activity:['Activity type','Вид занятия','Aktivität','النشاط'],any:['All activities','Все занятия','Alle Aktivitäten','كل الأنشطة'],
@@ -66,6 +77,12 @@ const optionList=(select,data,title)=>{
  select.value=value
 }
 function translate(){
+ key.replaceChildren(...groupsBySport.filter(group=>group.types.some(type=>categories[type])).map(group=>{
+  const label=el('span','',loc(group.names))
+  label.style.setProperty('--swatch',group.color)
+  label.title=group.types.filter(type=>categories[type]).map(type=>loc(categories[type])).join(' · ')
+  return label
+ }))
  root.lang=lang
  root.dir=lang==='ar'?'rtl':'ltr'
  root.setAttribute('aria-label',t('map'))
@@ -106,7 +123,30 @@ function selectPlace(p,fromPin=false){
   if(!fromPin)stage.scrollIntoView({behavior:reduced.matches?'instant':'smooth',block:'start'})
  }
 }
-function showMarker(node,count,type){
+function showMarker(node,rows){
+ const count=rows.length,type=rows[0].type
+ const totals=new Map()
+ for(const row of rows){
+  const group=colorGroup.get(row.type)
+  totals.set(group,(totals.get(group)||0)+1)
+ }
+ let end=0
+ const bands=[],summary=[]
+ for(const group of [...groupsBySport,undefined]){
+  const n=totals.get(group)
+  if(!n)continue
+  const start=end
+  end+=n
+  bands.push((group?.color||'#64748b')+' '+100*start/count+'% '+100*end/count+'%')
+  summary.push((group?loc(group.names):t('trips'))+' '+n)
+ }
+ const ring='conic-gradient('+bands.join(',')+')'
+ if(node.dataset.ring!==ring){
+  node.style.setProperty('--ring',ring)
+  node.dataset.ring=ring
+ }
+ node.dataset.summary=summary.join(' · ')
+
  const symbol=count===1?type:''
  if(node.dataset.count===String(count)&&node.dataset.symbol===symbol)return
  node.dataset.count=count
@@ -142,7 +182,7 @@ function renderSide(){
     const text=el('div')
     text.append(el('strong','',displayName(p)),el('small','',[...new Set(p.rows.map(a=>loc(categories[a.type])))].join(' · ')))
     const badge=el('span','badge')
-    showMarker(badge,p.rows.length,p.rows[0].type)
+    showMarker(badge,p.rows)
     row.append(text,badge)
     row.onclick=()=>selectPlace(p)
     results.append(row)
@@ -181,7 +221,7 @@ const clamp=(v,lo,hi)=>Math.max(lo,Math.min(v,hi))
 const xy=p=>[(p.lon+180)/360,(1-Math.asinh(Math.tan(p.lat*Math.PI/180))/Math.PI)/2]
 const coords=(x,y)=>[x*360-180,Math.atan(Math.sinh(Math.PI*(1-2*y)))*180/Math.PI]
 function setCamera(x,y,z,animate=true){
- const zoom=clamp(z,0,zoomLimit)
+ const zoom=clamp(z,-1,zoomLimit)
  x=clamp(x,0,1);y=clamp(y,0,1)
  if(active){
   const options={center:coords(x,y),zoom}
@@ -206,17 +246,15 @@ function focusOn(list,maxZoom=9.7,animate=true){
   const [x,y]=xy(p)
   west=Math.min(west,x);east=Math.max(east,x);north=Math.min(north,y);south=Math.max(south,y)
  }
- const span=Math.min(Math.max(100,width-(width<360?120:150))/(east-west||1e-8),Math.max(90,height-170)/(south-north||1e-8))
- const z=Math.min(maxZoom,Math.log2(span/512)-(width>640 ? .24 : 0))
+ const overview=maxZoom===2.4
+ const pad=overview?clamp(width*.08,30,85):width<360?60:75
+ const span=Math.min(Math.max(100,width-2*pad)/(east-west||1e-8),Math.max(90,height-170)/(south-north||1e-8))
+ const z=Math.min(maxZoom,Math.log2(span/512)-(width>640&&!overview ? .24 : 0))
  setCamera((west+east)/2,(north+south)/2,z,animate)
 }
 function orient(animate=true){
- // Open on the region that received the newest entry. The list always includes all matching places.
- if(!country.value&&!kind.value&&!query.value.trim()&&points.length){
-  // Resolve same-day ties by publication order, independently of the UI language.
-  const key=areas[trips.find(a=>a.added===latest).area].country
-  focusOn(points.filter(p=>p.country===key),9,animate)
- }else focusOn(points,10,animate)
+ const world=!country.value&&!kind.value&&!query.value.trim()
+ focusOn(points,world?2.4:10,animate)
 }
 function drawLand(){
  if(!camera||stage.classList.contains('live'))return
@@ -239,25 +277,59 @@ function drawLand(){
  }
  ctx.fill();ctx.stroke()
 }
+function countryLabel(n){
+ if(lang==='ru'){
+  const form=new Intl.PluralRules('ru').select(n)
+  return n+' '+(form==='one'?'страна':form==='few'?'страны':'стран')
+ }
+ if(lang==='ar')return n===2?'بلدان':t('countryCount')+' · '+n
+ return n+' '+t('countryCount')
+}
 function renderPins(){
  if(!camera)return
  const scale=512*2**camera.z
  const clusters=[],cells=new Map()
- for(const p of points){
-  const [mx,my]=xy(p)
+ // At world scale a country's total must not depend on the language or the newest listing.
+ const overview=camera.z<=2.4 && points.length>1
+ const spread=overview && scale>1100
+ const groups=new Map()
+ for(const point of points){
+  const key=overview?point.country:point.id
+  if(!groups.has(key))groups.set(key,[])
+  groups.get(key).push(point)
+ }
+ for(const keyName of [...groups.keys()].sort()){
+  const members=groups.get(keyName)
+  const [mx,my]=members.reduce(([x,y],p)=>{
+   const [px,py]=xy(p)
+   return [x+px/members.length,y+py/members.length]
+  },[0,0])
   const x=(mx-camera.x)*scale+width/2,y=(my-camera.y)*scale+height/2
   if(x < -18||x>width+18||y< -18||y>height+18)continue
   const i=Math.floor(x/40),j=Math.floor(y/40)
   let near
   for(let u=i-1;u<=i+1&&!near;u++)for(let v=j-1;v<=j+1&&!near;v++){
-   near=cells.get(u+':'+v)?.find(c=>Math.hypot(x-c.x,y-c.y)<40)
+   near=cells.get(u+':'+v)?.find(c=>Math.hypot(x-c.x,y-c.y)<(spread?16:40))
   }
-  if(near){near.list.push(p);continue}
-  const cluster={x,y,list:[p]}
+  if(near){near.list.push(...members);continue}
+  const cluster={x,y,list:[...members]}
   const key=i+':'+j
   if(!cells.has(key))cells.set(key,[])
   cells.get(key).push(cluster)
   clusters.push(cluster)
+ }
+ // At regional overview scales keep neighboring country totals legible.
+ if(spread){
+  for(let pass=0;pass<6;pass++)for(let i=0;i<clusters.length;i++){
+   const a=clusters[i]
+   for(const b of clusters.slice(i+1)){
+    const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)
+    if(d>=43||!d)continue
+    const delta=(43-d)/(2*d)
+    a.x-=dx*delta;a.y-=dy*delta
+    b.x+=dx*delta;b.y+=dy*delta
+   }
+  }
  }
  const keep=new Set()
  const captions=[]
@@ -274,17 +346,26 @@ function renderPins(){
   }
   keep.add(id)
   const first=list[0],n=list.reduce((s,p)=>s+p.rows.length,0)
-  const name=list.length===1?displayName(first):list.every(p=>p.country===first.country)?loc(countries[first.country]):list.length+' '+t('places')
+  const countCountries=new Set(list.map(p=>p.country)).size
+  const name=countCountries>1?countryLabel(countCountries):
+   list.length===1&&(!overview||points.length===1)?displayName(first):loc(countries[first.country])
   pin.style.transform=`translate(${x}px,${y}px)`
   pin.style.setProperty('--size',Math.max(String(n).length*10+12,width<420?34:38)+'px')
-  pin.classList.toggle('above',list.length===1&&clusters.some(c=>c.y>y&&c.y-y<68&&Math.abs(c.x-x)<64))
-  pin.classList.toggle('dense',captions.some(c=>Math.abs(x-c.x)<85&&Math.abs(y-c.y)<25))
-  if(!pin.classList.contains('dense'))captions.push({x,y})
-  const label=name+' · '+(n===1?loc(categories[first.rows[0].type]):t('trips')+' '+n)
+  const half=Math.min(100,name.length*3.9+7)
+  const cx=clamp(x,half+3,width-half-3)
+  pin.style.setProperty('--shift',(cx-x)+'px')
+  const free=cy=>cy>12&&cy<height-12&&
+   !clusters.some(c=>Math.abs(cx-c.x)<half+21&&Math.abs(cy-c.y)<32)&&
+   !captions.some(c=>Math.abs(cx-c.x)<half+c.half+3&&Math.abs(cy-c.y)<24)
+  const cy=free(y+35)?y+35:free(y-35)?y-35:null
+  pin.classList.toggle('above',cy!==null&&cy<y)
+  pin.classList.toggle('dense',cy===null)
+  if(cy!==null)captions.push({x:cx,y:cy,half})
+  showMarker(pin.firstChild,list.flatMap(p=>p.rows))
+  const label=name+' · '+(n===1?loc(categories[first.rows[0].type]):t('trips')+' '+n+' · '+pin.firstChild.dataset.summary)
   pin.setAttribute('aria-label',label)
   pin.title=label
   pin.setAttribute('aria-pressed',String(list.some(p=>p.id===selected)))
-  showMarker(pin.firstChild,n,first.rows[0].type)
   if(pin.lastChild.textContent!==name)pin.lastChild.textContent=name
   pin.onclick=()=>{
    if(list.length===1){selectPlace(first,true);return}
@@ -338,7 +419,7 @@ function liveMap(){
   gl=new maplibregl.Map({
    container:get('base'),style:'https://tiles.openfreemap.org/styles/bright',center:coords(camera.x,camera.y),zoom:camera.z,
    renderWorldCopies:false,attributionControl:false,dragRotate:false,touchPitch:false,
-   pitchWithRotate:false,maxPitch:0,minZoom:0,maxZoom:zoomLimit,refreshExpiredTiles:true
+   pitchWithRotate:false,maxPitch:0,minZoom:-1,maxZoom:zoomLimit,refreshExpiredTiles:true
   })
   gl.touchZoomRotate.disableRotation()
   gl.on('style.load',()=>{
@@ -383,7 +464,7 @@ get('out').onclick=()=>zoomBy(-1)
 get('world').onclick=()=>{
  clearTimeout(timer)
  selected=null;view='places';country.value='';kind.value='';query.value=''
- normalize();renderSide();focusOn(points,2.4)
+ update()
 }
 function update(){
  clearTimeout(timer)

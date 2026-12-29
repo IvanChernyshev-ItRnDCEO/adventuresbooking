@@ -127,7 +127,15 @@ def save_cycle(dest,run,areas):
  data={'schema':'ab.gfswave.v1','source':'NOAA GFS Wave 0.25','run':iso(run),'retrieved':iso(dt.datetime.now(utc)),
        'hours':hours,'fields':['wave_m','period_s','wave_from_deg','wind_kmh','wind_from_deg'],
        'files':[source(run,h) for h in hours],'areas':areas}
- body=json.dumps(data,allow_nan=False,separators=(',',':'))+'\n'
+ # Whole values such as 12.0 need no fractional part in JSON. Preserve
+ # every field and the precision of fractional samples on the wire.
+ def compact(value):
+  if isinstance(value,dict):return {k:compact(v) for k,v in value.items()}
+  if isinstance(value,list):return [compact(v) for v in value]
+  if isinstance(value,float) and value.is_integer():return int(value)
+  return value
+ body=json.dumps(compact(data),allow_nan=False,separators=(',',':'))+'\n'
+ assert json.loads(body)==data
  staging=dest.with_suffix('.tmp')
  staging.write_text(body)
  staging.replace(dest)

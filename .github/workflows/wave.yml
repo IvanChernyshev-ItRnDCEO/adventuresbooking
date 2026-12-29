@@ -5,6 +5,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+env:
+  # Used by the collector, publisher and the static comparison page build.
+  MAX_FORECAST_BYTES: '4000000'
 concurrency:
   group: marine-forecast
   cancel-in-progress: false
@@ -15,7 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 14
     outputs:
-      forecast: ${{ steps.collect.outputs.forecast }}
+      artifact: ${{ steps.collect.outputs.artifact }}
+      checksum: ${{ steps.collect.outputs.checksum }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -37,14 +41,28 @@ jobs:
           if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then prior=''; fi
           "$RUNNER_TEMP/waves/bin/python" -B .github/marine/collect.py forecast.json $prior
           if [[ -s forecast.json ]]; then
-            # Compress only the transfer between jobs. The public file stays plain JSON.
-            payload=$(gzip -nc forecast.json | base64 -w0)
-            test "${#payload}" -le 120000
-            echo "forecast=$payload" >> "$GITHUB_OUTPUT"
+            bytes=$(wc -c < forecast.json)
+            echo "Forecast uses $bytes of $MAX_FORECAST_BYTES bytes"
+            if (( bytes > MAX_FORECAST_BYTES )); then
+              echo "::error::Forecast exceeds size limit. Keeping the last published forecast."
+              exit 1
+            elif (( bytes * 4 >= MAX_FORECAST_BYTES * 3 )); then
+              echo "::warning::Marine forecast uses at least 75% of the size limit."
+            fi
+            echo "artifact=forecast-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
+            echo "checksum=$(sha256sum forecast.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
           fi
+      - name: Transfer the validated file to the publisher
+        if: steps.collect.outputs.artifact != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ steps.collect.outputs.artifact }}
+          path: forecast.json
+          retention-days: 1
+          if-no-files-found: error
   publish:
     needs: collect
-    if: needs.collect.outputs.forecast != '' && github.ref == 'refs/heads/main'
+    if: needs.collect.outputs.artifact != '' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 3
     permissions:
@@ -53,19 +71,26 @@ jobs:
       - uses: actions/checkout@v6
         with:
           ref: marine
+      - name: Retrieve this run's forecast outside the checkout
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: ${{ needs.collect.outputs.artifact }}
+          path: ${{ runner.temp }}/marine
       - name: Publish only complete, current forecasts to the data branch
         env:
-          FORECAST_B64: ${{ needs.collect.outputs.forecast }}
+          FORECAST_SHA256: ${{ needs.collect.outputs.checksum }}
         shell: bash
         run: |
           set -euo pipefail
           python3 - <<'PY'
-          import base64, datetime as dt, gzip, io, json, os, pathlib
+          import datetime as dt, hashlib, json, os, pathlib
           dest=pathlib.Path('forecast.json')
-          compressed=base64.b64decode(os.environ['FORECAST_B64'],validate=True)
-          with gzip.GzipFile(fileobj=io.BytesIO(compressed)) as stream:
-              new=stream.read(200001)
-          assert len(new)<=200000
+          source=pathlib.Path(os.environ['RUNNER_TEMP'])/'marine'/'forecast.json'
+          limit=int(os.environ['MAX_FORECAST_BYTES'])
+          with source.open('rb') as stream:
+              new=stream.read(limit+1)
+          if not 0<len(new)<=limit or hashlib.sha256(new).hexdigest()!=os.environ['FORECAST_SHA256']:
+              raise ValueError('Forecast length or checksum mismatch')
           data=json.loads(new)
           prev=json.loads(dest.read_bytes())
           run=dt.datetime.fromisoformat(data['run'].replace('Z','+00:00'))

@@ -121,7 +121,7 @@
  if(live&&grade!=='poor')warn('localOnly',0)
  if(profile.family)reasons.push('familyOnly')
  return finish()
-};(function initComparison(compare,marineView){
+};(function initComparison(compare,marineView,maxForecastBytes){
  const $=s=>document.querySelector(s)
  const data=JSON.parse($('#compare-data').textContent)
  const {t,months}=data
@@ -165,6 +165,24 @@
    if(changed)paint()
    else status()
  }
+ // Count decoded bytes as they arrive. Content-Length may be compressed or absent.
+ async function readForecast(response){
+   const reader=response.body.getReader()
+   const decoder=new TextDecoder('utf-8',{fatal:true})
+   let total=0,text=''
+   try{
+     while(true){
+       const {done,value}=await reader.read()
+       if(done)return text+decoder.decode()
+       total+=value.byteLength
+       if(total>maxForecastBytes){
+         await reader.cancel()
+         throw Error('size')
+       }
+       text+=decoder.decode(value,{stream:true})
+     }
+   }finally{reader.releaseLock()}
+ }
  async function refresh(){
    if(busy||!model?.marine)return
    busy=true
@@ -174,8 +192,7 @@
    try{
     const response=await fetch(endpoint,{cache:'no-cache',credentials:'omit',referrerPolicy:'no-referrer',signal:controller.signal})
     if(!response.ok)throw Error('forecast')
-    const body=await response.text()
-    if(body.length>200000)throw Error('size')
+    const body=await readForecast(response)
     const candidate=JSON.parse(body)
     const state=marineView(candidate,data.areas)
     if(state.status!=='ready'){
@@ -457,4 +474,4 @@
  if(!Object.keys(points).length)return error('offline')
  return {status:'ready',run:feed.run,retrieved:feed.retrieved,asOf:new Date(now).toISOString(),
   expires:new Date(run+15*H).toISOString(),points}
-})})()
+},4000000)})()

@@ -3165,7 +3165,7 @@
         "amount": 34,
         "currency": "EUR",
         "qualifier": "from",
-        "unit": null
+        "unit": "adult"
       },
       "level": null,
       "languages": [
@@ -3180,11 +3180,11 @@
       "return_transfer": false,
       "price_review": {
         "status": "indicative",
-        "method": "legacy",
-        "observed_on": "2026-12-21",
-        "recheck_on": "2027-01-20"
+        "method": "provider_page",
+        "observed_on": "2026-12-29",
+        "recheck_on": "2027-01-28"
       },
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-29",
       "availability": "unknown",
       "dates": null,
       "booking_status": "not_requested",
@@ -3403,7 +3403,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-21",
-      "revision": "402f2138340d"
+      "revision": "5f83053ff1ef"
     },
     {
       "id": "tr-antalya-sunrise",
@@ -3933,7 +3933,7 @@
         "amount": 40,
         "currency": "EUR",
         "qualifier": "from",
-        "unit": null
+        "unit": "tour"
       },
       "level": null,
       "languages": null,
@@ -3946,11 +3946,11 @@
       "return_transfer": null,
       "price_review": {
         "status": "indicative",
-        "method": "legacy",
-        "observed_on": "2026-12-21",
-        "recheck_on": "2027-01-20"
+        "method": "provider_page",
+        "observed_on": "2026-12-29",
+        "recheck_on": "2027-01-28"
       },
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-29",
       "availability": "unknown",
       "dates": null,
       "booking_status": "not_requested",
@@ -4044,7 +4044,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-21",
-      "revision": "3277774531a7"
+      "revision": "7e3aa041a383"
     },
     {
       "id": "tr-oludeniz-tandem",
@@ -4670,11 +4670,11 @@
       "return_transfer": null,
       "price_review": {
         "status": "indicative",
-        "method": "legacy",
-        "observed_on": "2026-12-23",
-        "recheck_on": "2027-01-22"
+        "method": "provider_page",
+        "observed_on": "2026-12-29",
+        "recheck_on": "2027-01-28"
       },
-      "price_checked": "2026-12-23",
+      "price_checked": "2026-12-29",
       "availability": "unknown",
       "dates": null,
       "booking_status": "not_requested",
@@ -4768,7 +4768,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-23",
-      "revision": "3f382c027b39"
+      "revision": "35ea6961eef8"
     },
     {
       "id": "tr-kas-open-water",
@@ -4951,11 +4951,11 @@
       "return_transfer": null,
       "price_review": {
         "status": "indicative",
-        "method": "legacy",
-        "observed_on": "2026-12-21",
-        "recheck_on": "2027-01-20"
+        "method": "provider_page",
+        "observed_on": "2026-12-29",
+        "recheck_on": "2027-01-28"
       },
-      "price_checked": "2026-12-21",
+      "price_checked": "2026-12-29",
       "availability": "unknown",
       "dates": null,
       "booking_status": "not_requested",
@@ -5032,7 +5032,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-21",
-      "revision": "47981b9d6ee4"
+      "revision": "a56f98823ba6"
     },
     {
       "id": "cr-tamarindo-surf-every-day",
@@ -11911,11 +11911,11 @@
       ],
       "price_review": {
         "status": "indicative",
-        "method": "legacy",
-        "observed_on": "2026-12-26",
-        "recheck_on": "2027-01-25"
+        "method": "provider_page",
+        "observed_on": "2026-12-29",
+        "recheck_on": "2027-01-28"
       },
-      "price_checked": "2026-12-26",
+      "price_checked": "2026-12-29",
       "availability": "unknown",
       "dates": null,
       "booking_status": "not_requested",
@@ -12115,7 +12115,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-26",
-      "revision": "b807c44b9430"
+      "revision": "85e91338380d"
     },
     {
       "id": "mu-le-morne-windsurf",
@@ -12383,11 +12383,11 @@
       "max_group_size": 1,
       "price_review": {
         "status": "indicative",
-        "method": "legacy",
-        "observed_on": "2026-12-26",
-        "recheck_on": "2027-01-25"
+        "method": "provider_page",
+        "observed_on": "2026-12-29",
+        "recheck_on": "2027-01-28"
       },
-      "price_checked": "2026-12-26",
+      "price_checked": "2026-12-29",
       "availability": "unknown",
       "dates": null,
       "booking_status": "not_requested",
@@ -12586,7 +12586,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-26",
-      "revision": "efe05bbd9cb6"
+      "revision": "9e3958e94cb0"
     },
     {
       "id": "mu-tamarin-surf",
@@ -12626,11 +12626,11 @@
       "equipment_included": true,
       "price_review": {
         "status": "indicative",
-        "method": "legacy",
-        "observed_on": "2026-12-26",
-        "recheck_on": "2027-01-25"
+        "method": "provider_page",
+        "observed_on": "2026-12-29",
+        "recheck_on": "2027-01-28"
       },
-      "price_checked": "2026-12-26",
+      "price_checked": "2026-12-29",
       "availability": "unknown",
       "dates": null,
       "booking_status": "not_requested",
@@ -12829,7 +12829,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-26",
-      "revision": "a53216271289"
+      "revision": "c470a9cd629b"
     },
     {
       "id": "mu-bel-ombre-wingfoil",
@@ -13270,11 +13270,11 @@
       "skipper_included": true,
       "price_review": {
         "status": "indicative",
-        "method": "legacy",
-        "observed_on": "2026-12-26",
-        "recheck_on": "2027-01-25"
+        "method": "provider_page",
+        "observed_on": "2026-12-29",
+        "recheck_on": "2027-01-28"
       },
-      "price_checked": "2026-12-26",
+      "price_checked": "2026-12-29",
       "availability": "unknown",
       "dates": null,
       "booking_status": "not_requested",
@@ -13484,7 +13484,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-26",
-      "revision": "1b00e1c33b74"
+      "revision": "3e33078dae00"
     },
     {
       "id": "sc-sainte-anne-reef",
@@ -47026,11 +47026,11 @@
       "return_transfer": null,
       "price_review": {
         "status": "indicative",
-        "method": "legacy",
-        "observed_on": "2026-12-27",
-        "recheck_on": "2027-01-26"
+        "method": "provider_page",
+        "observed_on": "2026-12-29",
+        "recheck_on": "2027-01-28"
       },
-      "price_checked": "2026-12-27",
+      "price_checked": "2026-12-29",
       "availability": "unknown",
       "dates": null,
       "booking_status": "not_requested",
@@ -47118,7 +47118,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-27",
-      "revision": "a90af8dd2c92"
+      "revision": "05878161717e"
     },
     {
       "id": "ae-sunset-beach-surf",
@@ -52805,11 +52805,11 @@
       "return_transfer": null,
       "price_review": {
         "status": "indicative",
-        "method": "legacy",
-        "observed_on": "2026-12-27",
-        "recheck_on": "2027-01-26"
+        "method": "provider_page",
+        "observed_on": "2026-12-29",
+        "recheck_on": "2027-01-28"
       },
-      "price_checked": "2026-12-27",
+      "price_checked": "2026-12-29",
       "availability": "unknown",
       "dates": null,
       "booking_status": "not_requested",
@@ -52893,7 +52893,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-27",
-      "revision": "5faa6c6c4f93"
+      "revision": "284f59230d28"
     },
     {
       "id": "ae-kite-beach-kite",
@@ -55935,7 +55935,23 @@
       "duration": {
         "total_minutes": 180
       },
-      "price": null,
+      "price": {
+        "amount": 60,
+        "currency": "EUR",
+        "qualifier": "listed",
+        "unit": "guest_3_plus",
+        "age_rates": [
+          {
+            "min_age": 0,
+            "max_age": 2,
+            "amount": 55
+          },
+          {
+            "min_age": 3,
+            "amount": 60
+          }
+        ]
+      },
       "level": null,
       "languages": null,
       "language_scope": null,
@@ -55943,18 +55959,21 @@
       "age_policy": null,
       "cancellation": null,
       "return_transfer": null,
+      "max_group_size": 12,
       "price_review": {
-        "status": "conflict",
-        "reviewed_on": "2026-12-28"
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2026-12-29",
+        "recheck_on": "2027-01-28"
       },
-      "price_checked": null,
+      "price_checked": "2026-12-29",
       "availability": "unknown",
       "dates": null,
       "booking_status": "not_requested",
       "translations": {
         "en": {
           "name": "Boat trip · Cefalù",
-          "description": "A three-hour group boat trip off Cefalù with an aperitif on board. Published fares differ. Ask Ben Boat for the total for your date and the ages of all passengers.",
+          "description": "Spend three hours off Cefalù on a shared boat with an aperitif. The fare is €60 per passenger aged three and over and €55 for children aged 0–2. A private charter has a separate rate.",
           "ask": "What is the total fare for our date, including children and any fees?",
           "country": "Italy",
           "area": "Cefalù",
@@ -55963,7 +55982,7 @@
         },
         "ru": {
           "name": "Прогулка на катере · Чефалу",
-          "description": "Трёхчасовая групповая прогулка у побережья Чефалу с аперитивом на борту. В источниках расходятся цены. Уточните у Ben Boat стоимость на вашу дату с учётом возраста всех пассажиров.",
+          "description": "Трёхчасовая групповая прогулка у побережья Чефалу с аперитивом на борту. Билет для взрослого или ребёнка от 3 лет стоит 60 €, для ребёнка до 3 лет — 55 €. У аренды всей лодки отдельный тариф.",
           "ask": "Сколько будет стоить прогулка на нашу дату с учётом детских билетов и всех сборов?",
           "country": "Италия",
           "area": "Чефалу",
@@ -55972,7 +55991,7 @@
         },
         "de": {
           "name": "Bootsausflug · Cefalù",
-          "description": "Dreistündige Gruppenfahrt vor Cefalù mit Aperitif an Bord. Die Preisangaben weichen voneinander ab. Fragen Sie Ben Boat nach dem Gesamtpreis für Ihren Termin und das Alter aller Mitreisenden.",
+          "description": "Die dreistündige Gruppenfahrt vor Cefalù beinhaltet einen Aperitif. Erwachsene und Kinder ab 3 Jahren zahlen 60 €, Kinder bis einschließlich 2 Jahre 55 €. Für eine private Bootsmiete gilt ein anderer Tarif.",
           "ask": "Was kostet die Fahrt an unserem Termin einschließlich Kindertickets und aller Gebühren?",
           "country": "Italien",
           "area": "Cefalù",
@@ -55982,7 +56001,7 @@
       },
       "source": {
         "url": "https://benboat.com/cefalu-tour-escursione-in-barca/",
-        "checked": "2026-12-28",
+        "checked": "2026-12-29",
         "kind": "provider_website",
         "scope": [
           "provider",
@@ -55992,7 +56011,9 @@
           "category",
           "area_id",
           "description",
-          "duration"
+          "duration",
+          "price",
+          "max_group_size"
         ]
       },
       "climate": null,
@@ -56030,7 +56051,7 @@
         "decision_status": "unknown"
       },
       "added": "2026-12-28",
-      "revision": "54eb06dade0c"
+      "revision": "48e7e1fdb58d"
     },
     {
       "id": "it-favignana-dive",

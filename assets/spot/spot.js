@@ -38,6 +38,16 @@ function price(r){
 }
 function estimate(r,n,ages,minutes){
  if(!r.price)return null
+ if(r.price.age_rates){
+  if(ages.some(age=>!Number.isInteger(age)||age<0)||n<ages.length)return null
+  let sum=(n-ages.length)*r.price.amount
+  for(const age of ages){
+   const bands=r.price.age_rates.filter(b=>age>=b.min_age&&(b.max_age==null||age<=b.max_age))
+   if(bands.length!==1||!Number.isFinite(bands[0].amount))return null
+   sum+=bands[0].amount
+  }
+  return money(sum,r.price.currency)
+ }
  if(r.id==='cr-samara-cr-surf')return money(n*(n===1?40000:n===2?35000:30000),'CRC')
  if(r.id==='pt-albufeira-sup')return money(n*35,'EUR')
  if(r.id==='id-gili-trawangan-dive')return money(n*1350000,'IDR')

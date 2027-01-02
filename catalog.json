@@ -3000,6 +3000,126 @@
       "lon": 80.229779,
       "precision": "locality",
       "country": "LK"
+    },
+    "dharavandhoo": {
+      "lat": 5.15676,
+      "lon": 73.1304,
+      "precision": "locality",
+      "country": "MV"
+    },
+    "hanimaadhoo": {
+      "lat": 6.76338,
+      "lon": 73.17269,
+      "precision": "locality",
+      "country": "MV"
+    },
+    "guraidhoo": {
+      "lat": 3.90045,
+      "lon": 73.46623,
+      "precision": "locality",
+      "country": "MV"
+    },
+    "felidhoo": {
+      "lat": 3.471539,
+      "lon": 73.545044,
+      "precision": "locality",
+      "country": "MV"
+    },
+    "maalhos-baa": {
+      "lat": 5.134244,
+      "lon": 73.109878,
+      "precision": "locality",
+      "country": "MV"
+    },
+    "telegraph-island": {
+      "lat": 26.198881,
+      "lon": 56.34407,
+      "precision": "locality",
+      "country": "OM"
+    },
+    "baie-lazare": {
+      "lat": -4.75417,
+      "lon": 55.47526,
+      "precision": "locality",
+      "country": "SC"
+    },
+    "anse-st-jose": {
+      "lat": -4.2904,
+      "lon": 55.723,
+      "precision": "locality",
+      "country": "SC"
+    },
+    "al-aqah": {
+      "lat": 25.51376,
+      "lon": 56.36622,
+      "precision": "locality",
+      "country": "AE"
+    },
+    "bab-al-qasr": {
+      "lat": 24.45809,
+      "lon": 54.32011,
+      "precision": "locality",
+      "country": "AE"
+    },
+    "calangute": {
+      "lat": 15.544712,
+      "lon": 73.755652,
+      "precision": "locality",
+      "country": "IN"
+    },
+    "anjuna": {
+      "lat": 15.57354,
+      "lon": 73.741091,
+      "precision": "locality",
+      "country": "IN"
+    },
+    "morjim-beach": {
+      "lat": 15.6225,
+      "lon": 73.73081,
+      "precision": "locality",
+      "country": "IN"
+    },
+    "baina": {
+      "lat": 15.38771,
+      "lon": 73.80572,
+      "precision": "locality",
+      "country": "IN"
+    },
+    "sal-backwaters": {
+      "lat": 15.17825,
+      "lon": 73.961028,
+      "precision": "locality",
+      "country": "IN"
+    },
+    "agonda": {
+      "lat": 15.049631,
+      "lon": 73.983693,
+      "precision": "locality",
+      "country": "IN"
+    },
+    "stone-town": {
+      "lat": -6.159911,
+      "lon": 39.189731,
+      "precision": "locality",
+      "country": "TZ"
+    },
+    "chwaka-bay": {
+      "lat": -6.16667,
+      "lon": 39.46667,
+      "precision": "locality",
+      "country": "TZ"
+    },
+    "dongwe": {
+      "lat": -6.182552,
+      "lon": 39.531844,
+      "precision": "locality",
+      "country": "TZ"
+    },
+    "bawe-reef": {
+      "lat": -6.14965,
+      "lon": 39.13158,
+      "precision": "locality",
+      "country": "TZ"
     }
   },
   "purpose": "planning_only",
@@ -3463,6 +3583,78 @@
       ]
     },
     {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/W19879730",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "dharavandhoo"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/32252630",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "baie-lazare"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/N1413265063",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "anse-st-jose"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/N12180283243",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "al-aqah"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/W397210512",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "bab-al-qasr"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/W156967124",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "morjim-beach"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/W256543724",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "baina"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/12666292",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "chwaka-bay"
+      ]
+    },
+    {
+      "name": "Mapcarta · © OpenStreetMap contributors / GeoNames",
+      "url": "https://mapcarta.com/12668052",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "area_ids": [
+        "bawe-reef"
+      ]
+    },
+    {
       "name": "BeachAtlas",
       "url": "https://www.beachatlas.com/hiriketiya",
       "area_ids": [
@@ -3665,7 +3857,8 @@
         "cavelossim",
         "nerul",
         "kiwengwa",
-        "dhonfanu"
+        "dhonfanu",
+        "guraidhoo"
       ]
     },
     {
@@ -71962,6 +72155,2470 @@
       },
       "added": "2027-01-01",
       "revision": "f6842410605a"
+    },
+    {
+      "id": "mv-dharavandhoo-dive",
+      "country": "MV",
+      "area_id": "dharavandhoo",
+      "category": "dive",
+      "route": "Dharavandhoo",
+      "time_zone": "Indian/Maldives",
+      "provider": {
+        "id": "mv-dharavandhoo-dive",
+        "name": "Blue World Dharavandhoo",
+        "contact_page": "https://blueworldmaldives.com/divecenter",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 60,
+        "currency": "USD",
+        "unit": "dive",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Scuba diving · Dharavandhoo",
+          "description": "The rate is for one dive when booking up to five. Allow extra for taxes, fees and rental gear. Night dives cost more.",
+          "ask": "What equipment is included and which sizes should we reserve?",
+          "country": "Maldives",
+          "area": "Dharavandhoo",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/maldives/#mv-dharavandhoo-dive"
+        },
+        "ru": {
+          "name": "Дайвинг · Дараванду",
+          "description": "Тариф действует при заказе от одного до пяти погружений. Налоги, сборы и прокат оплачивают отдельно. За ночной выход есть доплата.",
+          "ask": "Что входит в комплект и какие размеры стоит заказать заранее?",
+          "country": "Мальдивы",
+          "area": "Дараванду",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/maldives/#mv-dharavandhoo-dive"
+        },
+        "de": {
+          "name": "Tauchen · Dharavandhoo",
+          "description": "Der Preis gilt je Tauchgang bei ein bis fünf Tauchgängen. Steuern, Gebühren, Leihausrüstung und Nachtzuschlag kommen hinzu.",
+          "ask": "Was ist dabei und welche Größen sollten wir reservieren?",
+          "country": "Malediven",
+          "area": "Dharavandhoo",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/maldives/#mv-dharavandhoo-dive"
+        },
+        "ar": {
+          "name": "الغوص · دارافاندو",
+          "description": "السعر للغوصة الواحدة عند حجز غوصة إلى خمس غوصات. تضاف الضرائب والرسوم وإيجار المعدات ورسوم الغوص الليلي.",
+          "ask": "ما المعدات المشمولة وما المقاسات التي نحجزها مسبقاً؟",
+          "country": "المالديف",
+          "area": "دارافاندو",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/maldives/#mv-dharavandhoo-dive"
+        }
+      },
+      "source": {
+        "url": "https://blueworldmaldives.com/divecenter",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            5.25,
+            73.25
+          ],
+          "area_id": "dharavandhoo",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=5.1567&lon=73.1304",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "366a524e6224"
+    },
+    {
+      "id": "mv-hanimaadhoo-dive",
+      "country": "MV",
+      "area_id": "hanimaadhoo",
+      "category": "dive",
+      "route": "Hanimaadhoo",
+      "time_zone": "Indian/Maldives",
+      "provider": {
+        "id": "mv-hanimaadhoo-dive",
+        "name": "Hanimaadhoo Dive & Watersports",
+        "contact_page": "https://hanimaadhoodive.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Boat diving · Hanimaadhoo",
+          "description": "Boats leave on a schedule for dive sites in the northern Maldives. Ask which reefs suit your experience and when the boat returns.",
+          "ask": "What certification and recent dive experience do I need for this route?",
+          "country": "Maldives",
+          "area": "Hanimaadhoo",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/maldives/#mv-hanimaadhoo-dive"
+        },
+        "ru": {
+          "name": "Погружения с лодки · Ханимаду",
+          "description": "Центр возит дайверов на рифы северных атоллов по расписанию. Уточните, какие места подходят для вашего уровня и во сколько вернётся лодка.",
+          "ask": "Какой сертификат и сколько недавних погружений нужны для этого маршрута?",
+          "country": "Мальдивы",
+          "area": "Ханимаду",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/maldives/#mv-hanimaadhoo-dive"
+        },
+        "de": {
+          "name": "Bootstauchen · Hanimaadhoo",
+          "description": "Die Boote fahren nach Fahrplan zu Tauchplätzen im Norden der Malediven. Fragen Sie nach passenden Riffen für Ihre Erfahrung und der Rückkehrzeit.",
+          "ask": "Welches Brevet und welche aktuelle Taucherfahrung brauche ich für diese Route?",
+          "country": "Malediven",
+          "area": "Hanimaadhoo",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/maldives/#mv-hanimaadhoo-dive"
+        },
+        "ar": {
+          "name": "الغوص من القارب · هانيمادو",
+          "description": "تنطلق القوارب وفق جدول إلى مواقع الغوص في شمال المالديف. اسأل عن الشعاب المناسبة لخبرتك وموعد عودة القارب.",
+          "ask": "ما الشهادة وخبرة الغوص الحديثة المطلوبتان لهذا المسار؟",
+          "country": "المالديف",
+          "area": "هانيمادو",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/maldives/#mv-hanimaadhoo-dive"
+        }
+      },
+      "source": {
+        "url": "https://hanimaadhoodive.com/",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            6.75,
+            73.25
+          ],
+          "area_id": "hanimaadhoo",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=6.7633&lon=73.1726",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "40f52ea171b4"
+    },
+    {
+      "id": "mv-guraidhoo-dive",
+      "country": "MV",
+      "area_id": "guraidhoo",
+      "category": "dive",
+      "route": "Guraidhoo",
+      "time_zone": "Indian/Maldives",
+      "provider": {
+        "id": "mv-guraidhoo-dive",
+        "name": "DivePoint Guraidhoo",
+        "contact_page": "https://divepoint-maldives.com/dive-center-guraidhoo/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 1200,
+        "currency": "USD",
+        "unit": "open_water_week",
+        "qualifier": "from"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "SSI Open Water course · Guraidhoo",
+          "description": "The starter package pairs seven nights on the island with the SSI Open Water course. Check the room type and transfer costs before choosing dates.",
+          "ask": "What is the total for our group including any required extras?",
+          "country": "Maldives",
+          "area": "Guraidhoo",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/maldives/#mv-guraidhoo-dive"
+        },
+        "ru": {
+          "name": "Курс SSI Open Water · Гурайду",
+          "description": "В пакет для начинающих входят семь ночей на острове и курс SSI Open Water. До выбора дат уточните тип номера и стоимость трансфера.",
+          "ask": "Сколько заплатит вся наша группа с обязательными доплатами?",
+          "country": "Мальдивы",
+          "area": "Гурайду",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/maldives/#mv-guraidhoo-dive"
+        },
+        "de": {
+          "name": "SSI Open Water Kurs · Guraidhoo",
+          "description": "Das Einsteigerpaket umfasst sieben Nächte auf der Insel und den SSI Open Water Kurs. Fragen Sie vorab nach Zimmerkategorie und Transferkosten.",
+          "ask": "Was zahlt unsere Gruppe insgesamt mit allen Pflichtzuschlägen?",
+          "country": "Malediven",
+          "area": "Guraidhoo",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/maldives/#mv-guraidhoo-dive"
+        },
+        "ar": {
+          "name": "دورة SSI للمياه المفتوحة · غورايدو",
+          "description": "تشمل باقة المبتدئين سبع ليال في الجزيرة ودورة SSI للمياه المفتوحة. تحقق من نوع الغرفة وتكلفة النقل قبل اختيار الموعد.",
+          "ask": "كم ستدفع مجموعتنا مع كل الرسوم الإلزامية؟",
+          "country": "المالديف",
+          "area": "غورايدو",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/maldives/#mv-guraidhoo-dive"
+        }
+      },
+      "source": {
+        "url": "https://divepoint-maldives.com/dive-center-guraidhoo/",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "level"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            4,
+            73.5
+          ],
+          "area_id": "guraidhoo",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=3.9004&lon=73.4662",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "24e92e177b76"
+    },
+    {
+      "id": "mv-felidhoo-dive",
+      "country": "MV",
+      "area_id": "felidhoo",
+      "category": "dive",
+      "route": "Felidhoo",
+      "time_zone": "Indian/Maldives",
+      "provider": {
+        "id": "mv-felidhoo-dive",
+        "name": "Felidhoo Dive Club",
+        "contact_page": "https://felidhoodiveclub.com/pricing/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 1190,
+        "currency": "USD",
+        "unit": "single_seven_dives",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Seven boat dives · Felidhoo",
+          "description": "The single room package includes breakfast and dinner, return speedboat transfers, tanks and weights. Check the cost of the rest of the kit.",
+          "ask": "What equipment is included and which sizes should we reserve?",
+          "country": "Maldives",
+          "area": "Felidhoo",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/maldives/#mv-felidhoo-dive"
+        },
+        "ru": {
+          "name": "Семь погружений с лодки · Фелиду",
+          "description": "В пакет с одноместным размещением входят завтрак и ужин, катер из аэропорта и обратно, баллоны и грузы. Уточните цену остального снаряжения.",
+          "ask": "Что входит в комплект и какие размеры стоит заказать заранее?",
+          "country": "Мальдивы",
+          "area": "Фелиду",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/maldives/#mv-felidhoo-dive"
+        },
+        "de": {
+          "name": "Sieben Bootstauchgänge · Felidhoo",
+          "description": "Das Paket im Einzelzimmer umfasst Frühstück, Abendessen, Hin- und Rückfahrt im Schnellboot, Flaschen und Blei. Fragen Sie nach der übrigen Ausrüstung.",
+          "ask": "Was ist dabei und welche Größen sollten wir reservieren?",
+          "country": "Malediven",
+          "area": "Felidhoo",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/maldives/#mv-felidhoo-dive"
+        },
+        "ar": {
+          "name": "سبع غوصات من القارب · فيليدو",
+          "description": "تشمل باقة الغرفة الفردية الإفطار والعشاء والنقل بالقارب السريع من المطار وإليه وأسطوانات الغوص والأوزان. اسأل عن تكلفة بقية المعدات.",
+          "ask": "ما المعدات المشمولة وما المقاسات التي نحجزها مسبقاً؟",
+          "country": "المالديف",
+          "area": "فيليدو",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/maldives/#mv-felidhoo-dive"
+        }
+      },
+      "source": {
+        "url": "https://felidhoodiveclub.com/pricing/",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            3.5,
+            73.5
+          ],
+          "area_id": "felidhoo",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=3.4715&lon=73.545",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "50a50f4b3e14"
+    },
+    {
+      "id": "mv-maalhos-baa-dive",
+      "country": "MV",
+      "area_id": "maalhos-baa",
+      "category": "dive",
+      "route": "Maalhos, Baa Atoll",
+      "time_zone": "Indian/Maldives",
+      "provider": {
+        "id": "mv-maalhos-baa-dive",
+        "name": "Maldives Passions",
+        "contact_page": "https://www.maldives-passions.com/baa-maalhos/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "SSI dive courses · Maalhos, Baa Atoll",
+          "description": "The dive school is by Bikini Beach on Maalhos in Baa Atoll. Ask which SSI course fits your experience and how many days to allow.",
+          "ask": "What equipment is included and which sizes should we reserve?",
+          "country": "Maldives",
+          "area": "Maalhos, Baa Atoll",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/maldives/#mv-maalhos-baa-dive"
+        },
+        "ru": {
+          "name": "Курсы дайвинга SSI · Маалхос, атолл Баа",
+          "description": "Школа у пляжа Бикини на острове Маалхос проводит курсы SSI. При выборе программы укажите свой опыт и уточните, сколько дней займёт обучение.",
+          "ask": "Что входит в комплект и какие размеры стоит заказать заранее?",
+          "country": "Мальдивы",
+          "area": "Маалхос, атолл Баа",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/maldives/#mv-maalhos-baa-dive"
+        },
+        "de": {
+          "name": "SSI-Tauchkurse · Maalhos, Baa Atoll",
+          "description": "Die Tauchschule am Bikini Beach auf Maalhos im Baa-Atoll bietet SSI-Kurse an. Klären Sie, welcher Kurs zu Ihrer Erfahrung passt und wie viele Tage Sie brauchen.",
+          "ask": "Was ist dabei und welche Größen sollten wir reservieren?",
+          "country": "Malediven",
+          "area": "Maalhos, Baa Atoll",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/maldives/#mv-maalhos-baa-dive"
+        },
+        "ar": {
+          "name": "دورات الغوص من SSI · مالهوس، أتول با",
+          "description": "تقدم مدرسة الغوص بجوار شاطئ بيكيني في مالهوس دورات SSI. اسأل عن الدورة المناسبة لخبرتك وعدد أيام التدريب.",
+          "ask": "ما المعدات المشمولة وما المقاسات التي نحجزها مسبقاً؟",
+          "country": "المالديف",
+          "area": "مالهوس، أتول با",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/maldives/#mv-maalhos-baa-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.maldives-passions.com/baa-maalhos/",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            5.25,
+            73
+          ],
+          "area_id": "maalhos-baa",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=5.1342&lon=73.1098",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "ab97e9e4bd0d"
+    },
+    {
+      "id": "om-telegraph-island-kayak",
+      "country": "OM",
+      "area_id": "telegraph-island",
+      "category": "kayak",
+      "route": "Telegraph Island",
+      "time_zone": "Asia/Muscat",
+      "provider": {
+        "id": "om-khasab-boat",
+        "name": "Dolphin Khasab Tours",
+        "contact_page": "https://dolphinkhasabtours.com/experiences/private-dhow-cruise-full-half-day",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-28",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 360
+      },
+      "price": {
+        "amount": 32,
+        "currency": "OMR",
+        "unit": "person",
+        "qualifier": "from"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "max_group_size": 25,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Kayaking from a dhow · Telegraph Island",
+          "description": "A dhow leaves Khasab for the fjord. Paddle a single kayak between Telegraph and Seebi islands. The six hours include both snorkeling stops and lunch.",
+          "ask": "How long will we be on the water and which pier do we leave from?",
+          "country": "Oman",
+          "area": "Telegraph Island",
+          "activity_type": "Kayaking",
+          "url": "https://adventuresbooking.com/oman/#om-telegraph-island-kayak"
+        },
+        "ru": {
+          "name": "На каяке с борта доу · Остров Телеграф",
+          "description": "Из Хасаба в залив идут на доу. Между островами Телеграф и Сиби можно пройти на одноместном каяке. Шесть часов включают две остановки для снорклинга и обед.",
+          "ask": "Сколько времени проведём на воде и с какой пристани отправляемся?",
+          "country": "Оман",
+          "area": "Остров Телеграф",
+          "activity_type": "Каякинг",
+          "url": "https://adventuresbooking.com/ru/oman/#om-telegraph-island-kayak"
+        },
+        "ar": {
+          "name": "التجديف بالكاياك من مركب شراعي · جزيرة التلغراف",
+          "description": "ينطلق المركب من خصب إلى الخور. يمكنك التجديف بكاياك فردي بين جزيرتي التلغراف وسيبي. تشمل الساعات الست محطتين للغطس والغداء.",
+          "ask": "كم تستغرق الرحلة ومن أي رصيف ننطلق؟",
+          "country": "عُمان",
+          "area": "جزيرة التلغراف",
+          "activity_type": "الكاياك",
+          "url": "https://adventuresbooking.com/ar/oman/#om-telegraph-island-kayak"
+        }
+      },
+      "source": {
+        "url": "https://dolphinkhasabtours.com/experiences/full-day-dhow-cruise-with-kayak-canoe-rental",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration",
+          "max_group_size"
+        ],
+        "field_urls": {
+          "channels": "https://dolphinkhasabtours.com/experiences/private-dhow-cruise-full-half-day",
+          "contact_page": "https://dolphinkhasabtours.com/experiences/private-dhow-cruise-full-half-day"
+        }
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            26.25,
+            56.5
+          ],
+          "area_id": "telegraph-island",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=26.1988&lon=56.344",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "2f86c046679a"
+    },
+    {
+      "id": "sc-baie-lazare-dive",
+      "country": "SC",
+      "area_id": "baie-lazare",
+      "category": "dive",
+      "route": "Baie Lazare",
+      "time_zone": "Indian/Mahe",
+      "provider": {
+        "id": "sc-baie-lazare-dive",
+        "name": "Dive Resort Seychelles",
+        "contact_page": "https://www.kempinski.com/en/seychelles-resort/overview/services-and-facilities/padi-5-dive-centre",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "PADI dive training · Baie Lazare",
+          "description": "Briefings and pool training take place at Kempinski. Depending on tide and wind, boats leave from the hotel beach or Anse La Mouche with a free transfer.",
+          "ask": "Can day visitors join and what does access cost including the transfer?",
+          "country": "Seychelles",
+          "area": "Baie Lazare",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/seychelles/#sc-baie-lazare-dive"
+        },
+        "ru": {
+          "name": "Обучение дайвингу PADI · Бе-Лазар",
+          "description": "Инструктаж и занятия в бассейне проходят в отеле Kempinski. Ветер и прилив определяют место выхода лодки. До Анс-ла-Муш отель организует бесплатный трансфер.",
+          "ask": "Можно ли приехать на день и сколько стоит посещение с трансфером?",
+          "country": "Сейшелы",
+          "area": "Бе-Лазар",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/seychelles/#sc-baie-lazare-dive"
+        },
+        "de": {
+          "name": "PADI-Tauchausbildung · Baie Lazare",
+          "description": "Einweisung und Pooltraining finden im Kempinski statt. Je nach Wind und Gezeiten starten die Boote am Hotelstrand oder in Anse La Mouche mit kostenlosem Transfer.",
+          "ask": "Können Tagesgäste teilnehmen und was kostet der Besuch mit Transfer?",
+          "country": "Seychellen",
+          "area": "Baie Lazare",
+          "activity_type": "Tauchen",
+          "url": "https://adventuresbooking.com/de/seychelles/#sc-baie-lazare-dive"
+        },
+        "ar": {
+          "name": "تدريب الغوص من PADI · باي لازار",
+          "description": "تقام جلسة الشرح والتدريب في مسبح فندق كمبينسكي. تنطلق القوارب من شاطئ الفندق أو من آنس لا موش حسب الرياح والمد والجزر، مع نقل مجاني.",
+          "ask": "هل يمكن لزوار اليوم الواحد المشاركة وكم تبلغ التكلفة مع النقل؟",
+          "country": "سيشل",
+          "area": "باي لازار",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/seychelles/#sc-baie-lazare-dive"
+        }
+      },
+      "source": {
+        "url": "https://www.kempinski.com/en/seychelles-resort/overview/services-and-facilities/padi-5-dive-centre",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -4.75,
+            55.5
+          ],
+          "area_id": "baie-lazare",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-4.7541&lon=55.4752",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": "https://www.meteo.sc/our-products/marine-forecast/",
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "bdfa12f2026c"
+    },
+    {
+      "id": "sc-anse-st-jose-snorkel",
+      "country": "SC",
+      "area_id": "anse-st-jose",
+      "category": "snorkel",
+      "route": "Anse St José, Curieuse",
+      "time_zone": "Indian/Mahe",
+      "provider": {
+        "id": "sc-anse-st-jose-snorkel",
+        "name": "Master Boat Charter",
+        "contact_page": "https://www.masterboatcharter.com/boat-excursions/curieuse-island",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 420
+      },
+      "price": {
+        "amount": 175,
+        "currency": "EUR",
+        "unit": "person",
+        "qualifier": "from"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "max_group_size": 10,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Snorkeling trip · Anse St José, Curieuse",
+          "description": "A private boat leaves La Digue for Curieuse. The skipper plans a snorkeling stop over the bay’s table corals if conditions allow. The park fee is extra.",
+          "ask": "Which park charges do we pay at the pier and where may we enter the water?",
+          "country": "Seychelles",
+          "area": "Anse St José, Curieuse",
+          "activity_type": "Guided snorkeling",
+          "url": "https://adventuresbooking.com/seychelles/#sc-anse-st-jose-snorkel"
+        },
+        "ru": {
+          "name": "Снорклинг · Анс-Сен-Жозе, Кюрьёз",
+          "description": "Частный катер идёт с Ла-Дига к Кюрьёзу. Если море позволит, капитан сделает остановку у столовых кораллов в бухте. За вход в морской парк платят отдельно.",
+          "ask": "Какие сборы платят на пирсе и где разрешён заход в воду?",
+          "country": "Сейшелы",
+          "area": "Анс-Сен-Жозе, Кюрьёз",
+          "activity_type": "Снорклинг с гидом",
+          "url": "https://adventuresbooking.com/ru/seychelles/#sc-anse-st-jose-snorkel"
+        },
+        "de": {
+          "name": "Schnorchelausflug · Anse St José, Curieuse",
+          "description": "Das Privatboot fährt von La Digue nach Curieuse. Bei ruhiger See ist ein Schnorchelstopp an den Tischkorallen der Bucht geplant. Die Parkgebühr kommt hinzu.",
+          "ask": "Welche Gebühren zahlen wir am Anleger und wo dürfen wir ins Wasser?",
+          "country": "Seychellen",
+          "area": "Anse St José, Curieuse",
+          "activity_type": "Geführtes Schnorcheln",
+          "url": "https://adventuresbooking.com/de/seychelles/#sc-anse-st-jose-snorkel"
+        },
+        "ar": {
+          "name": "رحلة غطس · آنس سان جوزيه، كوريوز",
+          "description": "يغادر القارب الخاص لا ديغ نحو كوريوز. إذا سمحت ظروف البحر يتوقف القبطان للغطس عند الشعاب المرجانية في الخليج. رسوم دخول المحمية إضافية.",
+          "ask": "ما الرسوم التي ندفعها على الرصيف وأين يُسمح بالنزول إلى الماء؟",
+          "country": "سيشل",
+          "area": "آنس سان جوزيه، كوريوز",
+          "activity_type": "غطس سطحي مع مرشد",
+          "url": "https://adventuresbooking.com/ar/seychelles/#sc-anse-st-jose-snorkel"
+        }
+      },
+      "source": {
+        "url": "https://www.masterboatcharter.com/boat-excursions/curieuse-island",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration",
+          "max_group_size"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -4.25,
+            55.75
+          ],
+          "area_id": "anse-st-jose",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-4.2904&lon=55.723",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": "https://www.meteo.sc/our-products/marine-forecast/",
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "guide",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "a7331dbf6db1"
+    },
+    {
+      "id": "ae-al-aqah-dive",
+      "country": "AE",
+      "area_id": "al-aqah",
+      "category": "dive",
+      "route": "Al Aqah Beach",
+      "time_zone": "Asia/Dubai",
+      "provider": {
+        "id": "ae-al-aqah-dive",
+        "name": "Scuba Diving Fujairah",
+        "contact_page": "https://scubadivingfujairah.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 450,
+        "currency": "AED",
+        "unit": "two_dives",
+        "qualifier": "from"
+      },
+      "level": "certified",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "equipment_included": true,
+      "guided": true,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Two guided boat dives · Al Aqah Beach",
+          "description": "The two boat dives are for divers with Open Water certification or higher. Equipment is included. Ask which reefs or wrecks the guide plans to visit.",
+          "ask": "What certification and recent dive experience do I need for this route?",
+          "country": "United Arab Emirates",
+          "area": "Al Aqah Beach",
+          "activity_type": "Scuba diving",
+          "url": "https://adventuresbooking.com/uae/#ae-al-aqah-dive"
+        },
+        "ru": {
+          "name": "Два погружения с гидом · Пляж Аль-Ака",
+          "description": "На два погружения с лодки берут дайверов с сертификатом от Open Water. Снаряжение входит в цену. Уточните, к каким рифам или затонувшим судам пойдёт гид.",
+          "ask": "Какой сертификат и сколько недавних погружений нужны для этого маршрута?",
+          "country": "ОАЭ",
+          "area": "Пляж Аль-Ака",
+          "activity_type": "Дайвинг",
+          "url": "https://adventuresbooking.com/ru/uae/#ae-al-aqah-dive"
+        },
+        "ar": {
+          "name": "غوصتان مع مرشد من القارب · شاطئ العقة",
+          "description": "الغوصتان من القارب لحاملي شهادة المياه المفتوحة أو مستوى أعلى. يشمل السعر المعدات. اسأل المرشد عن الشعاب أو حطام السفن ضمن الرحلة.",
+          "ask": "ما الشهادة وخبرة الغوص الحديثة المطلوبتان لهذا المسار؟",
+          "country": "الإمارات العربية المتحدة",
+          "area": "شاطئ العقة",
+          "activity_type": "الغوص",
+          "url": "https://adventuresbooking.com/ar/uae/#ae-al-aqah-dive"
+        }
+      },
+      "source": {
+        "url": "https://scubadivingfujairah.com/",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "level",
+          "equipment_included",
+          "guided"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            25.5,
+            56.5
+          ],
+          "area_id": "al-aqah",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=25.5137&lon=56.3662",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "3a6bbd44fe4c"
+    },
+    {
+      "id": "ae-bab-al-qasr-kayak",
+      "country": "AE",
+      "area_id": "bab-al-qasr",
+      "category": "kayak",
+      "route": "Bab Al Qasr, Abu Dhabi",
+      "time_zone": "Asia/Dubai",
+      "provider": {
+        "id": "ae-bab-al-qasr-kayak",
+        "name": "Sea Hero Water Sports",
+        "contact_page": "https://seaherowatersports.com/kayaking-abu-dhabi",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 60
+      },
+      "price": {
+        "amount": 150,
+        "currency": "AED",
+        "unit": "kayak_single_hour",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Single kayak rental · Bab Al Qasr, Abu Dhabi",
+          "description": "Pick up a single kayak at Bab Al Qasr Hotel on Corniche Road West. Confirm beach access and the paddling area before arriving.",
+          "ask": "Which beach entrance should we use and do we need a pass?",
+          "country": "United Arab Emirates",
+          "area": "Bab Al Qasr, Abu Dhabi",
+          "activity_type": "Kayaking",
+          "url": "https://adventuresbooking.com/uae/#ae-bab-al-qasr-kayak"
+        },
+        "ru": {
+          "name": "Прокат одноместного каяка · Баб-эль-Каср, Абу-Даби",
+          "description": "Одноместный каяк выдают у отеля Bab Al Qasr на западной части Корниша. Уточните правила входа на пляж и где можно кататься.",
+          "ask": "Где именно вход на пляж и нужен ли пропуск?",
+          "country": "ОАЭ",
+          "area": "Баб-эль-Каср, Абу-Даби",
+          "activity_type": "Каякинг",
+          "url": "https://adventuresbooking.com/ru/uae/#ae-bab-al-qasr-kayak"
+        },
+        "ar": {
+          "name": "تأجير كاياك فردي · باب القصر، أبوظبي",
+          "description": "استلم الكاياك الفردي عند فندق باب القصر على طريق الكورنيش الغربي. تأكد من شروط دخول الشاطئ ومنطقة التجديف.",
+          "ask": "أين مدخل الشاطئ وهل نحتاج إلى تصريح؟",
+          "country": "الإمارات العربية المتحدة",
+          "area": "باب القصر، أبوظبي",
+          "activity_type": "الكاياك",
+          "url": "https://adventuresbooking.com/ar/uae/#ae-bab-al-qasr-kayak"
+        }
+      },
+      "source": {
+        "url": "https://seaherowatersports.com/kayaking-abu-dhabi",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            24.5,
+            54.25
+          ],
+          "area_id": "bab-al-qasr",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=24.458&lon=54.3201",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "feedd55c4cfd"
+    },
+    {
+      "id": "in-calangute-boat",
+      "country": "IN",
+      "area_id": "calangute",
+      "category": "boat",
+      "route": "Calangute Beach",
+      "time_zone": "Asia/Kolkata",
+      "provider": {
+        "id": "in-baga-creek-kayak",
+        "name": "Atlantis Watersports",
+        "contact_page": "https://atlantiswatersports.com/water-sports-package-in-goa/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2026-12-29",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 1600,
+        "currency": "INR",
+        "unit": "person",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Speedboat and parasailing · Calangute Beach",
+          "description": "Choose Calangute when arranging the speedboat ride and parasailing. A dip and driving the jet ski yourself cost extra. The booking amount is a deposit.",
+          "ask": "Which beach entrance should we use and do we need a pass?",
+          "country": "India",
+          "area": "Calangute Beach",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/india/#in-calangute-boat"
+        },
+        "ru": {
+          "name": "Катер и полёт под парашютом · Калангут",
+          "description": "При выборе пляжа укажите Калангут. В программу входят катер и полёт под парашютом. За касание воды и самостоятельное управление гидроциклом доплачивают. При бронировании берут аванс.",
+          "ask": "Где именно вход на пляж и нужен ли пропуск?",
+          "country": "Индия",
+          "area": "Калангут",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/india/#in-calangute-boat"
+        }
+      },
+      "source": {
+        "url": "https://atlantiswatersports.com/water-sports-package-in-goa/",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            15.5,
+            73.5
+          ],
+          "area_id": "calangute",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=15.5447&lon=73.7556",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "sea_state",
+          "crossing_time"
+        ],
+        "final_decision": "skipper",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "038bc1027d2b"
+    },
+    {
+      "id": "in-anjuna-boat",
+      "country": "IN",
+      "area_id": "anjuna",
+      "category": "boat",
+      "route": "Anjuna Beach",
+      "time_zone": "Asia/Kolkata",
+      "provider": {
+        "id": "in-anjuna-boat",
+        "name": "Universal Adventures",
+        "contact_page": "https://www.universaladventures.in/products/anjuna-beach-water-sports-north-goa",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 60
+      },
+      "price": {
+        "amount": 1599,
+        "currency": "INR",
+        "unit": "person",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Speedboat and beach rides · Anjuna Beach",
+          "description": "The hour covers the full set of rides, including a speedboat transfer to the parasailing boat. The flight itself lasts about a minute.",
+          "ask": "How long will we be on the water and which pier do we leave from?",
+          "country": "India",
+          "area": "Anjuna Beach",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/india/#in-anjuna-boat"
+        },
+        "ru": {
+          "name": "Катер и пляжные аттракционы · Анжуна",
+          "description": "Час отведён на всю программу, включая поездку на катере к месту старта с парашютом. Сам полёт длится около минуты. В пакет входят также банан и гидроцикл.",
+          "ask": "Сколько времени проведём на воде и с какой пристани отправляемся?",
+          "country": "Индия",
+          "area": "Анжуна",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/india/#in-anjuna-boat"
+        }
+      },
+      "source": {
+        "url": "https://www.universaladventures.in/products/anjuna-beach-water-sports-north-goa",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            15.5,
+            73.5
+          ],
+          "area_id": "anjuna",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=15.5735&lon=73.741",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "sea_state",
+          "crossing_time"
+        ],
+        "final_decision": "skipper",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "0dee5f4fc58a"
+    },
+    {
+      "id": "in-morjim-beach-surf",
+      "country": "IN",
+      "area_id": "morjim-beach",
+      "category": "surf",
+      "route": "Morjim Beach",
+      "time_zone": "Asia/Kolkata",
+      "provider": {
+        "id": "in-morjim-beach-surf",
+        "name": "ZenWave Surf School",
+        "contact_page": "https://zenwavesurf.com/home",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Surf lesson · Morjim Beach",
+          "description": "The school on Gawdewada Road tailors lessons to the surfer. Share your experience and ask about the tide and board size for the day.",
+          "ask": "When should we set off and turn back given the tide and wind?",
+          "country": "India",
+          "area": "Morjim Beach",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/india/#in-morjim-beach-surf"
+        },
+        "ru": {
+          "name": "Урок сёрфинга · Морджим",
+          "description": "Школа на Гавдевада-роуд подбирает занятия под уровень сёрфера. Расскажите, как давно катаетесь, и уточните подходящее время прилива и размер доски.",
+          "ask": "В какое время лучше стартовать и повернуть обратно с учётом прилива и ветра?",
+          "country": "Индия",
+          "area": "Морджим",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/india/#in-morjim-beach-surf"
+        }
+      },
+      "source": {
+        "url": "https://zenwavesurf.com/home",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            15.5,
+            73.5
+          ],
+          "area_id": "morjim-beach",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=15.6225&lon=73.7308",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "c1a4d7af848d"
+    },
+    {
+      "id": "in-baina-boat",
+      "country": "IN",
+      "area_id": "baina",
+      "category": "boat",
+      "route": "Baina Beach",
+      "time_zone": "Asia/Kolkata",
+      "provider": {
+        "id": "in-baina-boat",
+        "name": "SailGoa",
+        "contact_page": "https://sailgoa.in/experiences/south-goa-water-sports-combo",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 90
+      },
+      "price": {
+        "amount": 2100,
+        "currency": "INR",
+        "unit": "people_gst",
+        "qualifier": "from"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Speedboat and beach rides · Baina Beach",
+          "description": "Meet at the water sports counter on Baina Beach. The package includes a speedboat ride, parasailing and a jet ski ride with an operator. Add 18% GST.",
+          "ask": "Where do we meet and is the transfer from our hotel included?",
+          "country": "India",
+          "area": "Baina Beach",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/india/#in-baina-boat"
+        },
+        "ru": {
+          "name": "Катер и пляжные аттракционы · Байна",
+          "description": "Встреча у стойки водных развлечений на пляже Байна. В пакет входят поездка на катере, полёт под парашютом и гидроцикл с инструктором. К цене добавят 18% налога GST.",
+          "ask": "Где место встречи и включён ли трансфер из нашего отеля?",
+          "country": "Индия",
+          "area": "Байна",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/india/#in-baina-boat"
+        }
+      },
+      "source": {
+        "url": "https://sailgoa.in/experiences/south-goa-water-sports-combo",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            15.25,
+            73.75
+          ],
+          "area_id": "baina",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=15.3877&lon=73.8057",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "sea_state",
+          "crossing_time"
+        ],
+        "final_decision": "skipper",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "2b9c89b85186"
+    },
+    {
+      "id": "in-sal-backwaters-kayak",
+      "country": "IN",
+      "area_id": "sal-backwaters",
+      "category": "kayak",
+      "route": "Sal River backwaters",
+      "time_zone": "Asia/Kolkata",
+      "provider": {
+        "id": "in-sal-backwaters-kayak",
+        "name": "Goa Trip Package",
+        "contact_page": "https://goatrippackage.in/activities/kayaking-sal-backwaters",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 120
+      },
+      "price": {
+        "amount": 1200,
+        "currency": "INR",
+        "unit": "person",
+        "qualifier": "from"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "guided": true,
+      "max_group_size": 10,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Mangrove kayaking · Sal River backwaters",
+          "description": "A guide leads the paddle through narrow mangrove channels. The operator provides a life jacket, water and a snack. Ask for the exact launch point by the bridge.",
+          "ask": "Where do we meet and is the transfer from our hotel included?",
+          "country": "India",
+          "area": "Sal River backwaters",
+          "activity_type": "Kayaking",
+          "url": "https://adventuresbooking.com/india/#in-sal-backwaters-kayak"
+        },
+        "ru": {
+          "name": "На каяке по мангровым протокам · Протоки реки Сал",
+          "description": "Гид ведёт группу по узким протокам среди мангров. Выдают жилет, воду и перекус. Запросите точное место спуска у моста. До базы нужно добраться самостоятельно.",
+          "ask": "Где место встречи и включён ли трансфер из нашего отеля?",
+          "country": "Индия",
+          "area": "Протоки реки Сал",
+          "activity_type": "Каякинг",
+          "url": "https://adventuresbooking.com/ru/india/#in-sal-backwaters-kayak"
+        }
+      },
+      "source": {
+        "url": "https://goatrippackage.in/activities/kayaking-sal-backwaters",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "level",
+          "guided",
+          "duration",
+          "max_group_size"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            15.25,
+            73.75
+          ],
+          "area_id": "sal-backwaters",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=15.1782&lon=73.961",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "43d2cf7c98f1"
+    },
+    {
+      "id": "in-agonda-surf",
+      "country": "IN",
+      "area_id": "agonda",
+      "category": "surf",
+      "route": "Agonda Beach",
+      "time_zone": "Asia/Kolkata",
+      "provider": {
+        "id": "in-agonda-surf",
+        "name": "Mumu Surf School",
+        "contact_page": "https://mumusurfindia.com/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 90
+      },
+      "price": {
+        "amount": 1800,
+        "currency": "INR",
+        "unit": "lesson",
+        "qualifier": "listed"
+      },
+      "level": "beginner",
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Beginner surf lesson · Agonda Beach",
+          "description": "The first lesson covers handling the board and safety in the water. A board and instructor are included in the Agonda rate.",
+          "ask": "What is the total for our group including any required extras?",
+          "country": "India",
+          "area": "Agonda Beach",
+          "activity_type": "Surf lessons",
+          "url": "https://adventuresbooking.com/india/#in-agonda-surf"
+        },
+        "ru": {
+          "name": "Первый урок сёрфинга · Агонда",
+          "description": "На первом уроке разбирают правила безопасности и учатся обращаться с доской в воде. В тариф на пляже Агонда входят доска и работа инструктора.",
+          "ask": "Сколько заплатит вся наша группа с обязательными доплатами?",
+          "country": "Индия",
+          "area": "Агонда",
+          "activity_type": "Уроки сёрфинга",
+          "url": "https://adventuresbooking.com/ru/india/#in-agonda-surf"
+        }
+      },
+      "source": {
+        "url": "https://mumusurfindia.com/",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "level",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            15,
+            73.75
+          ],
+          "area_id": "agonda",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=15.0496&lon=73.9836",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "swell_height",
+          "swell_direction",
+          "period",
+          "tide"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "5a17565e3913"
+    },
+    {
+      "id": "tz-stone-town-boat",
+      "country": "TZ",
+      "area_id": "stone-town",
+      "category": "boat",
+      "route": "Stone Town",
+      "time_zone": "Africa/Dar_es_Salaam",
+      "provider": {
+        "id": "tz-stone-town-boat",
+        "name": "Safe Zan Tours",
+        "contact_page": "https://safezantours.com/product/sunset-dhow-cruise-zanzibar/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 240
+      },
+      "price": {
+        "amount": 35,
+        "currency": "USD",
+        "unit": "adult_small_party",
+        "qualifier": "listed"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Sunset dhow cruise · Stone Town",
+          "description": "Choose Stone Town for the evening dhow cruise. Snacks and drinks are included. Transport to the boat costs extra. Larger groups have a different rate.",
+          "ask": "Where do we meet and is the transfer from our hotel included?",
+          "country": "Tanzania",
+          "area": "Stone Town",
+          "activity_type": "Boat trips",
+          "url": "https://adventuresbooking.com/tanzania/#tz-stone-town-boat"
+        },
+        "ru": {
+          "name": "На доу на закате · Стоун-Таун",
+          "description": "Выберите отправление из Стоун-Тауна, чтобы увидеть набережную с воды на закате. На доу подают закуски и напитки. Трансфер оплачивают отдельно. Для групп от трёх человек действует другой тариф.",
+          "ask": "Где место встречи и включён ли трансфер из нашего отеля?",
+          "country": "Танзания",
+          "area": "Стоун-Таун",
+          "activity_type": "Прогулки на катере",
+          "url": "https://adventuresbooking.com/ru/tanzania/#tz-stone-town-boat"
+        },
+        "de": {
+          "name": "Mit der Dau in den Sonnenuntergang · Stone Town",
+          "description": "Wählen Sie Stone Town als Start der Abendfahrt mit der Dau. Snacks und Getränke sind inklusive. Die Anfahrt kostet extra. Ab drei Personen gilt ein anderer Tarif.",
+          "ask": "Wo treffen wir uns und ist der Transfer ab unserem Hotel inbegriffen?",
+          "country": "Tansania",
+          "area": "Stone Town",
+          "activity_type": "Bootstouren",
+          "url": "https://adventuresbooking.com/de/tanzania/#tz-stone-town-boat"
+        }
+      },
+      "source": {
+        "url": "https://safezantours.com/product/sunset-dhow-cruise-zanzibar/",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -6.25,
+            39
+          ],
+          "area_id": "stone-town",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-6.1599&lon=39.1897",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "sea_state",
+          "crossing_time"
+        ],
+        "final_decision": "skipper",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "1c7b074d4638"
+    },
+    {
+      "id": "tz-chwaka-bay-sup",
+      "country": "TZ",
+      "area_id": "chwaka-bay",
+      "category": "sup",
+      "route": "Chwaka Bay",
+      "time_zone": "Africa/Dar_es_Salaam",
+      "provider": {
+        "id": "tz-chwaka-bay-sup",
+        "name": "Mango Travel & Tours Zanzibar",
+        "contact_page": "https://mangotravel.co.tz/tour/zanzibar-mangrove-ecosystem-paddleboard-tour/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": {
+        "amount": 120,
+        "currency": "USD",
+        "unit": "person",
+        "qualifier": "from"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "max_group_size": 4,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Mangrove paddleboarding · Chwaka Bay",
+          "description": "Follow the wind through shallow mangrove channels in the Chwaka Bay conservation area. Ask where the group will meet and how long you will be on the board.",
+          "ask": "When should we set off and turn back given the tide and wind?",
+          "country": "Tanzania",
+          "area": "Chwaka Bay",
+          "activity_type": "Paddleboarding",
+          "url": "https://adventuresbooking.com/tanzania/#tz-chwaka-bay-sup"
+        },
+        "ru": {
+          "name": "На сапе среди мангров · Залив Чвака",
+          "description": "Маршрут по мелким мангровым протокам в районе залива Чвака проходит по ветру. Уточните место встречи и сколько времени проведёте на доске.",
+          "ask": "В какое время лучше стартовать и повернуть обратно с учётом прилива и ветра?",
+          "country": "Танзания",
+          "area": "Залив Чвака",
+          "activity_type": "SUP-прогулки",
+          "url": "https://adventuresbooking.com/ru/tanzania/#tz-chwaka-bay-sup"
+        },
+        "de": {
+          "name": "Mit dem SUP durch Mangroven · Chwaka Bay",
+          "description": "Mit dem Wind geht es durch flache Mangrovenkanäle im Schutzgebiet der Chwaka-Bucht. Fragen Sie nach dem Treffpunkt und der Zeit auf dem Board.",
+          "ask": "Wann sollten wir bei den erwarteten Gezeiten und Winden starten und umkehren?",
+          "country": "Tansania",
+          "area": "Chwaka Bay",
+          "activity_type": "Stand-up-Paddling",
+          "url": "https://adventuresbooking.com/de/tanzania/#tz-chwaka-bay-sup"
+        }
+      },
+      "source": {
+        "url": "https://mangotravel.co.tz/tour/zanzibar-mangrove-ecosystem-paddleboard-tour/",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "max_group_size"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -6,
+            39.5
+          ],
+          "area_id": "chwaka-bay",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-6.1666&lon=39.4666",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "wind",
+          "waves",
+          "currents"
+        ],
+        "final_decision": "instructor",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "4547858b0371"
+    },
+    {
+      "id": "tz-dongwe-snorkel",
+      "country": "TZ",
+      "area_id": "dongwe",
+      "category": "snorkel",
+      "route": "Dongwe",
+      "time_zone": "Africa/Dar_es_Salaam",
+      "provider": {
+        "id": "tz-dongwe-snorkel",
+        "name": "Zanzibar Ibrahim Tours",
+        "contact_page": "https://zanzibaribrahimtour.com/snorkeling-blue-lagoon-tour/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": {
+        "total_minutes": 180
+      },
+      "price": {
+        "amount": 60,
+        "currency": "USD",
+        "unit": "person",
+        "qualifier": "from"
+      },
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "max_group_size": 20,
+      "price_review": {
+        "status": "indicative",
+        "method": "provider_page",
+        "observed_on": "2027-01-02",
+        "recheck_on": "2027-02-01"
+      },
+      "price_checked": "2027-01-02",
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Blue Lagoon snorkeling · Dongwe",
+          "description": "A short boat ride leads to the lagoon for snorkeling. The crew may start at Dongwe or Michamvi. Confirm the beach and transfer cost for your date.",
+          "ask": "Where do we meet and is the transfer from our hotel included?",
+          "country": "Tanzania",
+          "area": "Dongwe",
+          "activity_type": "Guided snorkeling",
+          "url": "https://adventuresbooking.com/tanzania/#tz-dongwe-snorkel"
+        },
+        "ru": {
+          "name": "С маской в Голубой лагуне · Донгве",
+          "description": "Из Донгве или Мичамви до лагуны идут на лодке, затем плавают с маской. Заранее уточните, с какого пляжа будет выход и сколько стоит трансфер.",
+          "ask": "Где место встречи и включён ли трансфер из нашего отеля?",
+          "country": "Танзания",
+          "area": "Донгве",
+          "activity_type": "Снорклинг с гидом",
+          "url": "https://adventuresbooking.com/ru/tanzania/#tz-dongwe-snorkel"
+        },
+        "de": {
+          "name": "Schnorcheln in der Blauen Lagune · Dongwe",
+          "description": "Nach einer kurzen Bootsfahrt schnorcheln Sie in der Lagune. Start ist in Dongwe oder Michamvi. Erfragen Sie den genauen Strand und die Kosten für den Transfer.",
+          "ask": "Wo treffen wir uns und ist der Transfer ab unserem Hotel inbegriffen?",
+          "country": "Tansania",
+          "area": "Dongwe",
+          "activity_type": "Geführtes Schnorcheln",
+          "url": "https://adventuresbooking.com/de/tanzania/#tz-dongwe-snorkel"
+        }
+      },
+      "source": {
+        "url": "https://zanzibaribrahimtour.com/snorkeling-blue-lagoon-tour/",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "price",
+          "duration",
+          "max_group_size"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -6,
+            39.5
+          ],
+          "area_id": "dongwe",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-6.1825&lon=39.5318",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "guide",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "e1193fed0731"
+    },
+    {
+      "id": "tz-bawe-reef-snorkel",
+      "country": "TZ",
+      "area_id": "bawe-reef",
+      "category": "snorkel",
+      "route": "Bawe Reef",
+      "time_zone": "Africa/Dar_es_Salaam",
+      "provider": {
+        "id": "tz-bawe-reef-snorkel",
+        "name": "Karibu Travel Safari & Tours",
+        "contact_page": "https://karibuzanzibartours.com/tour/zanzibar-snorkelling/",
+        "channels": [
+          "phone"
+        ],
+        "contact_observed": "2027-01-02",
+        "contact_tested": false,
+        "owner_confirmed": false
+      },
+      "duration": null,
+      "price": null,
+      "level": null,
+      "languages": null,
+      "language_scope": null,
+      "season": null,
+      "age_policy": null,
+      "cancellation": null,
+      "return_transfer": null,
+      "guided": true,
+      "price_checked": null,
+      "availability": "unknown",
+      "dates": null,
+      "booking_status": "not_requested",
+      "translations": {
+        "en": {
+          "name": "Snorkeling trip · Bawe Reef",
+          "description": "Join a guide to explore the reef off Bawe Island from Stone Town. The operator runs the Mnemba trip on a separate day.",
+          "ask": "How long will we be on the water and which pier do we leave from?",
+          "country": "Tanzania",
+          "area": "Bawe Reef",
+          "activity_type": "Guided snorkeling",
+          "url": "https://adventuresbooking.com/tanzania/#tz-bawe-reef-snorkel"
+        },
+        "ru": {
+          "name": "Снорклинг · Риф Баве",
+          "description": "Из Стоун-Тауна идут на лодке к рифу у острова Баве. На рифе плавают с маской в сопровождении гида. Поездку к Мнембе проводят в другой день.",
+          "ask": "Сколько времени проведём на воде и с какой пристани отправляемся?",
+          "country": "Танзания",
+          "area": "Риф Баве",
+          "activity_type": "Снорклинг с гидом",
+          "url": "https://adventuresbooking.com/ru/tanzania/#tz-bawe-reef-snorkel"
+        },
+        "de": {
+          "name": "Schnorchelausflug · Bawe Reef",
+          "description": "Von Stone Town aus geht es mit einem Guide zum Schnorcheln am Riff vor Bawe. Den Ausflug nach Mnemba bietet der Veranstalter an einem anderen Tag.",
+          "ask": "Wie lange sind wir auf dem Wasser und wo legen wir ab?",
+          "country": "Tansania",
+          "area": "Bawe Reef",
+          "activity_type": "Geführtes Schnorcheln",
+          "url": "https://adventuresbooking.com/de/tanzania/#tz-bawe-reef-snorkel"
+        }
+      },
+      "source": {
+        "url": "https://karibuzanzibartours.com/tour/zanzibar-snorkelling/",
+        "checked": "2027-01-02",
+        "kind": "provider_website",
+        "scope": [
+          "provider",
+          "contact_page",
+          "channels",
+          "route",
+          "category",
+          "area_id",
+          "description",
+          "guided"
+        ]
+      },
+      "climate": null,
+      "conditions": {
+        "seasonal": null,
+        "marine": {
+          "source": "NOAA GFS Wave 0.25",
+          "grid": [
+            -6.25,
+            39
+          ],
+          "area_id": "bawe-reef",
+          "scope": "offshore",
+          "feed": "https://raw.githubusercontent.com/IvanChernyshev-ItRnDCEO/adventuresbooking/marine/forecast.json"
+        },
+        "forecast": {
+          "source": "MET Norway",
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-6.1496&lon=39.1315",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "scope": "locality",
+          "on_request": true,
+          "fields": [
+            "wind_speed",
+            "wind_from_direction"
+          ],
+          "data": null
+        },
+        "official_bulletin": null,
+        "verify_locally": [
+          "visibility",
+          "currents",
+          "sea_state"
+        ],
+        "final_decision": "guide",
+        "decision_status": "unknown"
+      },
+      "added": "2027-01-02",
+      "revision": "41565557411b"
     }
   ]
 }
